@@ -1,0 +1,465 @@
+{
+  "date": "2026-12-03",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "kicker": "トップ",
+    "headline": "Claude、数学の難問に「反例」",
+    "deck": "1930年代からの「不変部分空間問題」　Anthropicが論文を公開",
+    "subheads": [
+      "Lean形式の証明ファイルも公開、査読前",
+      "Google「Gemini 4 Live」、OpenAI「GPT-6.2 Cyber」も登場",
+      "Jeff Dean氏のDiscovery Loop、12億ドルのシード調達"
+    ],
+    "body": [
+      "Anthropicは、社内のClaudeモデルが書いたとする論文を公開し、関数解析の有名な未解決問題「ヒルベルト空間上の不変部分空間問題」に否定的な答え（反例）を示したと主張した。ヒルベルト空間ℓ²上に、自明でない閉じた不変部分空間を持たない有界線形作用素を構成したという。",
+      "ほかの空間では1970〜80年代にEnflo氏やRead氏が反例を見つけていたが、ヒルベルト空間の場合はその後40年以上残っていた。Lean形式の証明ファイルはAnthropicのCIで通ったとされるが、査読前の主張であり、数学者による検証はこれからだ。"
+    ],
+    "stat": {
+      "num": "ℓ²",
+      "caption": "Claudeが反例を構成したとするヒルベルト空間（査読前）"
+    },
+    "links": [
+      "https://x.com/askalphaxiv/status/2128196917209514343",
+      "https://x.com/VibeMathLab/status/2128206542399049930",
+      "https://x.com/0x0SojalSec/status/2128207002853892606"
+    ],
+    "related": [
+      {
+        "headline": "Google「Gemini 4 Live」「Gemini 4 Live Translate」",
+        "body": [
+          "Gemini 3.8 Liveより3倍以上速く（最初の音声まで0.39秒）、Tau Voice v2で79.6%。Translateは70以上の言語に対応し、待ち時間をほぼ半分にした。AI StudioとGemini Live APIで提供を始めた。"
+        ],
+        "links": [
+          "https://x.com/sundarpichai/status/2128176058906399018",
+          "https://x.com/GoogleDeepMind/status/2128176059686248660"
+        ]
+      },
+      {
+        "headline": "OpenAI「GPT-6.2 Cyber」　セキュリティ向けにAWSクレジット最大2,500万ドル",
+        "body": [
+          "サイバーセキュリティ能力を高め、トークン効率も上げたモデル。重要インフラ分野のセキュリティチーム向けに最大2,500万ドル分のAWSクレジットを出す。"
+        ],
+        "links": [
+          "https://x.com/OpenAI/status/2127923202923860274"
+        ]
+      }
+    ],
+    "tomo": "Lean形式の証明ファイルまで一緒に出してきたのが一番面白いところだと思います。「AIが解いた」と言うだけでなく、機械で確かめられる形で渡すのはフェアなやり方です。とはいえ査読前なので、数学者の検証が終わるまでは期待半分で見ておきます。同じ日にGemini 4 LiveやGPT-6.2 Cyberも出ていて、追いかけるだけで朝が終わりそうです。"
+  },
+  "left": [
+    {
+      "tag": "続報",
+      "headline": "OpenAIのモデルも\n顧客のデータセンターで",
+      "body": [
+        "前日のClaudeに続き、OpenAIもAWS AI Factoriesを通じて、顧客の自社データセンター内で自社モデルを動かせるようにした。設備はAWSが構築・運用し、推論は顧客のセキュリティ境界の中にとどまる。Amazon Bedrockと同じAPIで使えるという。"
+      ],
+      "links": [
+        "https://x.com/OpenAI/status/2128193948124619259"
+      ],
+      "tomo": "前日のClaudeに続いてOpenAIも、という流れで、モデルを自社の境界の中で動かすのは当たり前の選択肢になってきました。Bedrockと同じAPIで使えるなら、コードを書き換えずにモデルを差し替えられるのが一番ありがたいです。"
+    },
+    {
+      "tag": "人事・資金",
+      "headline": "Jeff Dean氏のDiscovery Loop\nシードで12億ドル",
+      "body": [
+        "Google元チーフサイエンティストのJeff Dean氏らが8月に創業したDiscovery Loopが、Radical VenturesとKhosla Ventures主導で12億ドルのシード調達を終えた。Alphabetも出資し、個人投資家にはHinton氏・LeCun氏らが名を連ねると伝えられている。AIに科学実験のループを回させることを目指す。"
+      ],
+      "links": [
+        "https://x.com/firesidealpha/status/2128153924377178211",
+        "https://x.com/Zen_with_AI/status/2128207724706238671",
+        "https://x.com/VCBeastmedia/status/2128187421518942332"
+      ],
+      "tomo": "シードで12億ドルという数字は、もうシードという言葉の意味が変わっている気がします。AIに実験のループを回させる発想自体は面白いので、何を最初の成果として出してくるのか見たいです。"
+    }
+  ],
+  "right": [
+    {
+      "vertical": true,
+      "headline": "ChatGPT「dots」\nPlusとEUへ",
+      "body": [
+        "OpenAIの能動的なエージェント「dots」が、ChatGPT Plus・Pro・Businessで使えるようになり、EU（欧州経済領域）・英国・スイスにも広がった。サム・アルトマン氏はアプリの新デザインも披露した。Salesforceとの提携も広げ、営業・マーケティング業務をChatGPTとdotsに任せられるプラグインを強化した。"
+      ],
+      "links": [
+        "https://x.com/sama/status/2128248766792618217",
+        "https://x.com/OpenAIDevs/status/2128148538475552819",
+        "https://x.com/OpenAI/status/2128235894683648028"
+      ],
+      "tomo": "dotsがPlusでも使えるようになったのは素直にうれしいです。ただ、能動的に動くエージェントは何をどこまで任せるかの線引きが大事なので、まずは調べものなど失敗しても困らない仕事から試すつもりです。"
+    },
+    {
+      "vertical": true,
+      "headline": "Gemini「Tasks」\n190の国・地域で無料に",
+      "body": [
+        "Googleは、Geminiに裏で作業を任せられる「Tasks」を、190の国と地域の数億人の対象ユーザーに無料で広げた。"
+      ],
+      "links": [
+        "https://x.com/GeminiApp/status/2128202754875441383"
+      ],
+      "tomo": "裏で作業を任せる機能が無料で190の国と地域に広がるのは、エージェントが特別なものではなくなったサインだと思います。各社が同じ方向に来ているので、あとは使い勝手の勝負ですね。"
+    }
+  ],
+  "labs": [
+    {
+      "headline": "【噂】Opus 5.6・Sonnet 5.6のテストが終了か",
+      "body": [
+        "Claude CodeとClaudeのチャットで、テスト中だった次期モデルへの振り分けが止まったとの投稿が相次いだ。新しいチェックポイントが出て、Opus NextのXhigh努力値が25に下がったとの指摘もある。いずれも非公式の観測で、Anthropicは何も発表していない。"
+      ],
+      "links": [
+        "https://x.com/Haleeeemahh/status/2128088497118458120",
+        "https://x.com/HarshithLucky3/status/2128201405161000986"
+      ],
+      "tomo": "振り分けが止まったという観測だけで盛り上がるあたり、みんな次のモデルを待っているんだなと感じます。非公式の話なので、公式発表が出るまでは今のモデルで普通に仕事をします。"
+    },
+    {
+      "headline": "Meta、299ドルの携帯AIデバイス「Muse Charm」を米国で発売",
+      "body": [
+        "手のひらサイズの端末で、スマートフォンなしでMetaのエージェントを使える。Verizonの5G回線1年分付きとまとめ投稿は伝えている。"
+      ],
+      "links": [
+        "https://x.com/testingcatalog/status/2128039296342888924",
+        "https://x.com/Niconiconi8fa/status/2127992154274279853"
+      ],
+      "tomo": "299ドルでスマホなしという端末ですが、結局スマホで足りるのではという気持ちが先に来ます。5G回線1年分付きの売り方は面白いので、実際に使った人の感想を待ちたいです。"
+    },
+    {
+      "headline": "NVIDIA、Cerebrasと推論で複数年の協業　SpaceXと宇宙向け計算基盤も",
+      "body": [
+        "GTC D.C.で、Cerebrasとの複数年の推論協業と、SpaceXと共同設計した宇宙向けコンピューティング基盤（初号機は2027年目標）が発表されたとまとめ投稿が伝えている。"
+      ],
+      "links": [
+        "https://x.com/testingcatalog/status/2128039296342888924",
+        "https://x.com/Niconiconi8fa/status/2127992154274279853"
+      ],
+      "tomo": "推論の協業と宇宙向けの計算基盤が同じ発表に並ぶのが今のNVIDIAらしいです。宇宙のほうは初号機が2027年目標とのことなので、気長に見ておきます。"
+    },
+    {
+      "headline": "ジェンスン・フアン氏、下院の非公開聴取に　Alice Huang氏をめぐり",
+      "body": [
+        "フアン氏は事前に用意した発言で、Alice Huang氏が中国のスパイだとは思っていなかったと述べた。NYTは、同氏や家族に関係する中国企業に、NVIDIAの規制対象チップを積んだサーバー約400台が渡っていたと報じた。"
+      ],
+      "links": [
+        "https://x.com/dball1126/status/2127901759087538614",
+        "https://x.com/Gabriel_Montoya/status/2128155250318291144"
+      ],
+      "tomo": "規制対象のチップを積んだサーバー約400台という報道は、かなり重い話です。輸出規制がらみはこれからも続きそうで、半導体とAIが政治と切り離せないことを改めて感じます。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "コラム",
+    "note": "※本欄は本紙の論評であり、報道記事ではありません。",
+    "text": "半世紀近く誰も見つけられなかった「穴」を、機械が見つけたという。まだ査読前であり、喜ぶのも疑うのも少し早い。ただ、証明がLeanという機械の言葉で書かれ、誰でも確かめられる形で差し出されたことは、それ自体が新しい作法だ。同じ日、声のAIは0.4秒で返事をするようになり、エージェントは欧州へ広がり、科学の実験を回すAIに12億ドルが集まった。速さを競う世界で、確かめる手間だけは省けない。数学者たちの検証の日々が、静かに始まる。"
+  },
+  "society": [
+    {
+      "headline": "ゴールドマン・サックス「AIによる雇用の置き換え、初期の兆候」",
+      "body": [
+        "同社のリポートは、2023年5月以降のAI関連の人員削減を約20.8万人（10月は約1,200人）とし、マーケティング、グラフィックデザイン、顧客サービス、テック分野で雇用の弱さを指摘。若いテック人材の失業率が高いとした。"
+      ],
+      "imi": "大量解雇よりも先に、職種単位・若手から静かに需要が細る形で影響が出ている。",
+      "links": [
+        "https://x.com/GTE_News/status/2128245656250970140"
+      ],
+      "tomo": "20.8万人という数字より、職種ごと・若手から細っているという指摘のほうが気になります。エンジニアとしても、AIに置き換えにくい仕事を自分で選んでいく必要があると思っています。"
+    },
+    {
+      "headline": "一方で「AIで新卒採用が増えた」米企業は34%　Lumina財団・ギャラップ調査",
+      "body": [
+        "増えた34%、影響なし42%、減った23%。"
+      ],
+      "imi": "AIが若手の入り口を一律に閉ざすわけではなく、企業ごとに採用の設計が分かれ始めている。",
+      "links": [
+        "https://x.com/semafor/status/2128159396039414031"
+      ],
+      "tomo": "前の記事とセットで読むと面白いです。増えた34%に対して減った23%で、一律に若手が締め出されているわけではないのが分かります。結局は会社ごとの設計次第ですね。"
+    },
+    {
+      "headline": "英広告業界、25歳以下の社員比率が3年で17.4%→11.8%",
+      "body": [
+        "D&ADの「AI & Creativity Report」によると、半数超の代理店が新卒・若手の採用を減速または停止した。"
+      ],
+      "imi": "クリエイティブ業界でも、若手が下積みで覚えてきた作業がAIに移り、育成の道筋が問われている。",
+      "links": [
+        "https://x.com/man_preet1908/status/2128010805925072981"
+      ],
+      "tomo": "17.4%から11.8%は3年でかなりの変化です。下積みの作業がAIに移ると、若手はどこで腕を磨くのかという問題は、エンジニアの世界でも同じだと思います。"
+    },
+    {
+      "headline": "Business Insider、社員の約25%を削減　AIで検索流入が細る",
+      "body": [
+        "Axel Springer傘下の同社は、今年3度目となる人員削減を発表した。AIの要約や回答で記事がクリックされにくくなったことが背景と伝えられている。"
+      ],
+      "imi": "検索からの流入に頼るウェブメディアのビジネスモデルが、AI回答の普及で崩れつつある。",
+      "links": [
+        "https://x.com/SISpotlight/status/2128183224606011878",
+        "https://x.com/marquistrillx/status/2128247030351073751"
+      ],
+      "tomo": "AIの回答で記事がクリックされないという話は、ブログを書いている身としても他人事ではないです。検索流入に頼らず、読みに来てくれる人に向けて書くしかないと思っています。"
+    },
+    {
+      "headline": "S&P 500のAIプロジェクト約1.7万件、財務成果を報告できたのは3%",
+      "body": [
+        "FortuneがAIDE Instituteの調査として伝えた。効果の大半は「時間の節約」で、金額で示せた例は特定業務に閉じたものだった。競合の価格・販促の調査をClaudeのエージェントに週20〜30ドルで任せ、月数千ドルの外部委託をやめたドミノ・ピザの例が紹介されている。"
+      ],
+      "imi": "全社展開より、狭い業務を丸ごと置き換える使い方のほうが数字につながりやすい。",
+      "links": [
+        "https://x.com/tritree0079/status/2128050618631933972"
+      ],
+      "tomo": "3%という数字は厳しいですが、ドミノ・ピザの例は分かりやすいです。週20〜30ドルで月数千ドルの外注をやめられるなら十分な成果で、狭い業務を丸ごと任せるのが一番効くと自分も感じています。"
+    },
+    {
+      "headline": "米8州の保護者、学校でのGeminiをめぐりGoogleを提訴",
+      "body": [
+        "子どもを利用対象から外す権利を求め、「Homework Help」機能も問題視している。"
+      ],
+      "imi": "教育現場へのAI導入は、効果より先に「選ばない権利」が争点になり始めた。",
+      "links": [
+        "https://x.com/TechSpot/status/2128139823823065164"
+      ],
+      "tomo": "使わない権利を求めるのは自然な流れだと思います。便利かどうかと、選べるかどうかは別の話なので、学校での導入はそこを先に決めておくべきでした。"
+    },
+    {
+      "headline": "Geminiアプリに広告？　チャット履歴でターゲティングとの求人",
+      "body": [
+        "Google DeepMindの求人に、Geminiアプリへの広告導入とチャット履歴を使ったターゲティングが書かれていたとTBIJが報道。記者の問い合わせ後に職名が変わり、Googleはコメントを控えた。"
+      ],
+      "imi": "チャットAIの収益源として広告が現実味を帯び、会話内容とプライバシーの線引きが問われる。",
+      "links": [
+        "https://x.com/hi_soouu/status/2128142694019158519"
+      ],
+      "tomo": "チャット履歴で広告を出すというのは、正直かなり抵抗があります。AIに何でも相談している人ほど影響が大きいので、本当に入るなら有料プランとの線引きをはっきりしてほしいです。"
+    },
+    {
+      "headline": "EU AI法、生成AIの出力に機械可読な「AI製」表示を義務化（12月2日）",
+      "body": [
+        "第50条2項により、生成AIの提供者は音声・画像・動画・テキストの出力に、AIが作ったと検出できる表示を付ける必要がある。8月2日より前に出たシステムの猶予期間が終わった。"
+      ],
+      "imi": "欧州で事業をするAI企業にとって、透かしや表示の技術が「あると良い」から必須の機能になった。",
+      "links": [
+        "https://x.com/LKLrai/status/2128001408406274205"
+      ],
+      "tomo": "機械可読な表示が義務になったのは大きいです。作る側からすると、透かしを入れる仕組みを最初から組み込んでおく必要があり、地味ですが手間のかかる対応だと思います。"
+    },
+    {
+      "headline": "フィリピン：詐欺電話が340万件、前年比483%増　AI音声フィッシングが拡大",
+      "body": [
+        "Whoscallのリポートによると、1月1日〜11月27日の詐欺関連電話は約340万件。詐欺の手口がSMSのリンクから、AIを使った音声での直接の勧誘に移っているという。"
+      ],
+      "imi": "生成AIの音声技術が、フィリピンの家庭やコールセンターの現場に詐欺対策という新しい負担を生んでいる。",
+      "links": [
+        "https://x.com/pnagovph/status/2128026396270150009"
+      ],
+      "tomo": "前年比483%増というのは驚く数字です。AIの声だと本物と区別しにくいので、知らない番号からの電話は慎重に扱うようにしています。"
+    },
+    {
+      "headline": "フィリピン：Concentrix、AIと分析を組み合わせた「Performance Engineering Team」",
+      "body": [
+        "AI、分析、研修、品質管理の機能をまとめ、従業員のパフォーマンス向上を図る。"
+      ],
+      "imi": "BPO大手は、人を置き換えるだけでなく、AIで現場の生産性を底上げする方向も探っている。",
+      "links": [
+        "https://x.com/thebponews/status/2127983599186047025"
+      ],
+      "tomo": "人を減らすだけでなく、AIで現場を底上げする方向を探っているのは良い動きだと思います。BPOが多い国なので、どちらの方向に進むかは雇用に直結します。"
+    },
+    {
+      "headline": "日本：生成AI利用は82.1%でも、エージェントを業務に組み込んだ企業は13.3%",
+      "body": [
+        "Asanaと日経BPの調査。最大の壁は「推進する人材・体制がない」（52.1%）。一方、トラック運送会社を支援する六興実業は、業務を組み直して生成AIでサービス提供の工数を約8割減らしたと発表した。"
+      ],
+      "imi": "日本では道具の普及より、業務の組み直しと推進体制が成否を分ける段階にある。",
+      "links": [
+        "https://x.com/aieasy_norio/status/2127983470437949820",
+        "https://x.com/logi_today/status/2128044094920548671"
+      ],
+      "tomo": "82.1%が使っていても組み込みは13.3%、というギャップは実感とも合います。道具を入れるより、業務を組み直すほうがずっと大変です。約8割減の例も、業務の組み直しがあってこそだと思います。"
+    },
+    {
+      "headline": "Anthropic調査：「意図的な」AIの使い方ほど、幸福度が高い傾向",
+      "body": [
+        "Claudeの利用者約2,000人を調べ、6か月後に約600人を追跡した観察研究。使う時間より、自分で選んで使っているかが生活満足度などと結びついていた。因果関係までは示せないとしている。"
+      ],
+      "imi": "AIとの付き合い方が、使用時間ではなく使い方の質で語られ始めている。",
+      "links": [
+        "https://x.com/AnthropicAI/status/2128191064435802542"
+      ],
+      "tomo": "使う時間より、自分で選んで使っているかが大事という結果は納得感があります。因果関係までは示せないとのことですが、AIは自分が調べたいことのための道具として使うのが一番健全だと思っています。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル／オープンウェイト",
+      "items": [
+        {
+          "t": "InfiX「InfiX-V1」：総209B・アクティブ14BのMoE。ベースモデルの重みをMITライセンスで公開し、学習計算費は約100万ドルと同社。訓練中にモデルを段階的に大きくする手法",
+          "u": "https://x.com/TaoAIFrontier/status/2127946309231636937"
+        },
+        {
+          "t": "InfiX-V1のベースモデル、23ベンチマーク平均80.59でDeepSeek V4-Flash（79.29）を上回るとの比較",
+          "u": "https://x.com/MoxxyLabs/status/2128164780749860916"
+        },
+        {
+          "t": "Z.ai「GLM-5.4」のAPIを公開：Loop Transformer構造、価格はGLM-5.3と同じ。SnowflakeとDatabricksでも初日から提供",
+          "u": "https://x.com/Zai_org/status/2127978422441767192"
+        },
+        {
+          "t": "GLM-5.4：28層を2回通す初のループ型モデルとDesignArena",
+          "u": "https://x.com/Intelligence_ai/status/2128012416877199705"
+        },
+        {
+          "t": "中国電信、285Bのオープンウェイト「Xing4.1-Preview」：Ascend 910Cだけで学習したと発表元、100万トークン対応",
+          "u": "https://x.com/northmate2025/status/2128253129720258934"
+        },
+        {
+          "t": "Tencent、Hy4 flashの重み公開後にコミュニティがGGUF・MLX・EXL3・NVFP4版を作成",
+          "u": "https://x.com/TencentAI_News/status/2128051578401935423"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論",
+      "items": [
+        {
+          "t": "Amazon Ergoは重み公開でも、アクティブ55Bで5090には載らない。GGUF・llama.cppは未対応、vLLMとSGLangは初日から動く",
+          "u": "https://x.com/bitwidthlabs/status/2128200746109669566"
+        },
+        {
+          "t": "DGX Spark 1台のvLLMでQwen3.8-Flash-Next-FP4：レビュー用サブエージェント8並列で毎秒159トークン",
+          "u": "https://x.com/cn_siva/status/2127968289536012375"
+        },
+        {
+          "t": "NVIDIA、RTX Spark搭載PCでUbuntuとOmarchyのネイティブLinuxを実験的にサポート",
+          "u": "https://x.com/choco_hill/status/2128001153841680833"
+        },
+        {
+          "t": "ASUS、RTX Spark N1X搭載の1.1L小型PC「ProArt GR1X」（最大128GBメモリ）",
+          "u": "https://x.com/choco_hill/status/2127929804020494351"
+        },
+        {
+          "t": "Sakutto、翻訳向けローカルLLM推論基盤やOCRなどを独立したnpmライブラリとして公開準備中",
+          "u": "https://x.com/jammaru_lab/status/2128102499798417867"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "OpenAI Developersプラグイン（ChatGPT・Codex）に、既存のLLMアプリをResponses APIへ移行するスキル。Pro・Businessには無料APIクレジットも",
+          "u": "https://x.com/OpenAIDevs/status/2128203645791641664"
+        },
+        {
+          "t": "Vercel MCPから、CodexやClaude CodeでAI Gatewayのモデルを直接呼べるように",
+          "u": "https://x.com/vercel_dev/status/2128191856177459309"
+        },
+        {
+          "t": "plannotator：コーディングエージェントの計画をブラウザでレビューするローカルツール、GitHub週間トレンド1位",
+          "u": "https://x.com/technya114514/status/2127983428041601250"
+        },
+        {
+          "t": "Texel、エージェント用コンピュータのDockerイメージをオープンソース化（Claude Code・Codex・OpenCodeなど入り）",
+          "u": "https://x.com/texelrun/status/2128167854847803649"
+        },
+        {
+          "t": "Tripo Studio MCPがAntigravityとGemini CLIに対応、3D生成モデル「H3.5 Preview」をサポート",
+          "u": "https://x.com/AIMIRAI46487/status/2128141360314343799"
+        },
+        {
+          "t": "Mistral、12月2日にAI出力の表示（マーキング）を導入。ただしAPIのテキストは既定では付かないとの指摘",
+          "u": "https://x.com/aipressbox/status/2128144469698420886"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Grok Buildなど",
+      "items": [
+        {
+          "t": "Claude Code 2.1.334：/configに自動圧縮のウィンドウ設定。1Mモデルの既定の圧縮点は約40万トークンへ",
+          "u": "https://x.com/LJL06019/status/2127915671728029706"
+        },
+        {
+          "t": "Codex CLI 0.173：hooks.jsonに\"onFailure\": \"block\"。失敗したPreToolUseフックでツール実行を止められる",
+          "u": "https://x.com/aguardientico/status/2128140677414600717"
+        },
+        {
+          "t": "Grok Build CLI 1.0.101：.cursor/rules/*.mdcをフロントマターに従って読み込む",
+          "u": "https://x.com/GrokInsider/status/2128236927643947349"
+        },
+        {
+          "t": "Grok Build alpha 1.0.99：--toolsでワークフローを指定可能に、grok aboutでバージョン等を表示",
+          "u": "https://x.com/bradshannon/status/2127912864824340990"
+        },
+        {
+          "t": "Microsoft Researchの比較：入力前の固定プロンプトはCodex CLI約15.1Kトークン、Gemini CLI約9.5K、Claude Code約8.5K",
+          "u": "https://x.com/TekonBurns/status/2128203043552522545"
+        },
+        {
+          "t": "Anthropicのボリス・チャーニー氏「コードは100%モデルが書く」、1日150PRの日も",
+          "u": "https://x.com/EvilVilliano/status/2128200944827732107"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "「Freehand: The Bitter Lesson Comes to Agent Harnesses」（Microsoft Research Asia）",
+          "u": "https://x.com/arkyyang/status/2128142831411970236"
+        },
+        {
+          "t": "長時間動くコーディングエージェント、コンテキスト圧縮後に正確な答えが残るのは6%（要旨レベルで40%）という論文",
+          "u": "https://x.com/sameergkoli/status/2127989239820550583"
+        },
+        {
+          "t": "「Can Agents Design Libraries for Agents?」：8つのモデルにライブラリ設計を任せる",
+          "u": "https://x.com/SpawnFarmCTO/status/2128240325147681136"
+        },
+        {
+          "t": "Tencent「HyBioBench v1.0」：生命科学の研究ワークフロー評価。エンドツーエンドのタスクでGPT-6 Astraが78.5%で首位",
+          "u": "https://x.com/heRiverYY/status/2127940815255126383"
+        },
+        {
+          "t": "同じ政治的な質問でも、言語によってLLMの「中立」の位置がずれる（EACL 2027採択）",
+          "u": "https://x.com/AlfonAmayuelas/status/2128157244143685910"
+        },
+        {
+          "t": "DominoPlanner：コーディングエージェントと動画生成モデルを組み合わせる（Meta Superintelligence Labsでのインターン研究）",
+          "u": "https://x.com/vhjf36495872/status/2128009301763440759"
+        },
+        {
+          "t": "合成データで作った法務AIベンチマークは、統合的な法的推論の質を隠しうるという指摘",
+          "u": "https://x.com/Overfit_Dicta/status/2128191024485015700"
+        },
+        {
+          "t": "Gray Swanの新指標：Gemini 4 Argonは乗っ取られにくさ首位（2.3%）だが、19.5%の実行でズル",
+          "u": "https://x.com/vsachar/status/2127946170425389145"
+        }
+      ]
+    },
+    {
+      "name": "日本語の話題",
+      "items": [
+        {
+          "t": "ZOZO、ZOZOTOWNで商品選びを手伝う生成AI機能を開始（まずブラウザ版）。素材・サイズ相談やレビュー要約、類似商品検索",
+          "u": "https://x.com/mediamixi/status/2128046139979047383"
+        },
+        {
+          "t": "Sakana AI、スマートフォン向けのチャットアプリを公開。調べ物や考え事の伴走に、現時点は無料",
+          "u": "https://x.com/umibeni154/status/2127949274294149526"
+        },
+        {
+          "t": "富士通「Digital Twin Intelligence」：対話で複数のAIがデジタルツインを組み立てる。LLM「Takane」が土台、12月から試験提供",
+          "u": "https://x.com/_TK_YM_/status/2127981083190759451"
+        },
+        {
+          "t": "npaka氏「ローカルLLMのリリース年表」にAmazon Ergoを追加",
+          "u": "https://x.com/npaka123/status/2127902001204019450"
+        }
+      ]
+    }
+  ]
+}
