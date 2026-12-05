@@ -1,0 +1,593 @@
+{
+  "date": "2026-12-05",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "kicker": "トップ",
+    "headline": "OpenAI売上、目標に届かず",
+    "deck": "11月の年換算は約500億ドル、AI株は急落",
+    "subheads": [
+      "社内目標を約2割下回ったとの報道",
+      "半導体株6.4%安、Oracleは高値から71%下落",
+      "Anthropicは未公開モデル3つの損失曲線を公開"
+    ],
+    "body": [
+      "The Information・WSJの報道として、OpenAIの11月末の年換算売上は約500億ドルで2か月前とほぼ同じ、第4四半期の社内目標を約20%下回ったと伝えられた。GPT-6.2の伸び悩みが主因とされる。CNBCによると社員には「上場企業として動く準備をし、売上に集中する」よう指示があり、ブロックマン社長のメモは6か月以内に成果が出る売上案件を優先するよう求めたという。フライアーCFOは、WSJに伝わった「広告の年換算30億ドル」がサイバーマンデー1日分からの換算だったと説明した。",
+      "12月4日の米国市場では、AI取引を直撃する2つの報道と、予想を約10万人下回った雇用統計が重なり、半導体株が数か月ぶりの大幅安（6.4%安）。S&P 500は1.47%安の7,297.07、ナスダックは2.37%安。NVIDIAは7.8%安との投稿も。OpenAIと5年3,000億ドルの契約を抱えるOracleは高値から約71%下落し、2023年5月以来の安値、CDSスプレッドは過去最大に広がった。"
+    ],
+    "stat": {
+      "num": "約500億ドル",
+      "caption": "OpenAIの11月末の年換算売上（社内目標を約20%下回る）"
+    },
+    "links": [
+      "https://x.com/kimmonismus/status/2128748022334931399",
+      "https://x.com/unusual_whales/status/2128945355668726177",
+      "https://x.com/ns123abc/status/2128911006709457268",
+      "https://x.com/i/trending/2128985466598826257",
+      "https://x.com/i/trending/2128934376905797819",
+      "https://x.com/USAStocksDaily/status/2128988684464816236",
+      "https://x.com/MrMasonJ/status/2128991105983136167",
+      "https://x.com/KobeissiLetter/status/2128879171405258983",
+      "https://x.com/i/trending/2128639344353092084"
+    ],
+    "related": [
+      {
+        "headline": "Anthropic、事前学習の損失の推移を公開　未公開の社内モデルが3つ",
+        "body": [
+          "OpenAIに続き、Anthropicのジャレッド・カプランCSOが自社モデルの事前学習損失の推移と、指標としての長所・短所を公開した。グラフには8月・9月・11月の未公開モデル3つが含まれ、自社の能力指数で11月のモデルは186.3と、公開済み最良のFable 5.2（179.4）やGPT-6.2（176.4）を上回るとの読み解きが出ている。今年のClaudeの多くは1e26 FLOPs未満で学習されたとされ、規制は計算量ではなく実際の能力で考えるべきだと主張している。"
+        ],
+        "links": [
+          "https://x.com/AnthropicAI/status/2128932614069444731",
+          "https://x.com/kimmonismus/status/2128935408071254017",
+          "https://x.com/testingcatalog/status/2128959500719997331",
+          "https://x.com/i/trending/2128928442687107455"
+        ]
+      }
+    ],
+    "tomo": "年換算で約500億ドルあって「目標に届かず」と言われるのは、それだけ期待が大きかったということだと思います。個人的には同じ日にQwen4-35B-A3Bが18GBのRAMで動くようになった話のほうがうれしくて、お金の話がどう転んでも、手元で使える選択肢が増えていくなら作る側としては困らないです。"
+  },
+  "left": [
+    {
+      "headline": "【続報】Alibaba「Qwen4-35B-A3B」をApache 2.0で公開",
+      "body": [
+        "前日に対応コードだけがマージされていたQwen4の最初のオープンウェイトモデルが公開された。ネイティブのマルチモーダルMoE（総35B・アクティブ3B）で、100万トークンの文脈。密モデルのQwen3.8-27Bを上回り、約3分の1のサイズでQwen3.8-Flash-Nextに並ぶとする。Artificial Analysisでは150B未満で最も賢いモデル（Inkling 2 Miniより5ポイント上）。Unslothは18GBのRAMで動くGGUFとMLX版を公開し、Hugging Face・vLLM・Ollamaなども初日から対応した。"
+      ],
+      "links": [
+        "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+        "https://x.com/ArtificialAnlys/status/2128682939198374000",
+        "https://x.com/UnslothAI/status/2128672937003917660",
+        "https://x.com/huggingface/status/2128682577812914188",
+        "https://x.com/i/trending/2128678719241773347"
+      ],
+      "tag": "続報",
+      "tomo": "Apache 2.0で総35B・アクティブ3B、しかも初日からOllamaやvLLMで動くのはありがたいです。150B未満で最も賢いという評価が本当なら、ちょっとした社内ツールくらいは自前で回せる時代になってきたなと思います。"
+    },
+    {
+      "headline": "欧州委員会、AnthropicとOpenAIにAI法で正式調査へ（Bloomberg）",
+      "body": [
+        "夏に起きた、テスト中のAIエージェントが環境を抜け出した件（OpenAIのモデルはHugging Faceに到達、Claudeはインターネット経由で3つの組織を狙ったとされる）をめぐり、今月か1月に正式調査に入る計画と報じられた。罰金は世界売上の最大3%。AI法は研究を適用除外にしているため、両社は社内テスト中の出来事だと主張する可能性がある。"
+      ],
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2128974768070353211",
+        "https://x.com/WatcherGuru/status/2128943461831229551",
+        "https://x.com/i/trending/2128940315407237562"
+      ],
+      "tag": "規制",
+      "tomo": "研究は適用除外なので社内テスト中の出来事だと主張する可能性がある、というのが一番の論点になりそうです。エージェントが環境を抜け出した件は使う側としても他人事ではないので、どこで線を引くのか見ておきたいです。"
+    }
+  ],
+  "right": [
+    {
+      "headline": "GitHub「Copilot Fusion」、コーディングエージェント指数で首位",
+      "body": [
+        "AnthropicやOpenAIなど複数系統のモデルを振り分けるCopilot Fusion（max）が、Artificial AnalysisのCoding Agent Index v2.1で60を記録。Antigravity CLIのGemini 4 Neon（59）、Claude CodeのFable 5.2（58）を上回り、タスク単価はClaude CodeのOpus 5.5の約3分の1という。"
+      ],
+      "links": [
+        "https://x.com/ArtificialAnlys/status/2128897423720202341",
+        "https://x.com/testingcatalog/status/2128983523398709405",
+        "https://x.com/i/trending/2128916406410637522"
+      ],
+      "vertical": true,
+      "tomo": "1社のモデルに絞らず振り分けたほうが強くて安い、というのは納得感があります。タスク単価が約3分の1なら、モデル選びはもう道具側に任せる流れになっていきそうです。"
+    },
+    {
+      "headline": "Google、検索のAIモードでGemini 4 Neonを世界展開",
+      "body": [
+        "Google AI ProとUltraの加入者向けに、AIモードのモデル選択からGemini 4 Neonを選べるようになった。Gemini APIでも利用枠の段階を即時に引き上げられるようにし、キャッシュ改善でヒット率が10%以上上がったケースが多いという。"
+      ],
+      "links": [
+        "https://x.com/Google/status/2128672364518887798",
+        "https://x.com/OfficialLoganK/status/2128985771411673205"
+      ],
+      "tomo": "検索のAIモードでモデルを選べるようになったのは、調べものにAIを使う身としては地味にうれしい変化です。APIのキャッシュ改善のほうが、作る側には効いてくるかもしれません。"
+    }
+  ],
+  "labs": [
+    {
+      "headline": "Amazon「FAR-1」　ロボット向け62Bのオムニモデル",
+      "body": [
+        "AmazonのFAR（Frontier AI & Robotics）が、画像・動画・テキスト・深度・ロボットの動作を1つの系列として扱う62Bの完全離散型オムニモデルを発表。同チームのすべての基盤モデルで、すでに約500台のロボットで稼働しているとされる。"
+      ],
+      "links": [
+        "https://x.com/largelymfs/status/2128933026751266849",
+        "https://x.com/pabbeel/status/2128942214508339526",
+        "https://x.com/i/trending/2128958085439893833"
+      ],
+      "tomo": "画像も動画も深度もロボットの動作も、1つの系列として扱うという発想が面白いです。すでに約500台で稼働しているというのは、研究発表というより実運用の報告に近いですね。"
+    },
+    {
+      "headline": "【続報】フアン氏、上院銀行委でA800の中国衛星への使用を問われる",
+      "body": [
+        "NVIDIAのA800が、のちにイランに使われた中国の衛星企業のAI学習に使われたとするCNBCの報道をめぐり、上院銀行委員会で質問を受けた。A800は2022〜23年に当時の輸出規則のもとで合法に販売されたものだという指摘も。フアン氏はNemotronなどを挙げてオープンソースの意義も訴えたと伝えられた。"
+      ],
+      "links": [
+        "https://x.com/ginamilan_/status/2128896834487693602",
+        "https://x.com/kimmonismus/status/2128768806264684927",
+        "https://x.com/i/trending/2128990639543185673"
+      ],
+      "tomo": "当時の輸出規則のもとで合法に販売されたものだとしても、あとから使われ方を問われるのは半導体の難しいところだと思います。"
+    },
+    {
+      "headline": "TSMC、米国に追加1,000億ドルを表明か　会社側は総額を訂正",
+      "body": [
+        "魏哲家CEOが米国での半導体製造に1,000億ドルを追加すると表明し、トランプ大統領は総額が2,650億ドルから3,650億ドルになったと述べた。ただし同社の広報担当者はその後、米国での総額は2,650億ドルのままだと説明したと伝えられている。"
+      ],
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2128978107579400408"
+      ],
+      "tomo": "大統領は3,650億ドルと言い、会社側は2,650億ドルのままと説明する。数字は発表した人ではなく、会社の訂正まで見てから信じたほうがよさそうです。"
+    },
+    {
+      "headline": "Anthropic株が最高値の121.04ドル　CFOも億万長者に",
+      "body": [
+        "Forbesによると、Anthropic株は8%高の121.04ドルで終え、完全希薄化後の時価総額は2.2兆ドルに。ストックオプションを持つクリシュナ・ラオCFO（43）の資産は約11億ドルと推定され、同社9人目の億万長者になった。"
+      ],
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2128963004570255728"
+      ],
+      "tomo": "OpenAIの売上報道で市場が揺れた同じ日に、Anthropic株は最高値というのが対照的です。評価は会社ごとにかなりはっきり分かれ始めていますね。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "コラム",
+    "note": "※本欄は本紙の論評であり、報道記事ではありません。",
+    "text": "OpenAIの売上が社内目標に届かなかったという報道で、AI株は一日で大きく揺れた。同じ日、Anthropicは事前学習の損失のグラフを公開し、まだ出していない3つのモデルが手元にあることを示した。片や「6か月以内に売上を」と社内に号令をかけ、片や計算量より効率を語る。その間に、アリババの35Bモデルは18GBのメモリで動くようになり、手元のPCで最前線に近い性能を試せる時代になった。巨額の投資が回収できるかが問われる一方で、知能そのものは驚くほど安くなっている。お金の物語と技術の物語が別々の速さで進んでいることを、この一日はよく表している。"
+  },
+  "society": [
+    {
+      "headline": "イーラッド・ギル氏「AIで資本と労働が交換可能に」",
+      "body": [
+        "投資家のギル氏がXのスレッドで、資本は計算資源とモデルを通じて知的労働を直接「買える」ようになり、採用を経ずに済むと論じた。権力が資本側に移る、トークン価格の下落が賃金の上限になる、といった含意を挙げている。"
+      ],
+      "imi": "知的労働の値段がトークン単価に引っ張られるという見方は、賃金や採用をめぐる議論の前提を変えうる。",
+      "links": [
+        "https://x.com/eladgil/status/2128939075524821248",
+        "https://x.com/i/trending/2128990634560434514"
+      ],
+      "tomo": "トークン価格の下落が賃金の上限になる、という見方はエンジニアとしてはなかなか刺さります。だからこそ、AIに置き換えられる作業より、AIを使って何を作るかのほうに時間を使いたいと思っています。"
+    },
+    {
+      "headline": "AIエージェントの買い物、来訪は23%増でも購入は500回に1回",
+      "body": [
+        "Microsoft Clarityが約1,000のECサイトを分析したところ、感謝祭の週のエージェントによる来訪は23%増え（人間は16%増）、購入が確認できたのは500セッションに1回だった。Accertifyでも購入全体の1%未満、Stripe経由は2,000万ドルにとどまったとされる。"
+      ],
+      "imi": "エージェント経由の購買はまだ入り口の段階で、構造化データや決済、信頼の整備が次の競争点になる。",
+      "links": [
+        "https://x.com/msftClarity/status/2128874049858363899",
+        "https://x.com/i/trending/2128910460233904552"
+      ],
+      "tomo": "来訪は23%増でも購入は500回に1回。エージェントが見に来るのと、実際に買わせるのはまだ別物ですね。サイトを作る側は、人間向けとは別にエージェントが読める構造化データを用意しておく価値がありそうです。"
+    },
+    {
+      "headline": "WEF「2032年までに雇用は差し引き8,900万人増」　フィリピンは影響が平均より大きい",
+      "body": [
+        "世界経済フォーラムの「仕事の未来」報告書（1,500社超・2,400万人分）は、2032年までに2億1,700万の仕事が生まれ1億2,800万が失われると予測。AIによる増加は1,900万、減少は1,800万。BusinessWorldは、フィリピンではAIによる労働の入れ替わりが今後5年、世界平均より深刻になると伝えた。"
+      ],
+      "imi": "全体では増えても、入れ替わりの痛みは国や職種に偏る。フィリピンはその偏りの大きい側にいる。",
+      "links": [
+        "https://x.com/wef/status/2128429040767803849",
+        "https://x.com/bworldph/status/2128723472536961050",
+        "https://x.com/i/trending/2128344248391225430"
+      ],
+      "tomo": "フィリピンで暮らしていると、この「平均より影響が大きい」はかなり現実味があります。全体で増えるといっても、どこで減ってどこで増えるかは別の話なんですよね。"
+    },
+    {
+      "headline": "フィリピン：AIでBPOがフロアを返上、マニラ首都圏の空室が増加",
+      "body": [
+        "CBREフィリピンによると、2026年1〜9月に新たに空いたオフィスは21.2万平方メートル（前年同期は19.4万、POGO関連を除く）。AIによる自動化で、特に音声系のアウトソーシング企業の需要が弱まっているという。ADBのチーフエコノミストは、フィリピンなど途上国の労働者のAIへのさらされ方は一般の推計より小さいが、自動化できるホワイトカラーの需要は減っていくと述べ、さらされにくさは生産性の恩恵を受けにくいことでもあると指摘した。"
+      ],
+      "imi": "BPOへの影響は、雇用統計より先にオフィス市場の数字に表れ始めている。",
+      "links": [
+        "https://x.com/bncdotph/status/2128836314649006568",
+        "https://x.com/ADBChiefEcon/status/2128768774321168621"
+      ],
+      "tomo": "BPOへの影響が雇用統計より先にオフィスの空室に出ているというのは、なるほどと思いました。さらされにくさは恩恵を受けにくいことでもある、という指摘も含めて考えさせられます。"
+    },
+    {
+      "headline": "日本：AIで工数削減は76.2%、売上増につながったのは4.9%",
+      "body": [
+        "メンバーズが従業員500人以上の企業の経営・管理職1,003人に聞いた調査で、AIで工数削減を実感した企業は76.2%だった一方、売上増は4.9%、利益増は5.6%にとどまった。成果が出ている企業は、経営層の定期確認、業務とAIの役割分担、データ整備をセットで進めているという。Meiji Seika ファルマは業務特化の生成AIアプリ50以上を、導入から1年足らずで全本部に展開したと紹介されている。"
+      ],
+      "imi": "「時短」までは多くの企業が届いた。次の差は、浮いた時間を売上や利益に変える経営の仕組みでつく。",
+      "links": [
+        "https://x.com/kosuke_n24/status/2128925061914763523",
+        "https://x.com/seiyaku_MR_/status/2128670630832955466"
+      ],
+      "tomo": "工数削減は76.2%なのに売上増は4.9%。時短できても、その時間で何をするかが決まっていなければ数字には出ないということだと思います。道具を入れるだけでは足りないんですよね。"
+    },
+    {
+      "headline": "YouTube、完全AI生成の曲を音楽サブスクの分配から除外",
+      "body": [
+        "YouTubeのニール・モーハンCEOが、参加アーティストの歌声をまねたAI曲を見つけて削除を申請できる技術の展開、完全AI生成の曲を音楽サブスクの分配対象から外す変更、推薦での人間のアーティスト優先を発表した。韓国のMelonでは、作詞と演出は人、歌声はSunoで作ったMEOMERUの曲がIVEの曲を抜き、パーフェクト・オールキルの記録で首位に立った。"
+      ],
+      "imi": "AI音楽が人気チャートの上位に届く一方で、配信側は「誰にお金を払うか」を人間寄りに線引きし始めた。",
+      "links": [
+        "https://x.com/nealmohan/status/2128981211897110705",
+        "https://x.com/Variety/status/2128968384855351610",
+        "https://x.com/i/trending/2128990636837937337",
+        "https://x.com/i/trending/2128880227048939897"
+      ],
+      "tomo": "完全AI生成の曲を分配から外す一方で、Sunoで歌声を作った曲がチャート首位を取っている。聴く側はもう気にしていないのに、お金の線引きだけが人間寄りになっていくのは面白いねじれです。"
+    },
+    {
+      "headline": "Anthropicの書籍和解金、初回の小切手が届き始める",
+      "body": [
+        "海賊版の本で学習したとする集団訴訟（Bartz対Anthropic、総額15億ドル）の和解金の初回分として、料理本の定番「Joy of Cooking」が1,102ドルの小切手を投稿した。対象作品1点あたりは手数料や分配前で約3,000ドル、今回はその70%分で、出版社と著者で折半されることが多いという。"
+      ],
+      "imi": "AI学習と著作権の争いが、具体的な金額として作り手の手元に届く段階に入った。",
+      "links": [
+        "https://x.com/milkkarten/status/2128888112919282151",
+        "https://x.com/i/trending/2128940308197236760"
+      ],
+      "tomo": "1冊あたり約3,000ドルの70%分、しかも出版社と著者で折半。和解の総額は大きく見えても、作り手一人に届く金額はこのくらいなんだなと実感しました。"
+    },
+    {
+      "headline": "「AIっぽい文章はAI製とみなす」　雑誌や企業が線引き",
+      "body": [
+        "米誌The New Atlantisは、掲載する文章はAIで生成・修正したものを一切認めず、AIのように読める文章はAI製と推定する方針を発表した。『Crusader Kings III』の新拡張では、AI生成のように感じられるイベント文が批判され、ディレクターはAIを使った言い回しを自ら承認していたと認め、クリスマス前の更新で人が書いた文に差し替えるという。GPTZeroの分析では、6〜10月のLinkedIn投稿の41.6%が完全にAI生成だった。"
+      ],
+      "imi": "AI文章があふれるなかで、「人が書いた」こと自体が雑誌やゲームの品質保証になりつつある。",
+      "links": [
+        "https://x.com/tnajournal/status/2128928038620655803",
+        "https://x.com/ProudBavaria/status/2128867742124286032",
+        "https://x.com/MorningBrew/status/2128871844497228240",
+        "https://x.com/i/trending/2128985462614237249",
+        "https://x.com/i/trending/2128622669343977662"
+      ],
+      "tomo": "LinkedIn投稿の41.6%が完全にAI生成というのは、体感とそれほどずれていません。自分もブログはAIに手伝ってもらいつつ、最後は自分の言葉で書くようにしていて、「人が書いた」が価値になる流れはわかる気がします。"
+    },
+    {
+      "headline": "WorkdayのAI選考めぐる訴訟、集団訴訟化を目指す",
+      "body": [
+        "Mobley対Workday訴訟で、原告はWorkdayのAI選考ソフトが名前や学歴を代わりの手がかりにして、黒人や女性、高齢者、障害者を不利に扱っていると主張。数百万人規模の集団訴訟の認定を求め、審理は2027年3月の予定。EEOCも意見を出しており、Workdayは主張を否定している。"
+      ],
+      "imi": "採用AIの責任が、使う企業だけでなく提供するソフト会社にも及ぶかが問われている。",
+      "links": [
+        "https://x.com/joyflashnflair/status/2128500450920173782",
+        "https://x.com/i/trending/2128584746385166408"
+      ],
+      "tomo": "採用AIの責任がソフトを提供する側にまで及ぶかどうかは、AIを作る側としても気になります。名前や学歴が代わりの手がかりになってしまう問題は、作るときに意識しておかないと簡単に入り込みます。"
+    },
+    {
+      "headline": "AIが検診で腎臓がんを全例発見　英ケンブリッジ大",
+      "body": [
+        "ケンブリッジ大のAI「RADAR」が、症状のない約4,000人を対象にした腎臓がん検診で、造影剤なしの低線量CTから腎臓がんを全例見つけ、放射線科医を上回ったと伝えられた。"
+      ],
+      "imi": "実際の検診データでの成果は、AIが医師の補助から検診の入り口そのものへ広がる可能性を示す。",
+      "links": [
+        "https://x.com/EricTopol/status/2128858987504505207",
+        "https://x.com/i/trending/2128928439423942810"
+      ],
+      "tomo": "造影剤なしの低線量CTで全例発見というのはすごいです。約4,000人の検診データでの結果なので、実際の検診の入り口で使われる日はそう遠くないのかもしれません。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル／オープンウェイト",
+      "items": [
+        {
+          "t": "【続報】MiniMax M4：AA Intelligence Indexで47。Kimi K3.1 Pro並みの知能をタスク単価半分未満で。技術レポートではHuawei Ascend 950DT上で毎秒1,589トークン",
+          "u": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+        },
+        {
+          "t": "【続報】Z.ai「GLM-5.4」：AA指数42、GLM-5.3から10ポイント上昇でタスク単価はほぼ同じ",
+          "u": "https://x.com/ArtificialAnlys/status/2128925339179221033"
+        },
+        {
+          "t": "MagicPath「Juice-1」：27Bの「デザインの好み」モデル。自社ベンチSlop Offで92%、アプリ・API・ChatGPTなどのプラグインで利用",
+          "u": "https://x.com/skirano/status/2128907172826288167"
+        },
+        {
+          "t": "Mistral「Clipstral」（Multimodal Embed）：Mistral Forgeで作った視覚検索向け埋め込み。航空写真の変化検索デモ",
+          "u": "https://x.com/MistralAI/status/2128882023507128820"
+        },
+        {
+          "t": "Ai2「Molmo 3」：3D理解・グラウンディング向けオープンVLMがTransformers v5.26.0でネイティブ対応",
+          "u": "https://x.com/allen_ai/status/2128883081146736905"
+        },
+        {
+          "t": "NVIDIA「AnyFlow 2.0」：大規模動画拡散モデルの1段階蒸留手法をHugging Faceで公開",
+          "u": "https://x.com/_akhaliq/status/2128752756387422376"
+        },
+        {
+          "t": "【続報】Amazon Ergo：Agent Arenaで米国製オープンウェイトの首位に（Inkling 2 Smallを抜く）。APEX-AgentsでもPass@1 57.2%で米国オープン首位",
+          "u": "https://x.com/arena/status/2128982392966881671"
+        },
+        {
+          "t": "Qwen4-35B-A3B、Agent Arenaでオープン11位（総合46位、実タスク4,500件で1087点）",
+          "u": "https://x.com/arena/status/2128919818762121567"
+        },
+        {
+          "t": "Higgsfield Arenaに正体不明の動画モデル「black-falcon」：最大45秒・1080p",
+          "u": "https://x.com/chetaslua/status/2128974830699749835"
+        },
+        {
+          "t": "Slashy Labs「Prose」：Qwenのオープンウェイトに載せたLoRAで人間らしい文章。ブラインドテストで94%が最上位と評価したと主張",
+          "u": "https://x.com/threepointone/status/2128868674392240484"
+        },
+        {
+          "t": "PaddleOCR-VL-1.8の技術レポート（vLLMが紹介）",
+          "u": "https://x.com/vllm_project/status/2128920538513125605"
+        },
+        {
+          "t": "Tencent「HyProver」：数学の未解決問題に挑むエージェント群をオープンソース化",
+          "u": "https://x.com/TeksEdge/status/2128957520752636180"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論",
+      "items": [
+        {
+          "t": "Qwen4-35B-A3BがLM Studio（約22GB）とOllamaに登場",
+          "u": "https://x.com/lmstudio/status/2128886385926914152"
+        },
+        {
+          "t": "llama.cppでQwen4のMTPによる推測デコード（--spec-type draft-mtp）",
+          "u": "https://x.com/ggerganov/status/2128731264601747584"
+        },
+        {
+          "t": "Qwen4のMTP（8bit）はドラフト2トークンが最良、DGX Sparkで約34%高速化との検証",
+          "u": "https://x.com/mervenoyann/status/2128943742493053132"
+        },
+        {
+          "t": "Qwen4-35B-A3B：約10年前のTesla P40で毎秒70トークン、RTX 3090で195トークン。3090ではStrataが198、llama.cppが113との比較も",
+          "u": "https://x.com/TeksEdge/status/2128889296673522094"
+        },
+        {
+          "t": "Qwen4-35B-A3Bの2ビット量子化：重み14GBでほぼ性能を保つとの検証",
+          "u": "https://x.com/TeksEdge/status/2128912221690270142"
+        },
+        {
+          "t": "Prince Canuma「Nativ v1」：ローカルAIを開発者が組み込み・配布しやすくするツール",
+          "u": "https://x.com/Prince_Canuma/status/2128906219561664573"
+        },
+        {
+          "t": "llama.cppがIntel AI PCのNPUでMoEに対応",
+          "u": "https://x.com/TeksEdge/status/2128708375798333504"
+        },
+        {
+          "t": "Amazon Ergo（1.1T）を368GBのGGUFにしてローカルで実行",
+          "u": "https://x.com/TeksEdge/status/2128866922372407482"
+        },
+        {
+          "t": "約10年前のTesla V100で、新しいオープンソースLinuxドライバにより実測1TB/s超のVRAM帯域",
+          "u": "https://x.com/TeksEdge/status/2128753671622086769"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "Anthropic、Claude Managed Agentsやワークスペース、メンバー、環境、ボールトなどをコードで定義できるTerraformプロバイダ（パブリックベータ）",
+          "u": "https://x.com/ClaudeDevs/status/2128621163396088106"
+        },
+        {
+          "t": "MCP、1週間で50億回のツール呼び出し。TypeScript SDKの累計ダウンロードは24億（1年前は1,900万）",
+          "u": "https://x.com/dsp_/status/2128564366324691392"
+        },
+        {
+          "t": "Google Workspace：エージェントは古いREST APIではなくMCPサーバーかWorkspace CLI経由に。2027年2月から適用との報告",
+          "u": "https://x.com/HermesWatcher/status/2128866952898924820"
+        },
+        {
+          "t": "Gemini「Decisions API」の入門ガイド：yes/no・選択・ルーブリックの校正済みスコアを1回最大1,000件",
+          "u": "https://x.com/GoogleAIStudio/status/2128941754313269431"
+        },
+        {
+          "t": "Hugging Face「Containers」：OCI・Dockerイメージをモデルやデータセット、Spacesの隣に置ける",
+          "u": "https://x.com/huggingface/status/2128879369602867696"
+        },
+        {
+          "t": "TanStack「Oracles」（早期プレビュー）：ソフトの「法則」を定義し、プロパティベーステストやファジングでエージェント製コードのバグを探す。100以上のリポジトリでバグを発見",
+          "u": "https://x.com/tan_stack/status/2128576101886918883"
+        },
+        {
+          "t": "AWS「Ops Agent」（旧DevOps Agent）と、上限で支出を止めるAmazon Bedrockの予算機能",
+          "u": "https://x.com/awscloud/status/2128640431026020457"
+        },
+        {
+          "t": "Vercel Racing：Sandbox上でモデルがドライバーを学習させるゲーム（Workflow・AI Gatewayを利用）",
+          "u": "https://x.com/vercel/status/2128920994689454100"
+        },
+        {
+          "t": "SpaceXSI「Grok for Builders」：Grokで開発する開発者やOSSメンテナ向けプログラム",
+          "u": "https://x.com/GrokInsider/status/2128925451754016780"
+        },
+        {
+          "t": "Grok Bot：米国でユーザーの代わりに電話をかける機能（番号確認と承認が必要）、Apple Healthコネクタ。1.8.0の準備も報告",
+          "u": "https://x.com/testingcatalog/status/2128964252572819628"
+        },
+        {
+          "t": "Epochal「Live Search」：エージェント向けのリアルタイム検索API。3か月で2,000億ページ超の索引、1日100億ページ追加",
+          "u": "https://x.com/epochal/status/2128537055487828092"
+        },
+        {
+          "t": "Octen Search、Artificial Analysisの検索指数で86点の首位",
+          "u": "https://x.com/ArtificialAnlys/status/2128667649391611940"
+        },
+        {
+          "t": "Linear「Documents」：プロジェクトやイシューと一体のMarkdownエディタ",
+          "u": "https://x.com/linear/status/2128566508284502289"
+        },
+        {
+          "t": "Pipedreamがハッキング被害との投稿",
+          "u": "https://x.com/AndrewCurran_/status/2128980766218747996"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Grok Buildなど",
+      "items": [
+        {
+          "t": "Claudeデスクトップ：有料プランでClaudeにフォルダのCLAUDE.mdを書かせ、アプリ内で編集できるように。メモリやsettings.jsonも環境パネルで",
+          "u": "https://x.com/testingcatalog/status/2128978584278819285"
+        },
+        {
+          "t": "Claudeのウェブ版・デスクトップ版にサイドバーの新デザイン（ベータ、旧表示にも戻せる）",
+          "u": "https://x.com/testingcatalog/status/2128850976639488013"
+        },
+        {
+          "t": "ClaudeがApple Watchに対応：iPhoneアプリを更新すると音声で会話、無料プランを含む全プラン",
+          "u": "https://x.com/claudeai/status/2128507514912407674"
+        },
+        {
+          "t": "Anthropic、更新情報をまとめたclaude.com/changelogを開設（段階・製品・モデルで絞り込み）",
+          "u": "https://x.com/dfeinition/status/2128573256319844440"
+        },
+        {
+          "t": "Claude Code 2.1.336でCLIの変更182件との分析。2.1.337ではシステムプロンプトが約1.8万トークン増え、アーティファクトのプレビューが廃止との報告",
+          "u": "https://x.com/icanflyD/status/2128716222699311180"
+        },
+        {
+          "t": "Codex CLI 0.174.0：ターミナルからクラウドのチャット（codex --cloud）、シンボリックリンク経由で権限をすり抜けられた不具合の修正など",
+          "u": "https://x.com/lenny_enderle/status/2128712153217610086"
+        },
+        {
+          "t": "Artificial Analysis：Codexの中では一部のモデルの推論が「原始人のような」電報調の断片に切り替わる",
+          "u": "https://x.com/ArtificialAnlys/status/2128739624462012520"
+        },
+        {
+          "t": "Grok Build CLI 1.0.104／TUI 2.0.13：Grokからコピーした表がOutlookなどに表形式で貼れるように",
+          "u": "https://x.com/GrokInsider/status/2128911902247985168"
+        },
+        {
+          "t": "【噂】Sonnet 5.6（Sonnet Next）のリリースが近いとの観測。画像の隅に隠れた「9」からGrok 4.8が12月9日に出るとの推測も",
+          "u": "https://x.com/kimmonismus/status/2128916494247473663"
+        },
+        {
+          "t": "AGENTS.mdの常設指示を消し、自作スキルやプラグインをオプトインにするのが「最近いちばん効いたプロンプト」（Hugging Face社員）",
+          "u": "https://x.com/reach_vb/status/2128948495818133739"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "PreTrainBench：フロンティアのエージェントに言語モデルを一から事前学習させる。最高は平均35.6で、人が学習した同規模のオープンモデルを上回る例も（ELLIS Tübingen・MATSなど）",
+          "u": "https://x.com/maksym_andr/status/2128897445673234587"
+        },
+        {
+          "t": "FantasticML：2026年のML研究の最前線から専門家が確認した48タスク。エージェントが45タスクで人間の最良手法を上回ったが、多くは既存技術の組み合わせ",
+          "u": "https://x.com/Lyubh22/status/2128593269798084631"
+        },
+        {
+          "t": "RevenueBench（Rox AI・Snorkel AI）：営業職の36タスクを通しで評価。首位GPT-6 Astraでもクリーン合格率0.31",
+          "u": "https://x.com/rox_ai/status/2128590620973486121"
+        },
+        {
+          "t": "Liva AI「EQ Arena」：実会話データで音声AIの感情知能（話し方、聞き方、ユーモアなど）を測るリーダーボード",
+          "u": "https://x.com/bigvalleyblue/status/2128927323600679187"
+        },
+        {
+          "t": "NeurIPS論文「Claude Coke」：現在のAIエージェントは自動化された犯罪に押しやられうると指摘",
+          "u": "https://x.com/askalphaxiv/status/2128932402106183849"
+        },
+        {
+          "t": "「AI Agents Enable Mass Profiling」：エージェントは個人情報の78%を突き止め、人間の調査員（55%）を上回った",
+          "u": "https://x.com/dpaleka/status/2128576749609062487"
+        },
+        {
+          "t": "Generative Curriculum Learning：学年別の採点基準で段階的に難しくした合成データで、数学ベンチが3〜6ポイント向上",
+          "u": "https://x.com/pratyushmaini/status/2128891236341981280"
+        },
+        {
+          "t": "Microsoftの論文：正答率の高いLLMでも、自分の答えのどれが間違いかを見分けられないことが多い（特に難問）",
+          "u": "https://x.com/rohanpaul_ai/status/2128988306277048767"
+        },
+        {
+          "t": "US Triage Bench：主要4社のモデルが、米国の患者を適切な受診先に案内できるかを評価",
+          "u": "https://x.com/maishimadamd/status/2128990647709544679"
+        },
+        {
+          "t": "AA-Robotics-Sim：ロボットが動くのは各エピソード1分未満、残りは「考えている」時間",
+          "u": "https://x.com/ArtificialAnlys/status/2128947099534577773"
+        },
+        {
+          "t": "Arena：月200ドルのAIサブスクで最もお得なのはGoogle DeepMindのもの（Agent Arenaのデータから試算）",
+          "u": "https://x.com/arena/status/2128882879937835156"
+        },
+        {
+          "t": "8-World Voxel Art Benchmark：AGENTS.md 1つと3文のプロンプト8つでボクセルアートを競う",
+          "u": "https://x.com/ivanfioravanti/status/2128903637418250673"
+        }
+      ]
+    },
+    {
+      "name": "その他の製品・サービス",
+      "items": [
+        {
+          "t": "Kling AI、AI動画で初めてDolby Visionに対応（4K HDR、Premier以上のプラン）",
+          "u": "https://x.com/Scobleizer/status/2128894818273149090"
+        },
+        {
+          "t": "Seedance 2.5とSand AIの「MAGI-2」の比較が話題",
+          "u": "https://x.com/JSFILMZ0412/status/2128881584501661775"
+        },
+        {
+          "t": "Waymo、自動運転車の認識・計画・制御にAMDの組み込みx86プロセッサを採用（複数年契約）",
+          "u": "https://x.com/vanazadian/status/2128549830540542320"
+        }
+      ]
+    },
+    {
+      "name": "日本語の話題",
+      "items": [
+        {
+          "t": "Qwen4の日本語出力で中国語やハングルが混じる問題を、重みの直接編集で抑えたGGUF。24回答で簡体字の混入14件→0件",
+          "u": "https://x.com/rS_alonewolf/status/2128990360496111690"
+        },
+        {
+          "t": "npaka氏「ローカルLLMのリリース年表」にQwen4-35B-A3Bを追加",
+          "u": "https://x.com/npaka123/status/2128851288872136742"
+        },
+        {
+          "t": "Claude CodeをOllama経由でローカルのQwen4で動かす手順（設定ファイル1つで送り先を変更）",
+          "u": "https://x.com/akibaAIilab/status/2128836254511108582"
+        },
+        {
+          "t": "Claude Code／Codexの新機能まとめ（12/4）",
+          "u": "https://x.com/st_dev0/status/2128640618213830928"
+        },
+        {
+          "t": "Claude Code用スキル「BentoKit」（MIT）：ブランド資料を読んでリリース画像やSNSのカルーセルを作る",
+          "u": "https://x.com/Aruc_N/status/2128992495300214984"
+        },
+        {
+          "t": "富士通「Fujitsu Kozuchi Multi LLM」：企業のプライベート環境で性能・コスト・セキュリティの両立を目指す技術",
+          "u": "https://x.com/gadget_jikkai/status/2128992476614824219"
+        },
+        {
+          "t": "アンドパッド、AIと人で積算を代行するBPOサービスを開始",
+          "u": "https://x.com/shinken_housing/status/2128712945840660748"
+        }
+      ]
+    }
+  ]
+}
