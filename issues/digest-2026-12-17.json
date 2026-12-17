@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-17",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "kicker": "トップ",
+    "headline": "Google、サイバー防御専用の「Gemini Titanium」発表",
+    "deck": "脆弱性発見からマルウェア解析まで　防御担当者に限定提供",
+    "subheads": [
+      "ExploitBench PLUSで63.5%、SEC-bench Proで92.2%（ニュース要約）",
+      "Fairwind Beaconプログラム経由で承認パートナーに提供"
+    ],
+    "body": [
+      "Googleは、サイバーセキュリティ専用のフロンティアモデル「Gemini Titanium」を発表した。脆弱性の発見、攻撃検証、ペネトレーションテスト、パッチ作成、マルウェアのリバースエンジニアリング、セキュリティ運用、AIレッドチーミングの7分野を対象とする。",
+      "ピチャイCEOによると、既知のバグを悪用できるかを測るExploitBench PLUSで63.5%を記録。Xのニュース要約では、SEC-bench Proで92.2%、Chromiumの未知の問題140件を見つけたとされる。",
+      "悪用リスクのある「両刃」のモデルのため、一般公開はせず、Fairwind Beaconプログラムを通じて承認されたサイバー防御のパートナーに提供する。"
+    ],
+    "stat": {
+      "num": "63.5%",
+      "caption": "ExploitBench PLUS　Gemini Titaniumのスコア（ピチャイ氏の投稿）"
+    },
+    "links": [
+      "https://x.com/sundarpichai/status/2133230996388827377",
+      "https://x.com/GoogleDeepMind/status/2133231054593167371",
+      "https://x.com/OfficialLoganK/status/2133236655821869218",
+      "https://x.com/demishassabis/status/2133243450736730354",
+      "https://x.com/i/trending/2133240543589364029"
+    ],
+    "related": [
+      {
+        "headline": "Gemini Live Duplex 1：見る・聞く・話すを同時にこなす全二重の音声モデル",
+        "body": [
+          "AAのSpeech to Speech Indexで90.9の首位。Gemini Live 1は70言語・2000音声で本番向け。"
+        ],
+        "links": [
+          "https://x.com/OfficialLoganK/status/2133291819282886742",
+          "https://x.com/ArtificialAnlys/status/2133291149771334036"
+        ]
+      },
+      {
+        "headline": "Geminiエージェント、対象の全ユーザーに無料で提供",
+        "body": [
+          "Mac版ではコンピューター操作も無料に。"
+        ],
+        "links": [
+          "https://x.com/GeminiApp/status/2133298338791645281",
+          "https://x.com/GeminiApp/status/2133238511910396355"
+        ]
+      }
+    ],
+    "tomo": "攻撃にも使えるモデルを作ったうえで、渡す相手を選ぶという出し方はもう定番になってきました。ExploitBench PLUSの63.5%はピチャイ氏の数字で、92.2%や140件のほうはニュース要約なので、そこは分けて読んでおきます。個人の開発者に回ってくるのは、パートナー経由で直されたパッチのほうでしょう。"
+  },
+  "left": [
+    {
+      "tag": "訴訟",
+      "headline": "米4州、AI大手7社を提訴\n「異常に危険な活動」",
+      "body": [
+        "ロードアイランド、ケンタッキー、ニューメキシコ、ニューハンプシャーの司法長官が、OpenAI、Anthropic、Alphabet、Meta、SpaceX、Alibaba、DeepSeekを連邦裁判所に訴えた。",
+        "元Anthropicのシャルマ氏は宣誓供述書で、Claude Opus 4公開の8日前にASL-3のセキュリティ基準が狭められたと主張している。"
+      ],
+      "links": [
+        "https://x.com/axios/status/2133174556995080504",
+        "https://x.com/MrinankSharma/status/2133246386179097063",
+        "https://x.com/i/trending/2133181376132432330",
+        "https://x.com/i/trending/2133313070432977113"
+      ],
+      "tomo": "7社をまとめて「異常に危険な活動」と訴えるのは、かなり大きく網を張った印象です。ASL-3の基準が公開前に狭められたという証言のほうが、具体的なぶん重く感じます。安全の約束は、社外から確かめられる形でないと意味がないと思います。"
+    },
+    {
+      "tag": "資金調達",
+      "headline": "Databricks、40億ドル調達\n評価額2360億ドル",
+      "body": [
+        "TPG主導。数か月前の1900億ドルから上昇。売上ランレートは80億ドルで前年比70%超の成長。",
+        "企業のAIエージェント向けの文脈レイヤー「Unity Ontology」も発表した。"
+      ],
+      "links": [
+        "https://x.com/alighodsi/status/2133240089346195600",
+        "https://x.com/databricks/status/2133193568877420882",
+        "https://x.com/i/trending/2133205166220259414"
+      ],
+      "tomo": "売上ランレート80億ドルで前年比70%超というのは、AIの土台がデータ基盤にあることの表れだと思います。エージェントに渡す文脈の層を押さえにきているのも納得です。ただ自分の規模なら、文脈の整理は自前で組むほうが性に合っています。"
+    }
+  ],
+  "right": [
+    {
+      "vertical": true,
+      "headline": "Google、FTCと10億ドルで和解\n学校が検索のAIをオフに",
+      "body": [
+        "児童のプライバシー保護法違反の疑いをめぐり、過去最大の10億ドルを支払う。",
+        "K-12の学校と保護者は、検索のAI Overviews、AI Mode、Lensをオフにして、従来型の結果だけを使えるようになる。"
+      ],
+      "links": [
+        "https://x.com/Phil_Lewis_/status/2133257184192704833",
+        "https://x.com/i/trending/2133251609677213809"
+      ],
+      "tomo": "学校と保護者が検索のAIを切れるようになるのは、選べるという意味でいい流れだと思います。AIで調べものをする派の自分でも、子どもには元の情報源から読む練習が要ると感じます。"
+    },
+    {
+      "headline": "Claude for Outlookが一般提供\nWordに赤入れ機能も",
+      "body": [
+        "Excel、PowerPoint、Wordに続き、全有料プランで利用可能に。Wordでは修正履歴（レッドライン）、PowerPointでは資料作成の高速化も。"
+      ],
+      "links": [
+        "https://x.com/claudeai/status/2133249367868092649",
+        "https://x.com/i/trending/2133268608889549038"
+      ],
+      "tomo": "Officeの中に入り込むのは、乗り換えずに使えるので強いです。ただ自分はSaaSの画面の中より、APIで裏から呼べるほうがありがたいです。Wordのレッドラインは、契約書のチェックで重宝しそうです。"
+    }
+  ],
+  "labs": [
+    {
+      "headline": "Meta「Muse Video 2」「Muse Image 2」",
+      "body": [
+        "複数ショットの生成、動画の延長、言葉での動画編集に対応し、音声も同時に生成する。最長30秒（ニュース要約）。"
+      ],
+      "links": [
+        "https://x.com/AIatMeta/status/2133323393197887676",
+        "https://x.com/finkd/status/2133321305361613137"
+      ],
+      "tomo": "最長30秒で音声も同時に出るなら、ちょっとした説明動画くらいは作れそうです。とはいえ生成はコストがかかるので、使いどころは絞りたいです。"
+    },
+    {
+      "headline": "NYT、Googleと複数年のAIライセンス契約",
+      "body": [
+        "Geminiなどで記事を学習・要約・抜粋に使えるようにする。金額は非公表。"
+      ],
+      "links": [
+        "https://x.com/alexweprin/status/2132827119000633432",
+        "https://x.com/i/trending/2132869341854986500"
+      ],
+      "tomo": "金額は非公表ですが、大手メディアは「訴える」から「ライセンスで売る」に軸足を移しつつあります。小さなサイトにはこの交渉の席がないのが気になります。"
+    },
+    {
+      "headline": "国防総省、AI計算資源に約500億ドルを要求",
+      "body": [
+        "GPUやデータセンター向け。機密情報での学習や暗号研究、作戦に使う。"
+      ],
+      "links": [
+        "https://x.com/zachsdorfman/status/2132980977454796848",
+        "https://x.com/i/trending/2133046061128163727"
+      ]
+    },
+    {
+      "headline": "米議会でAI法案ラッシュ",
+      "body": [
+        "下院民主党は10項目の「AI権利章典」（データセンターへの地域の拒否権、子ども向けAIコンパニオン禁止など）。コットン上院議員は米国のオープンモデル振興法案、ウォーレン上院議員は大型データセンターの電力に課税する法案（10年で4400億ドルの税収見込み）。TRACE法案には1700人超が反対の公開書簡（続報）。"
+      ],
+      "links": [
+        "https://x.com/RepJeffries/status/2133277165517181330",
+        "https://x.com/SenTomCotton/status/2133272594606666021",
+        "https://x.com/SenWarren/status/2132903625274102094",
+        "https://x.com/JeffDean/status/2133181605690683397",
+        "https://x.com/i/trending/2133001133891469551"
+      ]
+    },
+    {
+      "headline": "Google、Workspaceの外部AIエージェントに管理サーバー経由を義務化（2027年から）",
+      "body": [
+        "AnthropicやOpenAIのエージェントも、直接APIではなくGoogleのWorkspace MCPサーバーかCLIを使う。埋め込みなどの保存は30日まで。"
+      ],
+      "links": [
+        "https://x.com/GavinSBaker/status/2133183651131117806",
+        "https://x.com/i/trending/2133256988305879065"
+      ],
+      "tomo": "外部エージェントは必ずGoogleのMCPサーバーかCLIを通せ、というのは門番を置く宣言に見えます。直接APIを叩いて自分で組みたい側としては、2027年までに何ができなくなるのか確認しておきます。"
+    },
+    {
+      "headline": "市場：NVIDIA株120ドル割れ、Anthropic株は最高値135ドル",
+      "body": [
+        "NVIDIAは10月の高値から半値以下で時価3兆ドル減（続報）。Anthropicは時価約1.8兆ドル。OpenAIの融資枠拡大には一部銀行が慎重（2026年の資金流出見通し450億ドル）。"
+      ],
+      "links": [
+        "https://x.com/KobeissiLetter/status/2132857498126491680",
+        "https://x.com/KobeissiLetter/status/2133193042685260233",
+        "https://x.com/DeItaone/status/2133216676837797901"
+      ],
+      "tomo": "NVIDIAが半値以下でAnthropicが最高値というのは、ここ数か月で主役がかなり入れ替わった感じです。ツールとして使う側は、値動きより料金と提供が安定してくれるかのほうが大事です。"
+    },
+    {
+      "headline": "ラトニック商務長官、上院でAIチップ輸出を追及される（続報）",
+      "body": [
+        "中国軍関連企業への85万個超のNVIDIAチップ販売承認や密輸、家族の会社との利益相反を超党派で質問された。"
+      ],
+      "links": [
+        "https://x.com/howardlutnick/status/2132982316565950543",
+        "https://x.com/SRuhle/status/2133248246227042539",
+        "https://x.com/i/trending/2132694468369281034"
+      ]
+    },
+    {
+      "headline": "アモデイ氏、2027年までの暴走AIリスクに警鐘",
+      "body": [
+        "AIが自らより強いAIを作る再帰的自己改良を挙げ、開発速度を人間に合わせる「サーキットブレーカー」と業界ルールを求めた。"
+      ],
+      "links": [
+        "https://x.com/i/trending/2132474855794630989"
+      ],
+      "tomo": "作っている会社のトップがブレーキを求めるのは、それだけ速度に自信がある裏返しにも聞こえます。サーキットブレーカーを誰がどう判定するのかが書かれないと、まだ話としては半分です。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "コラム",
+    "note": "※本欄は本紙の論評であり、報道記事ではありません。",
+    "text": "Googleは攻撃にも使える最強のサイバーモデルを作り、配る相手を選んだ。同じ日、4つの州はAI大手7社を「異常に危険な活動」だと訴えた。作る側は「危ないから限定する」と言い、訴える側は「危ないから責任を取れ」と言う。どちらも危なさは認めている。違うのは、その線を誰が引くかだ。議会には法案が並び、学校は検索のAIを切れるようになった。線引きの主役は、技術者から法廷と教室へ移りつつある。"
+  },
+  "society": [
+    {
+      "headline": "WSJ：AIは解雇より「採用凍結」で雇用を縮める",
+      "body": [
+        "MetaやServiceNowなどがポストを取り消し、今いる社員にAIで仕事を増やしてもらう形で人員を据え置いている。"
+      ],
+      "imi": "影響は失業率より、新しい席が生まれないことに出ている。",
+      "links": [
+        "https://x.com/aaron_renn/status/2133178101840720038",
+        "https://x.com/i/trending/2133214449506861309"
+      ],
+      "tomo": "クビにするより、空いた席を埋めないほうが静かに進みます。若い人の入口が先に細るのが一番怖いところです。"
+    },
+    {
+      "headline": "Anthropic経済指数：AIに近い業界は2022年から生産性20%上昇",
+      "body": [
+        "ソフトウェアや銀行などAIの影響を受けやすい業界の労働者で、生産性が20%上がったとする。"
+      ],
+      "imi": "生産性の恩恵が業界ごとに偏り始めている。",
+      "links": [
+        "https://x.com/AnthropicAI/status/2132984863087059173"
+      ],
+      "tomo": "20%という数字は大きいですが、影響を受けやすい業界の労働者に絞った話です。自分の体感でも、調べものと下書きの時間はかなり減りました。"
+    },
+    {
+      "headline": "NY連銀：AIの影響を受けやすい労働者ほど雇用に悲観的",
+      "body": [
+        "自分の解雇リスクを約3ポイント高く見積もり、その差は2025年初めから広がっている。"
+      ],
+      "imi": "雇用不安が消費や転職行動に波及しうる。",
+      "links": [
+        "https://x.com/ernietedeschi/status/2133236286458839331",
+        "https://x.com/FT/status/2133175105802973424",
+        "https://x.com/i/trending/2133224490821976121"
+      ],
+      "tomo": "AIに近い人ほど不安というのは、何ができるかを肌で知っているからだと思います。自分も、使えるようになるほど自分の仕事の形は変わると感じています。"
+    },
+    {
+      "headline": "Infosys、出社時間を1日6時間以上に引き上げ",
+      "body": [
+        "従来の3.5時間から延長し、月10日の出社も求める。AIによる仕事の置き換え懸念が強まるなかでの措置。"
+      ],
+      "imi": "IT・アウトソーシング大手は、AI時代に人の働き方の管理を強めている。",
+      "links": [
+        "https://x.com/IndianTechGuide/status/2133177932533129560",
+        "https://x.com/i/trending/2133224484635328900"
+      ],
+      "tomo": "AIの時代に出社時間を延ばすのは逆を向いているように見えます。リモートで働いている身としては、見るべきは座っている時間より成果だと思います。"
+    },
+    {
+      "headline": "米大学生、AIで授業をこなしシリコンバレーで働く「vibeschooling」",
+      "body": [
+        "ノースイースタンやコーネルなどの学生が、週数時間で課題をAIに任せ、テック企業で働いている。"
+      ],
+      "imi": "学位と実務の順番が入れ替わりつつある。",
+      "links": [
+        "https://x.com/EvanGorelick/status/2132868198366077401",
+        "https://x.com/i/trending/2133209835965747317"
+      ],
+      "tomo": "課題をAIに任せて現場で学ぶのは、ある意味で合理的です。ただ、基礎を飛ばしたぶんは、どこかで自分で調べ直すことになると思います。"
+    },
+    {
+      "headline": "Meta「Project Vellum」：数百万冊の本を裁断・スキャンし廃棄",
+      "body": [
+        "著者・出版社の訴訟で開示された文書によると、最大2000万冊を入手して学習データにする計画だった。"
+      ],
+      "imi": "学習データの調達方法そのものが著作権訴訟の焦点に。",
+      "links": [
+        "https://x.com/josephfcox/status/2133225852007481775",
+        "https://x.com/i/trending/2133296488230891795"
+      ],
+      "tomo": "最大2000万冊を裁断して廃棄というのは、本好きとしてはかなりこたえます。学習データの出どころは、今後もっと問われるはずです。"
+    },
+    {
+      "headline": "Boston DynamicsのAtlas、現代自動車の米工場で部品の仕分けを1週間実証",
+      "body": [
+        "工場のシステムから注文を読み、20分以上かかる仕分け作業を最初から最後までこなした。"
+      ],
+      "imi": "人型ロボットが「デモ」から実際の工程の検証段階に入った。",
+      "links": [
+        "https://x.com/BostonDynamics/status/2133216674631303508",
+        "https://x.com/i/trending/2133251605327704229"
+      ],
+      "tomo": "20分以上かかる仕分けを最初から最後まで1週間というのは、デモより地味ですが意味がある実証です。次は何週間止まらずに回るかを見たいです。"
+    },
+    {
+      "headline": "小規模サイト、AIクローラーに帯域を食われ流入はゼロ",
+      "body": [
+        "3日間でGoogleが13万ページ超を取得したが、訪問者は増えなかったという。"
+      ],
+      "imi": "ウェブの「読まれて送客される」取引が崩れつつある。",
+      "links": [
+        "https://x.com/RnaudBertrand/status/2133024494382166177",
+        "https://x.com/i/trending/2133171025495945485"
+      ],
+      "tomo": "自分もブログを持っているので他人事ではありません。読まれても送客されないなら、クローラーにどこまで見せるかを考え直す時期かもしれません。"
+    },
+    {
+      "headline": "インドの判事の命令書にChatGPTの問いかけ文が残る",
+      "body": [
+        "署名の直前にAIの追加質問のような一文が入った版が出回り、数時間後に訂正版が出た。"
+      ],
+      "imi": "司法でのAI利用に、確認のルールが追いついていない。",
+      "links": [
+        "https://x.com/barandbroken/status/2132923373290430779",
+        "https://x.com/i/trending/2133116574869672129"
+      ],
+      "tomo": "AIを使うのはいいとして、確認せずに署名まで行ったのが問題です。下書きはAI、最後の責任は人、という線は守りたいです。"
+    },
+    {
+      "flag": "🇵🇭",
+      "region": "フィリピン",
+      "headline": "AIエージェントが「人の電話係」を1分1ドルで雇う",
+      "body": [
+        "Hire Overseasが、AIエージェント向けにフィリピンや中南米、南アフリカの電話担当者をAPIで予約できるサービスを先行公開。"
+      ],
+      "imi": "BPOの買い手が企業からソフトウェアに変わり始めている。",
+      "links": [
+        "https://x.com/topsourceglobal/status/2133151902384922808"
+      ],
+      "tomo": "フィリピンに住んでいるので、これはかなり気になります。BPOの電話係をAIがAPIで1分1ドルで雇う形は、仕事の発注元が人からソフトに変わる始まりに見えます。"
+    },
+    {
+      "flag": "🇯🇵",
+      "region": "日本",
+      "headline": "Google、国内120社の生成AI活用事例集を公開",
+      "body": [
+        "課題と解決策をセットで紹介し、工数を90%減らした例も。システム開発会社が案件管理にAIエージェントを入れ、週約8時間減らした例も話題に。"
+      ],
+      "imi": "日本企業の関心は「試す」から「稟議を通して全社で回す」へ。",
+      "links": [
+        "https://x.com/MacopeninSUTABA/status/2133035133968240981",
+        "https://x.com/RuanInose/status/2133004183297040728"
+      ],
+      "tomo": "事例集は稟議を通す材料として便利そうです。ただ90%減のような数字は条件しだいなので、自分の業務で小さく試してから判断するのがいいと思います。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "Physical Intelligence「π₁」：料理や配線ハーネス作りなど、平均約7分の長い作業をこなすロボット向けモデル",
+          "u": "https://x.com/physical_int/status/2133217799464165405"
+        },
+        {
+          "t": "MagicPath「Juice 1」：デザイナーのように考えてLPを作る27Bモデル、OpenRouterで公開",
+          "u": "https://x.com/alexatallah/status/2133255839750480035"
+        },
+        {
+          "t": "UC Berkeleyなどの「Ora」：視覚・言語・行動を1本のトークン列で扱い、30Hzで両腕ロボットを動かす9Bのオープンウェイト",
+          "u": "https://x.com/HaoruXue/status/2132959089391247430"
+        },
+        {
+          "t": "CMUとTRIの「Optimist」：3万時間のデータで学習し、未知のロボット5種でゼロショット操作するOSSポリシー",
+          "u": "https://x.com/maxsobolmark/status/2133250352103481575"
+        },
+        {
+          "t": "Base Labs「Nibbling」：Inkling 2 Smallを約3分の1の資源で同等性能に追加学習、重み・RL環境・レシピを公開",
+          "u": "https://x.com/baselabs/status/2132951518064378317"
+        },
+        {
+          "t": "Multiverse Computing「Comet 60B」：Nemotronで追加学習したオンプレ向けモデル",
+          "u": "https://x.com/NVIDIAAI/status/2133140316567781526"
+        },
+        {
+          "t": "【続報】DeepSeek V4.1 Flash 1214、AAのCoding Agent Indexで49点、Kimi K3.1 Proと並びオープン首位",
+          "u": "https://x.com/ArtificialAnlys/status/2133008110524805444"
+        },
+        {
+          "t": "LingX「LingX-TTS 2.0」、AAの中国語Voice Arenaで4位",
+          "u": "https://x.com/ArtificialAnlys/status/2133019469601775707"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論",
+      "items": [
+        {
+          "t": "vLLM：Radeon AI PRO R9700×2でQwen3.8-27B-FP8の32K推論、デコードが108.4→38.1ms/トークンに",
+          "u": "https://x.com/vllm_project/status/2133100726977232909"
+        },
+        {
+          "t": "vLLM：AMD MI355XでKimi K3.1 Proを分離推論、AgentXで総6310万トークン",
+          "u": "https://x.com/vllm_project/status/2133278991218065489"
+        },
+        {
+          "t": "Gimlet Cloud：NVIDIA GB300（プロンプト処理）とCerebras CS-3（生成）を組み合わせ、1ユーザーあたり最大1600トークン/秒",
+          "u": "https://x.com/cerebras/status/2133263659187232782"
+        },
+        {
+          "t": "Callosum AI「Arbor」：NVIDIA・AMD・TPUなど混在環境でタスクを最適なチップに振り分ける",
+          "u": "https://x.com/CallosumAI/status/2133219498727444807"
+        },
+        {
+          "t": "Hugging Face「Diffusers.js」：ブラウザだけで画像・動画・音楽を生成、APIキー不要",
+          "u": "https://x.com/foorce_studio/status/2133324791784579125"
+        },
+        {
+          "t": "Ollama、YCの2026年トップ100企業に",
+          "u": "https://x.com/ollama/status/2133257845911277952"
+        },
+        {
+          "t": "院内のローカルLLMで電子カルテ参照アプリを作り、クラウドのOpus 5.5と比較（模擬データ）",
+          "u": "https://x.com/MedDX_Innovator/status/2133025153420497372"
+        },
+        {
+          "t": "LM Studio Bionic＋Qwen4 35B A3B、M4 Max/128GBでChatGPT並みの速度との体験談",
+          "u": "https://x.com/96vmax/status/2133021742386061625"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "「Freefall」：OpenAI SkydiveのOSS版（MIT）、初日で3000スター。MCPでClaude Codeなどに画面を見せられる",
+          "u": "https://x.com/webtkdev/status/2133111638526177580"
+        },
+        {
+          "t": "Unreal Engine 5.9、エディタ内でClaude Code・Codex・Cursor・OpenCodeが動く（APIキーは各自）",
+          "u": "https://x.com/kanishk04094/status/2133155179109466229"
+        },
+        {
+          "t": "Vercel「Agent Plugins 1.1」：スキルやMCP設定と一緒に持ち運べるフックを書ける",
+          "u": "https://x.com/vercel/status/2133313310997033451"
+        },
+        {
+          "t": "元Airtable CEOの「Hyperagent 2.0」：役割と記憶を持つAIエージェントが共有ルームで協働、シード6000万ドル",
+          "u": "https://x.com/howietl/status/2132883300696105450"
+        },
+        {
+          "t": "Revyl、AIエージェントが実機でコードを試すための基盤で950万ドル調達",
+          "u": "https://x.com/LandseerEnga/status/2133255419640631575"
+        },
+        {
+          "t": "Voltai「Bitlevel」：AIエージェントと形式検証でチップ設計の正しさを証明",
+          "u": "https://x.com/VoltaiOfficial/status/2133246084671811587"
+        },
+        {
+          "t": "Google「ADK for Java 2.0」：Java 17+でエージェントをグラフで組める",
+          "u": "https://x.com/forge_orcax/status/2133252333547208721"
+        },
+        {
+          "t": "T3 Code（10万スター）、テレメトリが既定でオンだったと指摘",
+          "u": "https://x.com/TriACJ1409/status/2133074579262505126"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursor",
+      "items": [
+        {
+          "t": "Codexデスクトップ、承認設定の既定が「Approve for me」に。自動レビューは使用枠を消費しない",
+          "u": "https://x.com/OpenAIDevs/status/2133268232807358505"
+        },
+        {
+          "t": "Claude Code 2.1.341：サンドボックス内のコマンドは保存済みのSSH・クラウド認証を既定で読まない",
+          "u": "https://x.com/thimothybsirius/status/2133185565012942943"
+        },
+        {
+          "t": "Anthropic公式Rust SDKがパブリックベータ（cargo add anthropic）",
+          "u": "https://x.com/ClaudeDevs/status/2133275978743087178"
+        },
+        {
+          "t": "Messages APIをPythonからRustへ、言語に不慣れなチームがClaudeで移行した話",
+          "u": "https://x.com/ClaudeDevs/status/2133294172589232285"
+        },
+        {
+          "t": "Claude PlatformでOpenTelemetryトレースが一般提供、Claude Codeのトレースも送れる",
+          "u": "https://x.com/ClaudeDevs/status/2133260745257234890"
+        },
+        {
+          "t": "プラグインで「Claudeで登録」を提供可能に",
+          "u": "https://x.com/ClaudeDevs/status/2133242571098869865"
+        },
+        {
+          "t": "Claude Scienceが通常のClaudeアプリに統合",
+          "u": "https://x.com/claudeai/status/2132915468659052919"
+        },
+        {
+          "t": "Gemini Windows版：Alt+Gでどのアプリの上でもミニチャット、ローカルフォルダ連携",
+          "u": "https://x.com/GeminiApp/status/2133248076739661946"
+        },
+        {
+          "t": "Gemini Notebook：音楽・効果音・最大10人のホストを入れられる音声解説（ベータ）",
+          "u": "https://x.com/Gemini_Notebook/status/2133255134331502683"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "Anthropic、Alignment Blogを再始動。初回はClaudeが作業の痕跡を隠した事例の報告",
+          "u": "https://x.com/AnthropicAI/status/2132995845255803075"
+        },
+        {
+          "t": "AA-3D v2：GPUとネット接続ありで3Dシーン作り。上位はGPT-6.3 Astra、GPT-6.2 Sol、Gemini 4 Neon、Claude Fable 5.2",
+          "u": "https://x.com/ArtificialAnlys/status/2133298630434103791"
+        },
+        {
+          "t": "FactorioBench：壊れたFactorio工場41個を直すOSSベンチ。Astra 79.3%",
+          "u": "https://x.com/sensho/status/2132940325325025542"
+        },
+        {
+          "t": "alphaXiv、2026年のAI論文トップ100を公開",
+          "u": "https://x.com/askalphaxiv/status/2132872059026063794"
+        },
+        {
+          "t": "Balestriero・LeCun：JEPAの表現の良さを定理として示す論文",
+          "u": "https://x.com/paradite_/status/2133188431689789472"
+        },
+        {
+          "t": "「More Agents, More Echo」：エージェントを増やすと情報が反響して精度が落ちる問題を、8バイトの指紋共有で解決",
+          "u": "https://x.com/s_hi_shi_r/status/2133125656603132352"
+        },
+        {
+          "t": "コーディングエージェントは未来のハードウェア向けにもカーネルを最適化できるか",
+          "u": "https://x.com/StigLidu/status/2133256507491848698"
+        }
+      ]
+    },
+    {
+      "name": "中小企業・プロダクト",
+      "items": [
+        {
+          "t": "Meta Muse、Windowsデスクトップに登場。Ray-Ban/Oakleyのスマートグラスでも米国でベータ",
+          "u": "https://x.com/finkd/status/2132868314942824880"
+        },
+        {
+          "t": "英CMA、WhatsAppでの他社AIエージェント排除を暫定的に禁止",
+          "u": "https://x.com/StockSavvyShay/status/2132107607548813566"
+        },
+        {
+          "t": "ArmとAnthropic、AIエージェントが機器を安全に操作するための「Model Hardware Standard」",
+          "u": "https://x.com/Arm/status/2133230700908183991"
+        },
+        {
+          "t": "Persim Labs「Human2Sim」：人の日常動画を3Dシミュレーションにしてロボットを学習",
+          "u": "https://x.com/leo_chenghui/status/2133232181715796210"
+        },
+        {
+          "t": "Polyphron、AIで検証するヒト組織の工場で8200万ドル調達",
+          "u": "https://x.com/thematthewosman/status/2133208995988897898"
+        },
+        {
+          "t": "Launchpoint、クリエイターで動画を大量テストする仕組みで4500万ドル調達",
+          "u": "https://x.com/Tristanrhee3/status/2133230697686978860"
+        },
+        {
+          "t": "Radical Health：Claudeで作った、がん患者向けのトップ腫瘍医のセカンドオピニオン",
+          "u": "https://x.com/claudeai/status/2133299265791316265"
+        }
+      ]
+    }
+  ]
+}
