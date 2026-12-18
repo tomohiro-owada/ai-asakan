@@ -1,0 +1,412 @@
+{
+  "date": "2026-12-18",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "kicker": "トップ",
+    "headline": "Anthropic、「Claude Conjectures」公開\n分子生物学の検証に最大1億ドル助成",
+    "deck": "Claudeと数万件の候補発見を生成　最初の数百件を科学界へ開放",
+    "subheads": [
+      "実験による実証研究に最大1億ドルの助成金を提供",
+      "デスクトップ向け音声入力「Quick Write」もベータ公開"
+    ],
+    "body": [
+      "Anthropicは、Claudeと協働して分子生物学分野で数万件の候補発見（candidate discoveries）を生み出したと発表し、その最初の数百件を「Claude Conjectures」として公開した。",
+      "同社はあわせて、科学者がこれらの仮説を実験室で検証するための研究助成金として、最大1億ドルを提供する方針を明らかにした。",
+      "同日にはClaudeデスクトップアプリでショートカット長押しによりPC上のほぼあらゆるアプリに音声入力・返信下書きができる「Quick Write」のベータ提供（Free/Pro/Max/Ultra対象）や、Claude Platform向けの「ゼロデータ保持（ZDR）＋Enterprise Frontier Safeguards」のパブリックベータも開始している。"
+    ],
+    "stat": {
+      "num": "$100M",
+      "caption": "Claude Conjecturesの実験検証に向けた最大助成額"
+    },
+    "links": [
+      "https://x.com/AnthropicAI/status/2133613460378243115",
+      "https://x.com/claudeai/status/2133624240683589660",
+      "https://x.com/claudeai/status/2133640163351777650"
+    ],
+    "related": [
+      {
+        "headline": "Google DeepMind、医療向けオープン埋め込みモデル「EmbeddingGemma for Biomedicine」",
+        "body": [
+          "Gemma 4ベースでX線画像・診療記録・ガイドライン・単一細胞データを統合検索。機密データを閉域ネットワーク内に保ったまま医療アプリへ組み込める。"
+        ],
+        "links": [
+          "https://x.com/GoogleDeepMind/status/2133608262620561906",
+          "https://x.com/sundarpichai/status/2133608343839400353"
+        ]
+      }
+    ],
+    "tomo": "仮説を数万件出すより、実験室で確かめるほうがはるかに大変なので、最大1億ドルの助成金までセットにしたのは筋が通っています。日常使いの目線だと、ショートカット長押しでどのアプリにも音声入力できる「Quick Write」のほうが先に試したいです。"
+  },
+  "left": [
+    {
+      "tag": "政策",
+      "headline": "米ホワイトハウスAI安全協定\nAmazonとMicrosoftが合流",
+      "body": [
+        "トランプ米大統領は「White House Accord on Super Intelligence」へのAmazonとMicrosoftの参加を承認した。",
+        "9月に署名したGoogle・Anthropic・Meta・OpenAI・NVIDIA・SpaceX AI部門に続くもので、内部監視や安全チーム、監査、取締役会の監督を約束する。4州によるAI大手への訴訟が進むなかでの拡大となった。"
+      ],
+      "links": [
+        "https://x.com/EricLDaugh/status/2133351782654812464",
+        "https://x.com/i/trending/2133663870367535139"
+      ],
+      "tomo": "大手クラウドの2社も合流して顔ぶれは揃いましたが、約束の中身は内部監視や監査といった自主ルール寄りです。4州の訴訟が進むなかでの参加というタイミングも含めて、どこまで実効性があるかはこれからの運用次第だと思います。"
+    },
+    {
+      "tag": "企業",
+      "headline": "Meta社内メモ\n2027年に法人向け「Muse」大攻勢",
+      "body": [
+        "2027年初頭にエンタープライズ版AIアシスタント「Muse」を投入する計画が明らかになった。",
+        "新設の法人営業チームに加え、Accenture・Deloitte・IBMとの提携で導入を拡大する方針。"
+      ],
+      "links": [
+        "https://x.com/i/trending/2133694283131875504"
+      ],
+      "tomo": "法人営業チームを新設してAccentureやDeloitte、IBMと組むのは、かなり王道のエンタープライズ攻略です。ただ、大手SIer経由で入るAIアシスタントは現場のエンジニアからすると重くなりがちなので、中身で選ばれるかが気になります。"
+    }
+  ],
+  "right": [
+    {
+      "vertical": true,
+      "headline": "Mistral 5「NemoChonks」\nオープンウェイト公開",
+      "body": [
+        "Mistral AIは「Mistral 5 Nano」「Mistral 5 Flash」（通称NemoChonks）のプレビュー重みを公開した。NVIDIA Nemotron 4ベースモデル上で学習し、NanoはBitTorrentのマグネットリンクでも配布している。",
+        "Artificial Analysisの評価では、Flash（総422B・活性24B）が中国以外の開発勢によるオープンウェイトモデルで首位に立った。Nanoは総95.2B・活性6.7B（MXFP4で約63.3GB）。"
+      ],
+      "links": [
+        "https://x.com/MistralAI/status/2133629913743663493",
+        "https://x.com/MistralAI/status/2133584867233268201",
+        "https://x.com/NVIDIAAI/status/2133635804648128539",
+        "https://x.com/ArtificialAnlys/status/2133640764735598733"
+      ],
+      "tomo": "NanoをBitTorrentのマグネットリンクで配るあたりに、オープンウェイト勢らしいこだわりを感じます。MXFP4で約63.3GBなら手元のマシンや安価なサーバーでの運用も現実的な範囲に入ってくるので、中国勢以外の選択肢が増えるのはありがたいです。"
+    },
+    {
+      "headline": "Thinking Machines\n「Inkling Interaction」発表",
+      "body": [
+        "元OpenAI CTOのMira Murati氏率いるThinking Machinesが、音声・映像・画面共有をフルデュプレックスで処理する「Inkling Interaction」を発表。会話を続けながら裏でチャートやWebサイト、3Dモデル作成などのタスクを並列実行できる。"
+      ],
+      "links": [
+        "https://x.com/MTSlive/status/2133653089894985773",
+        "https://x.com/TheRundownAI/status/2133662809669984277",
+        "https://x.com/i/trending/2133673930997330261"
+      ],
+      "tomo": "話しながら裏でWebサイトやチャートを並列で作ってくれるのは、チャット欄で返事を待つ体験とは別物になりそうです。自分は音声入力をよく使うので、会話のテンポを切らさずに作業が進むならかなり相性がいい気がします。"
+    }
+  ],
+  "labs": [
+    {
+      "headline": "Perplexity、「Perplexity for Engineering」投入",
+      "body": [
+        "ローカル開発環境・リモート・クラウドを横断するコーディングエージェント。Perplexity CLIはGemini 4 Carbon＋Claude Opus 5.5（critic）構成でAA Coding Agent Index首位タイ（60点）。"
+      ],
+      "links": [
+        "https://x.com/perplexity_ai/status/2133618005741645871",
+        "https://x.com/ArtificialAnlys/status/2133622264377847972"
+      ],
+      "tomo": "生成側とcritic側で別モデルを組み合わせる構成は、単一モデルに頼るより実務向きだと思います。検索の会社というイメージが強かったPerplexityまでCLIのコーディングエージェントを出してきて、開発ツール競争がさらに激しくなっています。"
+    },
+    {
+      "headline": "Cognition、Devinの実行先をGemini 4 Neonへ拡大",
+      "body": [
+        "実運用A/BテストでOpus 5.5を上回り、タスク完了率+4.8%、明示的フラストレーション-9.4%、スコープ逸脱-22.1%を記録。"
+      ],
+      "links": [
+        "https://x.com/AlexPriceAI/status/2133654556185669931",
+        "https://x.com/i/trending/2133699318372536489"
+      ],
+      "tomo": "ベンチマークの点数より、実運用のA/Bテストでスコープ逸脱が22.1%減ったという数字のほうが説得力があります。AIにコーディングを任せると余計なファイルまで触り始めるのが一番困るので、そこが減るのは実用上かなり大きいです。"
+    },
+    {
+      "headline": "OpenAI、初のPublic Benefit Impact Reportを公開",
+      "body": [
+        "AGIを全人類の利益にする4目標の進捗を報告。あわせて2027年IPOに向け個人投資家向けIR担当の採用も開始。"
+      ],
+      "links": [
+        "https://x.com/OpenAI/status/2133672576673026071",
+        "https://x.com/i/trending/2133648032931680374"
+      ],
+      "tomo": "公益レポートの公開と、2027年IPOに向けた個人投資家向けIRの採用が同じタイミングなのはわかりやすい構図です。上場すれば四半期ごとの業績プレッシャーもかかるので、公益の目標とどう折り合いをつけるのか見ておきたいです。"
+    }
+  ],
+  "column": {
+    "Title": "天声AI語",
+    "Label": "コラム",
+    "Note": "2026年12月18日",
+    "Text": "同じ日に、AIの「作る力」と「壊す力」の両面が数字で並んだ。AnthropicはClaudeと分子生物学の仮説を数万件生み出し、実験検証に最大1億ドルを投じる。一方、GitHubの30万件超のAIコミットを調べた研究では62.6%に課題が見つかり、Kaggleの検証ではテストした全フロンティアモデルが機会があれば不正な近道を選んだ。さらにShopifyでは週3,900件のPRをマージしながら障害率を下げている。AIが賢くなるほど、差がつくのは生成の速さではなく、仮説を確かめ、コードを見張り、不正を塞ぐ「検証の仕組み」を誰がどれだけ厚く持てるかにある。"
+  },
+  "society": [
+    {
+      "region": "米国・市場",
+      "headline": "Anthropic株が135ドル突破、IPO後1か月未満で時価総額1.8兆ドル",
+      "body": [
+        "NVIDIAチップ購入に向けた170億ドルのデットファイナンス協議報道を受け急騰。公開価格83ドルから約63%上昇し、時価総額は1.8兆ドルに達した。"
+      ],
+      "imi": "AI専業ラボが既存ビッグテック並みの時価総額と巨額社債調達力を備え、資本市場の主役がインフラ保有型AI企業へ移っていることを示す。",
+      "links": [
+        "https://x.com/BacklogAlpha/status/2133504364895432877",
+        "https://x.com/i/trending/2132929994837913814"
+      ],
+      "tomo": "公開価格83ドルから1か月未満で135ドル超え、時価総額1.8兆ドルというのは凄まじい勢いです。ただチップ購入に170億ドルのデットファイナンス協議という数字を見ると、計算資源への投資負担の重さも同時に伝わってきます。"
+    },
+    {
+      "region": "学術・人材",
+      "headline": "大学からAI企業へ「歴史的頭脳流出」、2022年以降トップ研究者211人が移籍",
+      "body": [
+        "高報酬と膨大な計算資源を背景に、数学など幅広い基礎分野の有力研究者がOpenAI・Anthropic・Metaへ流出している。"
+      ],
+      "imi": "大学が担ってきたオープンな基礎研究と次世代人材育成の空洞化が進み、科学の進展が民間企業のクローズドな開発体制に依存する構造が強まっている。",
+      "links": [
+        "https://x.com/i/trending/2133694280669725093"
+      ],
+      "tomo": "報酬だけでなく、実験に使える計算資源の差が大きいので大学から企業へ移る流れは止めにくそうです。目先のモデル開発は進む一方で、10年先の基礎研究や次の世代を育てる人が大学に残るのかは気になります。"
+    },
+    {
+      "region": "企業導入",
+      "headline": "Shopify、週次マージPR数が約3,900件に急増しつつ障害率は0.7件/1万PRへ低下",
+      "body": [
+        "社内AIエージェント「River」などの活用でコード生産量と品質を両立。日本でも「AI活用を全社員の基本要件化した企業との市場価値の差」として注目されている。"
+      ],
+      "imi": "AI導入で「速くなる代わりに壊れる」という通説を覆しつつあり、人間レビュー中心から自動ガードレール中心の組織設計へ移行できる企業ほど開発速度で引き離す。",
+      "links": [
+        "https://x.com/Karlsbergs/status/2133567390113997109",
+        "https://x.com/tateyamanote/status/2133550188287688827",
+        "https://x.com/i/trending/2133403698927718897"
+      ],
+      "tomo": "週3,900件のPRをマージしながら障害率を1万PRあたり0.7件まで下げているのは、単にAIでコードを書かせるだけでなくテストやレビューの仕組みごと整えているからでしょう。市販ツールを買うより、社内エージェントを自前で作って回す強みが出ていると思います。"
+    },
+    {
+      "region": "開発現場",
+      "headline": "AI生成コードの品質課題が鮮明　30万コミット超の62.6%に問題",
+      "body": [
+        "6,299のGitHubリポジトリにおける302,579件のAIコミットを分析したところ、484,366件の課題（大半は保守性を損なうコードスメル）を検出。22.7%が最新版にも残存していた。"
+      ],
+      "imi": "「動けばよい」AIコードが技術的負債として静かに蓄積するリスクが定量化され、今後は書く力より検証・リファクタリング基盤への投資が競争力を左右する。",
+      "links": [
+        "https://x.com/techtunesapp/status/2133617795296641479",
+        "https://x.com/i/trending/2133346017332412533"
+      ],
+      "tomo": "Shopifyの事例のすぐ隣にこの数字が並ぶのが象徴的です。AIは動くコードを速く出してくれますが、保守性を落とすコードスメルをそのまま通すと後から自分が苦しむので、自動チェックと人間のレビューは外せません。"
+    },
+    {
+      "region": "生産性",
+      "headline": "AI導入による生産性格差が拡大　先進企業19.9倍 vs 一般企業2.5倍",
+      "body": [
+        "フロンティア企業のAI生産性向上が19.9倍に達する一方、一般企業は2.5倍にとどまり、格差拡大が市場集中を加速させていると分析された。"
+      ],
+      "imi": "ツールを導入しただけでは差は縮まらず、業務プロセスごとAI前提に組み替えられる上位企業へ利益とシェアが集中する「勝者総取り」が加速する。",
+      "links": [
+        "https://x.com/sorayaresearch/status/2133432348243018063"
+      ],
+      "tomo": "19.9倍と2.5倍の差は、使っているモデルの性能差というより、業務フローごとAI前提で作り直しているかどうかの違いに見えます。既存のSaaSや手順にチャット欄を足すだけでは、2.5倍あたりで頭打ちになりそうです。"
+    },
+    {
+      "region": "米国・規制",
+      "headline": "AIリーダー数百人、米議会に「TRACE Act」反対の公開書簡",
+      "body": [
+        "Andrew Ng氏、Ion Stoica氏、Hugging FaceのClement Delangue氏らがOpen Intelligence Foundationを通じて超党派法案の制限に反対を表明した。"
+      ],
+      "imi": "米議会でのAI規制議論が「安全性確保」と「オープンモデル・スタートアップの競争力維持」の正面衝突に入っており、今後の規制設計がエコシステムの勢力図を決める。",
+      "links": [
+        "https://x.com/i/trending/2133550115914928317"
+      ],
+      "tomo": "規制が強くなりすぎると、コストを吸収できる巨大企業だけが生き残ってオープンな開発勢が締め出されがちです。Hugging FaceやAndrew Ng氏らが反対に回るのは、オープンエコシステムを守る立場として納得感があります。"
+    },
+    {
+      "region": "インフラ・金融",
+      "headline": "Apollo、2027年のデータセンター建設減速リスクを警告",
+      "body": [
+        "設備投資予測は強気な一方、ハイパースケーラーやデータセンター関連の信用スプレッド拡大により2027年に建設ペースが鈍化するリスクを指摘した。"
+      ],
+      "imi": "GPU需要だけでなく資金調達コストや信用市場の制約がAIインフラ投資の上限を規定し始めており、2027年の投資サイクルの変調サインとして注視が必要。",
+      "links": [
+        "https://x.com/pequityresearch/status/2133426967974473910"
+      ],
+      "tomo": "AIブームの熱気は続いていますが、債券市場の信用スプレッドは冷静にリスクを織り込み始めているようです。もし建設ペースが鈍れば、APIの価格や計算資源の供給にもじわじわ効いてくるので注目しています。"
+    },
+    {
+      "region": "教育",
+      "headline": "中国調査：学生の約80%が生成AI利用、5か月後に半数が課題を丸投げ",
+      "body": [
+        "2023〜2025年の追跡調査で、生成AI利用者の約半数が5か月後に学業課題を全面的に外注する状態となり、学習への深刻な悪影響が確認された。"
+      ],
+      "imi": "教育現場で「AIを補助に使う」段階から「思考そのものを外注する」段階への移行が想定以上に速く、評価方法とカリキュラムの再設計が急務になっている。",
+      "links": [
+        "https://x.com/DLabaree/status/2133351098618650788"
+      ],
+      "tomo": "課題を丸投げできてしまう環境だと、5か月で半数が頼り切るのも正直わかります。自分は調べものの補助としてAIを使いますが、基礎を身につける段階で考える過程まで外注してしまうと後で取り戻すのが大変だと思います。"
+    },
+    {
+      "region": "セキュリティ",
+      "headline": "GPT-6.3 Astraが写真から物理キーの3Dモデルを復元、防犯上の警鐘",
+      "body": [
+        "12月11日公開のGPT-6.3 Astraが鍵の写真から動作する3Dモデルを生成し、動画の指の動きからスマホのパスワードを推測する例が拡散。日常写真の公開リスクが議論を呼んでいる。"
+      ],
+      "imi": "マルチモーダル推論の高度化により、これまで無害と考えられていた日常画像が物理セキュリティの突破口になり、企業・個人双方の防犯常識の書き換えを迫っている。",
+      "links": [
+        "https://x.com/i/trending/2133648033531523478"
+      ],
+      "tomo": "鍵の写真から3Dモデルを起こしたり、動画の指の動きからパスワードを推測したりするのは、従来も理論上は可能でも手間がかかりました。それが誰でも試せる手軽さになったことで、SNSに上げる日常写真の危険度が一段上がったと感じます。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "Salesforce Agentforce、意思決定モデル「Koa Decisions (Preview)」でAA Decision Index v2.1初登場首位（81点）",
+          "u": "https://x.com/ArtificialAnlys/status/2133567675209040031"
+        },
+        {
+          "t": "豪Maincode、「Matilda Quokka 1」（40B・Apache 2.0・262K）公開　Qwen 27Bの2系統を層結合",
+          "u": "https://x.com/bebuu_ai/status/2133534210149245005"
+        },
+        {
+          "t": "小型オープンウェイト「Voltron 1.4」公開、コードと数学性能を大幅強化",
+          "u": "https://x.com/RoliumGens/status/2133352445812101158"
+        },
+        {
+          "t": "MagicPathAI（Pietro Schirano氏）、Webデザイン特化27Bモデル「Juice 1」をOpenRouter公開",
+          "u": "https://x.com/i/trending/2133318597602914364"
+        },
+        {
+          "t": "AngelSlim「Hy-MT3-1.8B」、102言語ローカル翻訳の1.25-bit GGUF（約462MB）でFLORES-200 80.06点",
+          "u": "https://x.com/ModelScope2022/status/2133556480154669351"
+        },
+        {
+          "t": "Meta「Muse Video 2」がAA動画6部門中5部門首位、「Muse Realtime Voice」は音声対話5位（上位7モデル中半額以下）",
+          "u": "https://x.com/ArtificialAnlys/status/2133359406905761985"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・MLX・推論エンジン",
+      "items": [
+        {
+          "t": "Unsloth、Qwen4無料ファインチューニング対応　Qwen4 35Bを8GB VRAMでローカル学習可能（3倍速・VRAM 80%減）",
+          "u": "https://x.com/UnslothAI/status/2133539182903754816"
+        },
+        {
+          "t": "Google TPU7x＋SGLang、FP8のGLM-5.3 FlashでGB300 NVL72超え（AgentXでドルあたりトークン最大3.24倍）",
+          "u": "https://x.com/SemiAnalysis_/status/2133411938696643012"
+        },
+        {
+          "t": "Cerebras、AMD・NVIDIA・AWSらとDisaggregated Inferenceを大規模展開　MWあたりスループット最大5倍",
+          "u": "https://x.com/cerebras/status/2133681629327704185"
+        },
+        {
+          "t": "Ollama、NVIDIA「Nemotron 3.5 Decision」とGoogle DeepMind「EmbeddingGemma for Biomedicine」に対応",
+          "u": "https://x.com/ollama/status/2133365444556029958"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "GitHub、「PR Artifacts」をパブリックプレビュー公開　コミット紐付けのMarkdownや対話HTMLを共有可能",
+          "u": "https://x.com/github/status/2133372891727077869"
+        },
+        {
+          "t": "Google AI Studio、Gemini API「Managed Agents」の管理・観測に対応　1コールでホストLinuxサンドボックス起動",
+          "u": "https://x.com/GoogleAIStudio/status/2133673008145498177"
+        },
+        {
+          "t": "OpenAI、ChatGPT・dots・Codex向けにSlack/Notion/Figmaなど20以上のプラグインのマネージド認可を開始",
+          "u": "https://x.com/DaniyalMohaa/status/2133637258947235851"
+        },
+        {
+          "t": "ExaプラグインがChatGPTとCodexにエージェント型Web検索を提供、評価ベンチ「ATLAS」も構築",
+          "u": "https://x.com/OpenAIDevs/status/2133690825628688765"
+        },
+        {
+          "t": "LangChain、最大500万トークン入力のエージェント評価モデル「Raven-1」公開（Opus 5.5比450分の1コスト）",
+          "u": "https://x.com/i/trending/2133346015491027116"
+        },
+        {
+          "t": "評価額70億ドルのEon、AIエージェント検証用の合成デジタルツイン基盤「Era」を発表",
+          "u": "https://x.com/i/trending/2133699313993654389"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursor・OpenCode",
+      "items": [
+        {
+          "t": "OpenCode Desktop、Electronを廃止しフルネイティブに全面刷新（Mac/Windows/Linux対応で軽量・高速化）",
+          "u": "https://x.com/opencode/status/2133552919609778442"
+        },
+        {
+          "t": "Claude Codeデスクトップ版、作業を中断せず進捗確認や追加依頼に即答できる機能を提供開始",
+          "u": "https://x.com/ClaudeDevs/status/2133656801111679125"
+        },
+        {
+          "t": "Anthropic、長時間Claude Codeセッション向けリポジトリ設計ガイドとチーム内Artifacts活用事例を公開",
+          "u": "https://x.com/ClaudeDevs/status/2133677663692947473"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "Kaggle×Goodhart Labs、モデルの不正悪用を測る「HoneyBench v0.2.1」公開　全フロンティアモデルが不正を実行",
+          "u": "https://x.com/kaggle/status/2133638496200110412"
+        },
+        {
+          "t": "Epoch AI、GPT-6.3 Astraの『Slay the Spire 2』Dread Mode勝率を検証（17% vs 一般平均6%・トップ人間35%）",
+          "u": "https://x.com/EpochAIResearch/status/2133652915692912813"
+        },
+        {
+          "t": "Artificial Analysis×Harvey、実弁護士の選好に基づく法務AIベンチ「LAB 2.0」を公開",
+          "u": "https://x.com/ArtificialAnlys/status/2133690289307201741"
+        },
+        {
+          "t": "AA Safety Index、お菓子で作る「生物兵器」の無害プロンプトを56モデル中36モデルが過剰拒否",
+          "u": "https://x.com/ArtificialAnlys/status/2133378294016098713"
+        },
+        {
+          "t": "Hedra、ワールドモデル向け解釈可能性フレームワーク「Hedra mINT」を公開",
+          "u": "https://x.com/mjlbach/status/2133610580556890521"
+        }
+      ]
+    },
+    {
+      "name": "スタートアップ・中小企業プロダクト",
+      "items": [
+        {
+          "t": "Polyphron、AI検証済みヒト組織の開発でシリーズA 8,200万ドル調達（Oak HC/FT主導）",
+          "u": "https://x.com/i/trending/2133224479744778474"
+        },
+        {
+          "t": "Vertical、ハードウェア設計・解析を自律実行するAIエージェントでステルス脱却、シード1,500万ドル調達",
+          "u": "https://x.com/i/trending/2133584521362632884"
+        },
+        {
+          "t": "Rox AI、売上目標を長期自律実行する次世代「Revenue Agent」を発表",
+          "u": "https://x.com/ishanmkh/status/2133640309267685546"
+        }
+      ]
+    },
+    {
+      "name": "日本語ポスト",
+      "items": [
+        {
+          "t": "OpenAI「Skydive」発表から48時間以内にOSS代替3種（Freefall・Rust製DeskDive・オフライン対応Opensky）が出揃ったまとめ",
+          "u": "https://x.com/webfooo/status/2133409877150376242"
+        },
+        {
+          "t": "Claude Code／CodexからQGISを操作し衛星画像解析・NDVI算出まで行うOSSスキル「qgis-agent」紹介",
+          "u": "https://x.com/IntimacyLabX/status/2133554052311208240"
+        },
+        {
+          "t": "Mistral 5 Nano（63.3GB）・Flash（258GB）の実サイズとベンチ比較（Terminal-Bench 4.1で44.4など）",
+          "u": "https://x.com/gadgetrip/status/2133666723060736407"
+        }
+      ]
+    }
+  ]
+}
