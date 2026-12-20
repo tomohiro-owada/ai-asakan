@@ -1,0 +1,470 @@
+{
+  "date": "2026-12-20",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "kicker": "トップ",
+    "headline": "Anthropic、次期OpusからLLM事前学習研究を遮断へ\n「オープン研究の恩恵で育ったのに」と強い反発",
+    "deck": "共同創業者Sam McCandlish氏が公式発表　該当プロンプトは旧モデルへ自動フォールバック",
+    "subheads": [
+      "Fable 5.2以降、公開モデルのAI研究能力向上を意図的に遅らせる訓練変更も実施済み",
+      "François Chollet氏ら研究者・開発者から「先人のオープン研究に背く」と批判噴出"
+    ],
+    "body": [
+      "Anthropicは次期Opusモデル以降、公開版ClaudeにおけるLLM事前学習（データ・トークナイザ・アーキテクチャ・最適化など）の研究支援を明示的にブロックすると発表した。共同創業者のSam McCandlish氏がXで明らかにした。",
+      "ブロックは利用者に可視化され、アプリ上では該当作業が旧世代Claudeへ自動フォールバックし、API開発者もオプトインで利用できる。さらに同社はFable 5.2以降、公開モデルのAI研究能力の伸びを緩やかにする訓練変更も導入しているという。",
+      "これに対しKeras作者のFrançois Chollet氏は「AnthropicはJAXやTransformer、10年のオープン論文の上に築かれた」と指摘。コミュニティからも「自社内部モデルは無制限のまま競合だけ締め出すものだ」と強い反発が広がっている。"
+    ],
+    "stat": {
+      "num": "次期Opus〜",
+      "caption": "公開版ClaudeでLLM事前学習研究のブロックが始まる世代"
+    },
+    "links": [
+      "https://x.com/Sam_McCandlish/status/2134118897267728668",
+      "https://x.com/fchollet/status/2134320626232123636",
+      "https://x.com/mark_k/status/2134189805395120497",
+      "https://x.com/bindureddy/status/2134197165857845543"
+    ],
+    "related": [
+      {
+        "headline": "Anthropic、上場約1カ月でNasdaq-100新規採用へ（12/21発効）",
+        "body": [
+          "12月21日（月）発効のNasdaq-100銘柄入れ替えでAnthropic（$ANT）が新規採用され、GPUクラウド大手CoreWeave（$CRWV）が除外される。上場から約1カ月での採用となる。"
+        ],
+        "links": [
+          "https://x.com/eo21039/status/2134166845368242673",
+          "https://x.com/k_koga555/status/2134403804330328180"
+        ]
+      }
+    ],
+    "tomo": "公開論文やTransformerの恩恵で育った会社が、公開モデルだけ事前学習研究を遮断するのは、反発が起きて当然だと思います。自社内部では無制限に使えるなら、安全対策というより競合への牽制に見えてしまいます。ツールを提供する側の都合で急に用途を絞られるリスクは、使う側も意識しておくべきです。"
+  },
+  "left": [
+    {
+      "tag": "エージェント・OSS",
+      "headline": "NVIDIA、PC操作エージェント\n「NOCA」をApache 2.0公開",
+      "body": [
+        "NVIDIAはオープンソースのコンピュータ操作エージェント「NVIDIA-Labs Open Computer Agent（NOCA）」を公開した。隔離環境でデスクトップアプリ、ブラウザ、ターミナルの複数工程ワークフローを自律実行できる。",
+        "特徴はモデル外部に設けた5つの安全制御機構にあり、エージェントの行動範囲を逸脱させずにテスト・改善できるオープンフレームワークとして提供される。"
+      ],
+      "links": [
+        "https://x.com/NVIDIAAI/status/2134419454968971293",
+        "https://x.com/ThinkersLens/status/2134205421871354015",
+        "https://x.com/cetinkayakoc/status/2134225569189597503"
+      ],
+      "tomo": "モデルの賢さだけに頼らず、外側に5つの安全制御機構を置いた設計は現実的だと思います。デスクトップやターミナルを自律操作させるなら、結局は権限と隔離の作り込みが肝心です。Apache 2.0で公開されているので、自分でエージェントの足回りを組むときの参考になりそうです。"
+    },
+    {
+      "tag": "オープンモデル",
+      "headline": "Prime Intellect、「INTELLECT-4」公開\n284B・MITライセンスでRLM同時訓練",
+      "body": [
+        "Prime Intellectが総パラメータ284B（活性13B）・100万トークン文脈対応のオープンウェイトモデル「INTELLECT-4」をMITライセンスで公開した。DeepSeek-V4-Flash-Baseを土台に、RLMハーネスと後訓練を一貫実行している。",
+        "DeepSWEで58.0%を記録してDeepSeek-V4-Flash（54.4%）を上回り、OpenRouterでは無料エンドポイントも用意された。"
+      ],
+      "links": [
+        "https://x.com/DennisYao0306/status/2134195780865200603",
+        "https://x.com/geekskquadceo/status/2134292474957095018"
+      ],
+      "tomo": "総パラメータ284Bでも活性13B・MITライセンスで、モデル本体だけでなくRLMハーネスまで一緒に訓練している点が面白いです。DeepSWEで58.0%という数字自体は自分のタスクで試すまで鵜呑みにしませんが、OpenRouterに無料エンドポイントがあるなら気軽に検証できそうです。"
+    }
+  ],
+  "right": [
+    {
+      "tag": "規約・権利",
+      "headline": "TikTok、2027年1月14日から\nユーザー投稿のAI学習利用を規約化",
+      "body": [
+        "TikTokは2027年1月14日発効の新利用規約（4.8条）で、米国・EEA・英国・スイス・インド以外の地域を対象に、ユーザー投稿をAI・機械学習の訓練に利用できる広範なライセンスを明記した。",
+        "日本やフィリピンなど対象地域のクリエイターやイラストレーターからは強い反発が起きており、反対署名やプラットフォーム離脱の動きが広がっている。"
+      ],
+      "links": [
+        "https://x.com/MarkZofMarkZ/status/2134320017130901539",
+        "https://x.com/zillyweefers/status/2134369838260994431",
+        "https://x.com/i/trending/2134294032176296284"
+      ],
+      "tomo": "米国やEUなど規制の強い地域だけ外して、日本やフィリピンを含む地域を対象にするやり方は、反発を招いて当然です。プラットフォームの規約は一夜で書き換わります。作品や発信の拠点を一つのサービスに依存しすぎないことの大切さを改めて感じます。"
+    },
+    {
+      "tag": "続報・展開",
+      "headline": "SkydiveがPlus向け一部開放へ\nPerplexityはGemini Helium即日対応",
+      "body": [
+        "OpenAIのSam Altman氏は、Windows版「Skydive」の展開に続き、ホリデー期間中にPlusユーザーへも一部アクセスを開放すると発表した。",
+        "一方PerplexityはGoogleの「Gemini Helium」を即日提供開始。自社のFrontier Knowledge Work評価でOpus 5.5比+43%・コスト32%減と報告し、GPT-6.3 Astraも同社上で累計2兆トークンを突破した。"
+      ],
+      "links": [
+        "https://x.com/sama/status/2134404866571399541",
+        "https://x.com/perplexity_ai/status/2134086822766759970",
+        "https://x.com/AravSrinivas/status/2134261314658726157"
+      ],
+      "tomo": "Perplexityが新モデルを即日組み込んで、コスト32%減・評価+43%とすぐ比較を出してくるフットワークの軽さは印象的です。GPT-6.3 Astraも累計2兆トークン超えとのことで、使う側がモデルを固定せず用途や単価で切り替える流れが当たり前になってきました。"
+    }
+  ],
+  "labs": [
+    {
+      "tag": "Anthropic",
+      "headline": "Claude Code「Streamer Mode」＆自律エージェント「Claude Duet」展開",
+      "body": [
+        "Claude Codeに配信時の機密出力を抑えるStreamer Modeが登場。またメール確認や進捗連絡を能動的に行う有料ユーザー向けエージェント「Claude Duet」の活用事例も広がっている。"
+      ],
+      "links": [
+        "https://x.com/trq212/status/2134383291226787907",
+        "https://x.com/alanhoward/status/2134078995339821095",
+        "https://x.com/kumachi_ai/status/2134236363209719813"
+      ],
+      "tomo": "配信時の機密漏れを防ぐStreamer Modeは、現場の困りごとをよく分かっている細かい改善だと思います。メール確認や進捗連絡を能動的にこなすClaude Duetのように、呼ばれるのを待つだけでなく自分から動くエージェントが実用段階に入ってきたと感じます。"
+    },
+    {
+      "tag": "Google",
+      "headline": "LiteRTにTensorRT RTX・Apple Neural Engine・Intel NPU対応追加",
+      "body": [
+        "GoogleがGemma 4向けにLiteRTのネイティブハードウェアバックエンドを拡充。MacBookでの消費電力大幅削減やRTX 5080での高速推論が報告されている。"
+      ],
+      "links": [
+        "https://x.com/saiitoshii/status/2134355905722396721"
+      ],
+      "tomo": "Apple Neural EngineやIntel NPU、TensorRT RTXまでネイティブ対応が広がるのは、ローカル実行派にはうれしいニュースです。MacBookの消費電力が下がれば、外出先でもバッテリーを気にせず手元のモデルを回しやすくなります。クラウド一択だった前提が少しずつ崩れてきています。"
+    },
+    {
+      "tag": "Cohere / GitHub",
+      "headline": "Cohere「North Code」社内導入事例＆GitHub Copilot Day Q&A",
+      "body": [
+        "Cohereは社内主力ツールとなったNorth Codeの活用事例を公開。GitHubはCopilot Fusionのモデル選択やコスト管理のQ&Aまとめを案内した。"
+      ],
+      "links": [
+        "https://x.com/cohere/status/2134317992062410847",
+        "https://x.com/github/status/2134348540155514954"
+      ],
+      "tomo": "開発元が自社ツールを社内の主力として使い倒した事例は、宣伝文句よりずっと参考になります。GitHub Copilotもモデル選択やコスト管理がQ&Aの焦点になっていて、ツール導入の話題が「使えるか」から「どう予算内で回すか」へ移っていると感じます。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "コラム",
+    "note": "※本欄は本紙の論評であり、報道記事ではありません。",
+    "text": "先人の公開論文で梯子を登り切った会社が、次の一段から梯子を外すと言い出した。Anthropicの事前学習研究ブロックに反発が集まるのも無理はない。同じ週末、フィリピンではBPOの162万人にAIの波が迫ると政府が警告し、米国の空では航空管制へのAI導入を巡って現場から悲鳴が上がった。技術は一日ごとに賢くなるが、誰に開き、誰を守り、どこに歯止めを置くかの合意はまだ追いついていない。問われているのはモデルの上限ではなく、社会の設計図だ。"
+  },
+  "society": [
+    {
+      "headline": "フィリピンDICT、国内雇用の約3分の1にAI影響と警告 — BPO 162万人に直撃リスク",
+      "body": [
+        "フィリピン情報通信技術省（DICT）は、国内雇用の約3分の1がAIの影響を強く受けると警告した。特にBPO業界のコールセンター部門は深刻で、約162万人に影響する可能性があるという。",
+        "すでにIT-BPM企業の約8%がAI導入を理由に人員削減を実施しており、政府は再訓練・リスキリングを急いでいる。"
+      ],
+      "imi": "フィリピン経済を支えるBPO産業が「将来の懸念」から「実削減フェーズ」へ移行しつつあり、東南アジアのサービス輸出モデルの転換点を示す。",
+      "links": [
+        "https://x.com/pharekore/status/2134061147867476382"
+      ],
+      "tomo": "フィリピンで働く立場としても、BPOの162万人への影響や、すでに約8%の企業が人員削減に動いたという数字はかなり重く響きます。英語力と人件費で勝負してきたモデルが、いよいよ本格的な転換期に入りました。リスキリングが掛け声だけで終わらないことを願います。"
+    },
+    {
+      "headline": "若手ホワイトカラー職のAI代替で各国に不満拡大（Reuters報道）",
+      "body": [
+        "エントリーレベルの事務・若手ホワイトカラー業務をAIが担うケースが増え、若年失業率に悩む各国で不満と社会不安が広がっているとReutersが報じた。"
+      ],
+      "imi": "新卒・若手の登竜門となる仕事が細ることで、企業の次世代人材育成パイプラインと世代間格差が同時に歪み始めている。",
+      "links": [
+        "https://x.com/Reuters/status/2134292669702770849"
+      ],
+      "tomo": "エントリーレベルの事務や若手業務がAIに置き換わると、新人が経験を積む入り口そのものが細ってしまいます。目先のコストは下がっても、数年後に現場を任せられる中堅が育たないリスクは大きいです。AIを使う前提での育成設計をやり直す時期に来ていると思います。"
+    },
+    {
+      "headline": "NY連銀ウィリアムズ総裁、AI投資ブームによるインフレ圧力で高金利・追加利上げに言及",
+      "body": [
+        "ニューヨーク連銀のJohn Williams総裁は、巨額のAI投資が生産能力を上回る需要を生み出しており、インフレ抑制のためより高い金利が必要になり得ると述べた。市場の1月利上げ観測も急上昇している。"
+      ],
+      "imi": "AIは生産性向上によるデフレ効果より先に、巨額の設備投資需要を通じてインフレ・高金利要因としてマクロ経済を揺さぶっている。",
+      "links": [
+        "https://x.com/SquawkCNBC/status/2133958426044576042",
+        "https://x.com/DeItaone/status/2133932915264295069"
+      ],
+      "tomo": "AIは効率化で物価を下げる前に、莫大な設備投資を通じてインフレと高金利を招いているという指摘は納得感があります。利上げ観測が再燃すれば、為替やスタートアップの資金調達にも影響が出ます。技術ニュースとマクロ経済が完全に地続きになってきました。"
+    },
+    {
+      "headline": "米FAAが航空管制の一部AI化を推進 — 内部告発者が衝突リスクを議会に警告",
+      "body": [
+        "NYT報道によると米連邦航空局（FAA）長官が人間管制官の業務の一部をAIに担わせる計画を推進中。一方、ベテラン管制専門家は年末年始の繁忙期を前に、新システム（SMART）が現場の混乱を招き衝突リスクを高めると議会に緊急書簡を送った。"
+      ],
+      "imi": "人命に直結する重要インフラでは、省人化圧力と安全検証スピードの溝が深刻な社会問題になりつつある。",
+      "links": [
+        "https://x.com/nytimes/status/2134132884046753839",
+        "https://x.com/OccupyDemocrats/status/2134184023614173622"
+      ],
+      "tomo": "航空管制のように一度のミスが人命に直結する領域で、現場が危険を訴えているのに導入を急ぐのは無理があると思います。人手不足の解決にAIを使いたい気持ちは分かりますが、検証が不十分なまま繁忙期に投入するのは本末転倒です。"
+    },
+    {
+      "headline": "AI監査で学術論文1万件超に不正疑い — 医学・生物学を中心に激震",
+      "body": [
+        "100ドル未満のAIコストでアルツハイマー病関連論文約1.5万件を精査し画像使い回しや乱数データ疑いを多数検出する動きが相次ぎ、過去1カ月で1万件超の論文に不正疑いのフラグが立ったと話題になっている。"
+      ],
+      "imi": "AIは偽論文を生む側だけでなく過去の不正を一気に暴く監査側としても機能し始め、学術出版と査読制度の信頼構造を揺るがしている。",
+      "links": [
+        "https://x.com/IterIntellectus/status/2133578026130571572",
+        "https://x.com/DrEliDavid/status/2133453434925797701"
+      ],
+      "tomo": "100ドル未満で1.5万件の論文を洗い出せるなら、これまで人手では見抜けなかった不正が一気に表に出てくるはずです。AIが偽論文を量産する懸念ばかり語られがちですが、監査側として機能するのは健全な使い道だと思います。査読のあり方も見直しを迫られそうです。"
+    },
+    {
+      "headline": "Elad Gil氏の2027年格差論＆Amazon Jassy CEOの「バーベル型AI導入」論",
+      "body": [
+        "投資家Elad Gil氏は「AI能力は指数関数的、導入は線形で、深く統合した1%と表層的な99%の差が開く」と予測（Eric Schmidt氏も絶賛）。AmazonのAndy Jassy CEOも「AI導入はバーベル型で、中間の業務ソフトの多くはまだAI向けに再構築されていない」と指摘した。"
+      ],
+      "imi": "モデル性能差以上に「業務プロセスとソフトをAI前提に作り直せるか」が2027年の企業間勝敗を分ける分水嶺になっている。",
+      "links": [
+        "https://x.com/eladgil/status/2133665154470683001",
+        "https://x.com/rohanpaul_ai/status/2134396727985840153"
+      ],
+      "tomo": "既存の業務ソフトにAIボタンを後付けするだけでは限界があり、プロセスごと作り直せるかどうかで差が開くという見立てに同意します。人間が画面をポチポチ操作する前提のSaaSより、AIが裏側を直接扱える設計のほうが、これからは強くなっていくはずです。"
+    },
+    {
+      "headline": "Meta、AI学習のため数百万冊の紙書籍をスキャン・裁断する計画が裁判資料で浮上",
+      "body": [
+        "著作権訴訟の新たな裁判資料により、MetaがAI学習データ確保のため数百万冊規模の紙書籍をスキャンして裁断するシステムを計画していたことが明らかになった。"
+      ],
+      "imi": "オープンウェブのデータ枯渇が進む中、物理書籍を含むデータ確保競争が法廷闘争と社会的反発を一段と激化させている。",
+      "links": [
+        "https://x.com/Fxhedgers/status/2134087582686286232"
+      ],
+      "tomo": "ウェブ上の公開データだけでは足りず、数百万冊の紙の本までスキャンして裁断する計画があったというのは衝撃的です。学習データの確保競争がここまで来ているのかと感じます。性能を追い求めるほど、著作権や倫理との摩擦は避けられなくなります。"
+    },
+    {
+      "headline": "日本市場でソフト株の「AaaS転換」選別が鮮明化＆障害者就労でのAI活用",
+      "body": [
+        "日経平均6万円台回復の東京市場で、AI半導体株の買い戻しと並行してソフトウエア株では「AaaS（Agent as a Service）」転換組が選別される展開。また全盲当事者がVoiceOverとAIで情報収集・文書作成に取り組み就労可能性が広がる実体験を共有した。"
+      ],
+      "imi": "日本でも「SaaSからAaaSへ」の事業モデル転換が市場の評価軸に入り始め、アクセシビリティ領域ではAIが就労の壁を下げる実例が広がっている。",
+      "links": [
+        "https://x.com/FukuroStocks/status/2134115294494994869",
+        "https://x.com/oiken0802/status/2134242342161019017"
+      ],
+      "tomo": "SaaSからAaaS（Agent as a Service）への転換が株式市場の評価軸に入り始めたのは、開発現場の体感とも合っています。同時に、全盲の方がVoiceOverとAIで就労の可能性を広げたという話は、技術が本当に人の役に立つ瞬間を見せてくれて素直にうれしいです。"
+    }
+  ],
+  "briefs": [
+    {
+      "category": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "text": "DeepSeek-V4.1-Flash-1214のコミュニティ検証が好評：並列ツール呼び出し・1M文脈対応で、DGX Spark複数台やIoTエージェント運用で旧版比ハルシネーション大幅減。",
+          "links": [
+            "https://x.com/MiaAI_lab/status/2133914743043690917",
+            "https://x.com/davis7/status/2133818779780141517"
+          ]
+        },
+        {
+          "text": "Physical Intelligence、約8Bのロボット基盤モデル「pi1」公開：人間テレオペ7分相当のタスクで50%進捗（pi0.7の39秒から大幅伸長）。",
+          "links": [
+            "https://x.com/Silverhard_/status/2134199026220220597"
+          ]
+        },
+        {
+          "text": "【続報】OllamaがMeta「Muse Glimmer 1.5」（Apache 2.0・30B）に公式対応、`ollama run muse-glimmer-1.5`で即実行可能に。",
+          "links": [
+            "https://x.com/ollama/status/2134403535123231102"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "ローカルLLM・MLX・推論エンジン",
+      "items": [
+        {
+          "text": "Google、LiteRTにTensorRT RTX・Apple Neural Engine・Intel NPUバックエンド追加（Gemma 4向け）：MacBookで消費電力13.2倍減、RTX 5080（64k文脈）で159.8 tok/s報告。",
+          "links": [
+            "https://x.com/saiitoshii/status/2134355905722396721"
+          ]
+        },
+        {
+          "text": "オーストリア科学技術研究所（ISTA）、Qwen4-35B-A3Bを69GB→14GBへ圧縮した高圧縮量子化モデルを公開（ベンチ性能ほぼ維持）。",
+          "links": [
+            "https://x.com/Oluwaphilemon1/status/2134127226815762619"
+          ]
+        },
+        {
+          "text": "【続報】Mistral 5 Nano（95B/活性6.7B）の32GB GPU向け256専門家削減GGUF（29.3GB）およびUnsloth IQ2_XXS（26.8GB）が登場。",
+          "links": [
+            "https://x.com/Phantom_202601/status/2134421285690327203"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "text": "マルチエージェント制御ツール「Orca」がGitHub 19.1万スターでVS Code超え：複数コーディングエージェントを同一プロジェクトで協調運用。",
+          "links": [
+            "https://x.com/JinjingLiang/status/2134114078742491151",
+            "https://x.com/app_sail/status/2134167588867645522"
+          ]
+        },
+        {
+          "text": "C++20製4.6MBの超軽量コーディングエージェント「Pikachu」がOSS公開：MCP・承認・ターン単位undo・Claude/Codex ACP駆動を単一バイナリで実装。",
+          "links": [
+            "https://x.com/aidevnewss/status/2134357120250491343"
+          ]
+        },
+        {
+          "text": "PostHog系Gradiated、本番LLMログから特化小型モデルを自動学習するOSS「grad」を公開（HN 231pt・公開1週間で1,400スター超）。",
+          "links": [
+            "https://x.com/EveryDevAi/status/2134316669199954327"
+          ]
+        },
+        {
+          "text": "OpenAI SkydiveのMITクローン「Freefall」がGitHub Trending 1位（3.2万スター超）：Mac上でローカルモデル0円動作。",
+          "links": [
+            "https://x.com/ArchiveExplorer/status/2134293289037619648"
+          ]
+        },
+        {
+          "text": "Pliny the Elderが自律ペネトレーションテストエンジン「t3mp3st」をOSS公開：既存コーディングエージェントを自律診断基盤へ変換。",
+          "links": [
+            "https://x.com/BIGMayrr/status/2134267855625461864"
+          ]
+        },
+        {
+          "text": "デスクトップアプリをエージェント向け構造化CLI化するOSS「CLI-ANYTHING」が注目。",
+          "links": [
+            "https://x.com/samsom32450/status/2134284189709336837"
+          ]
+        },
+        {
+          "text": "DeepSeek V4.1 FlashをAPIキー不要・無料で使えるターミナルエージェント「Freepi」が期間限定公開。",
+          "links": [
+            "https://x.com/MavikFi/status/2134149620716745106"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Claude Code・Codex・Cursor・開発環境",
+      "items": [
+        {
+          "text": "Claude Codeに配信者向け「Streamer Mode」公開（Thariq氏発表）。",
+          "links": [
+            "https://x.com/trq212/status/2134383291226787907"
+          ]
+        },
+        {
+          "text": "Anthropicの能動型エージェント「Claude Duet」が有料ユーザー向けに展開、16チャンネル連携のチーム運用事例も登場。",
+          "links": [
+            "https://x.com/alanhoward/status/2134078995339821095",
+            "https://x.com/kumachi_ai/status/2134236363209719813"
+          ]
+        },
+        {
+          "text": "Cohere、社内主力ツールとなった「North Code」の開発者活用事例を公開。",
+          "links": [
+            "https://x.com/cohere/status/2134317992062410847"
+          ]
+        },
+        {
+          "text": "GitHub、Copilot Day Q&Aまとめを公開（Copilot Fusionのモデル選定・レビュー調整・コスト予測）。",
+          "links": [
+            "https://x.com/github/status/2134348540155514954"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "論文・ベンチマーク",
+      "items": [
+        {
+          "text": "ICLR 2027採択論文：長考推論で事後確率報酬が崩壊し良否を識別できなくなる「Posterior Concentration」を解明。",
+          "links": [
+            "https://x.com/danielshkao/status/2134126373560291452"
+          ]
+        },
+        {
+          "text": "Yann LeCun氏＆Randall Balestriero氏の新論文：109Mモデルが42分の1のデータで72B LLM（660倍規模）を上回る結果を報告。",
+          "links": [
+            "https://x.com/MaryamMiradi/status/2134383465260851205"
+          ]
+        },
+        {
+          "text": "Sebastian Raschka氏、Looped Transformers・DGX Spark上のQwen4・オープンウェイト格差など14トピック解説記事を公開。",
+          "links": [
+            "https://x.com/rasbt/status/2134293493237362854"
+          ]
+        },
+        {
+          "text": "CLI上の実戦タスクでエージェントを評価する新ベンチマーク論文「Terminal-bench」が紹介。",
+          "links": [
+            "https://x.com/tryingtobeprat/status/2134313352457548004"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "中堅・スタートアップ製品・資金調達",
+      "items": [
+        {
+          "text": "任天堂、Switchゲーム容量を可逆縮小するAI圧縮技術の特許を出願。",
+          "links": [
+            "https://x.com/i/trending/2133993270883893418"
+          ]
+        },
+        {
+          "text": "北欧スタートアップKIME、AIエージェント向けブランド推薦最適化で620万ドル調達（25カ国以上で導入）。",
+          "links": [
+            "https://x.com/mr_suxess/status/2134159692179906828"
+          ]
+        },
+        {
+          "text": "韓国Kristin Company、楽天キャピタル主導Series Bで150億ウォン調達（AIシューズ企画・製造）。",
+          "links": [
+            "https://x.com/BananaMediaNet/status/2134210945425842352"
+          ]
+        },
+        {
+          "text": "Perplexity Computer on Slack、SemiAnalysisなど調査機関での人間×エージェント協業事例を紹介。",
+          "links": [
+            "https://x.com/AravSrinivas/status/2134103373896876393"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "日本語圏ポスト",
+      "items": [
+        {
+          "text": "オックスフォード・スタンフォード等世界5大学の研究者が公開した論文徹底検証AIエージェント「PaperDoctor」が話題（架空引用・コード矛盾・数式証明を検証）。",
+          "links": [
+            "https://x.com/CommunismHaruh1/status/2134141891348443361"
+          ]
+        },
+        {
+          "text": "論文執筆〜投稿プロセスを42個のAgent SkillsにまとめたOSS「Research Paper Lifecycle」紹介。",
+          "links": [
+            "https://x.com/IntimacyLabX/status/2134227244666991013"
+          ]
+        },
+        {
+          "text": "デスクトップコーディングコンパニオン「echan」v0.3.3リリース（DSHプラグイン一発導入・headless概要モデル指定対応）。",
+          "links": [
+            "https://x.com/shino_ojisan/status/2134253244738113910"
+          ]
+        },
+        {
+          "text": "2026年12月版・動画生成AI検証記事と検証用ベンチマーク素材zipの配布。",
+          "links": [
+            "https://x.com/tori29umai/status/2134161025008332926"
+          ]
+        },
+        {
+          "text": "講談社『研究者のための生成AI活用ガイド』（紺野大地氏著・12/24発売）紹介：論文検索〜Claude Code活用まで体系化。",
+          "links": [
+            "https://x.com/Rucyinthefire/status/2134086015073779760"
+          ]
+        },
+        {
+          "text": "ビックカメラ名古屋駅西店でMac miniローカルLLM体験会（12/19–20開催）。",
+          "links": [
+            "https://x.com/bic_nagoya/status/2134091349133856911"
+          ]
+        }
+      ]
+    }
+  ]
+}
