@@ -31,7 +31,7 @@ var tpl string
 var css string
 
 type Item struct {
-	Tomo     string   `json:"tomo"` // optional: the editor's own comment (知洋のひとこと)
+	Tomo     string   `json:"tomo"` // optional: the editor's own comment (abalolのひとこと)
 	Tag      string   `json:"tag"`
 	Kicker   string   `json:"kicker"`
 	Flag     string   `json:"flag"`

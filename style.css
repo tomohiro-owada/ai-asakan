@@ -168,7 +168,7 @@ footer b{font-family:var(--head);color:var(--ink);letter-spacing:.2em}
 .right .item h3{font-size:22px}
 .labsgrid .item h3{font-size:18px}
 
-/* ---- site chrome (nav / footer / archive) and 知洋のひとこと ---- */
+/* ---- site chrome (nav / footer / archive) and abalolのひとこと ---- */
 .sitenav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;font-family:var(--head);font-weight:700;font-size:14px;border-bottom:1px solid var(--rule);padding:0 2px 6px;margin-bottom:14px}
 .sitenav a{border-bottom:1px solid transparent}
 .sitenav a:hover{border-bottom-color:var(--red);text-decoration:none}

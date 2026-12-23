@@ -141,7 +141,7 @@
   {{with rest .Links}}<div class="src">{{range .}}<a href="{{.}}">{{label .}}</a>{{end}}</div>{{end}}
 </div>{{end}}
 
-{{define "tomo"}}{{if .}}<aside class="tomo"><div class="tl">知洋のひとこと</div><p>{{br .}}</p></aside>{{end}}{{end}}
+{{define "tomo"}}{{if .}}<aside class="tomo"><div class="tl">abalolのひとこと</div><p>{{br .}}</p></aside>{{end}}{{end}}
 {{define "nav"}}<nav class="sitenav" aria-label="サイト内">
   <a href="{{.Root}}">最新号</a><a href="{{.Root}}archive/">アーカイブ</a>
   <span class="pn">{{with .Prev}}<a rel="prev" href="{{.Href}}">← 前号 {{.Short}}</a>{{else}}<i>← 前号</i>{{end}}{{with .Next}}<a rel="next" href="{{.Href}}">翌号 {{.Short}} →</a>{{else}}<i>翌号 →</i>{{end}}</span>
