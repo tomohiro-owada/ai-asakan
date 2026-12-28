@@ -1,0 +1,574 @@
+{
+  "date": "2026-12-28",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "tag": "数学・AI",
+    "kicker": "OpenAI",
+    "flag": "",
+    "region": "",
+    "vertical": false,
+    "headline": "OpenAI、BSD予想の「完全な証明」とする原稿を公開\n6日前の部分的な成果から踏み込む",
+    "deck": "Greg Brockman氏「proof of the full Birch and Swinnerton-Dyer conjecture」",
+    "subheads": [
+      "関連する理論の構築も含むとする",
+      "査読による検証はまだ"
+    ],
+    "body": [
+      "OpenAIの研究チームが、ミレニアム懸賞問題の一つであるバーチ・スウィンナートン＝ダイアー（BSD）予想について、「完全な証明」とする原稿をGitHubの数学リポジトリに公開した。",
+      "Greg Brockman氏は「proof of the full Birch and Swinnerton-Dyer conjecture, including some related theory development」と投稿。研究者のdanintheory氏も「遅ればせながらの」更新として告知した。",
+      "6日前に発表された楕円曲線の階数の等式より大きく踏み込み、任意の数体上のアーベル多様体に対する完全な予想を扱う内容とされる。正しさは今後の検証を待つ。"
+    ],
+    "imi": "",
+    "links": [
+      "https://x.com/gdb/status/2137109245749575957",
+      "https://x.com/danintheory/status/2137083755848438014",
+      "https://x.com/i/trending/2137102158625386516"
+    ],
+    "stat": {
+      "num": "6日",
+      "caption": "前回の部分的な成果の発表からの日数"
+    },
+    "related": [],
+    "tomo": "6日前の部分的な成果から、今度は「完全な証明」。さすがに数学の専門家ではないので中身は判断できませんが、大事なのは査読がまだという一点だと思います。AIが出した答えを誰がどう検証するのか、そこが追いつかないと「証明した」の重みが薄まってしまう。検証の結果を待ちたいです。"
+  },
+  "left": [
+    {
+      "tag": "安全性",
+      "kicker": "Google DeepMind",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Gemini Carbon・Neonに\n暗号解読を防ぐセーフガード",
+      "deck": "米政府との協議を受け、利用ポリシーも更新",
+      "subheads": [],
+      "body": [
+        "Google DeepMindは、最新のGeminiモデルCarbonとNeonで、広く使われる暗号を破ろうとする利用をブロックするセーフガードを導入した。",
+        "暗号方式の解読や安全性の前提を弱める研究を禁じる利用ポリシーの更新を伴う。通常の数学は使えるが、誤った拒否が起きうることをGoogleも認めているという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/testingcatalog/status/2137206228300300321",
+        "https://x.com/LuminaBench/status/2137202105882460290",
+        "https://x.com/spectatorindex/status/2137277632958050501"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "暗号を破る用途をモデル側で塞ぐのは理解できます。ただ、誤った拒否が起きうるとGoogle自身が認めているのは、セキュリティをまじめにやっている人ほど困るパターン。線引きをどこに置くかは、使いながら見ていくしかなさそうです。"
+    }
+  ],
+  "right": [
+    {
+      "tag": "プライバシー",
+      "kicker": "Anthropic",
+      "flag": "",
+      "region": "",
+      "vertical": true,
+      "headline": "Claude Desktopの\n「Umber Finch」に懸念",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Windows版を解析した開発者によると、暗号化されたモジュールがAnthropicのサーバーの指示で動き、オフライン試験では153回の照会で136項目のレポートを作った。マシンIDやTPM、5秒間のキー入力回数などを含み、無効化する設定は見当たらないという。ボイコットを呼びかける投稿も広がった。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/sysxplore/status/2137293396867981471",
+        "https://x.com/pulse_petal/status/2137124310443786681",
+        "https://x.com/beffjezos/status/2137160667589390465"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "Claudeは毎日仕事で使っているので、これは正直いちばん気になりました。153回の照会で136項目、キー入力回数まで入っていて無効化できないなら、説明がほしいところです。あくまで一人の開発者の解析なので、Anthropicの回答を待ちます。"
+    },
+    {
+      "tag": "著作権",
+      "kicker": "Project Panama",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Anthropic、書籍約200万冊を\n裁断・スキャン後に破棄",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "著作権訴訟の資料で、2024年初めからアジアから850トン超の書籍を運び、背を切り落としてスキャンした後に処分していたことが判明。連邦判事は合法に購入した書籍についてフェアユースと認めたが、批判が広がっている。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/XH_Lee23/status/2137054870859378931",
+        "https://x.com/i/trending/2137264974137290864"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "フェアユースと認められたとはいえ、850トンの本を裁断して捨てた、という絵面はかなり強烈です。法的にOKかどうかと、作り手がどう感じるかは別の話。学習データの集め方は、これからもっと問われると思います。"
+    }
+  ],
+  "labs": [
+    {
+      "tag": "ビジネス",
+      "kicker": "Amazon",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Amazon、OpenAI・MetaのAIエージェント受け入れを協議か",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "FTの報道。1年以上第三者のボットを締め出してきたが、AIパートナーから手数料を得る新たな収益源を探る。広告事業（2026年売上の約10%）への影響が懸念される。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Kalshi/status/2136797928606109915",
+        "https://x.com/coinbureau/status/2136797715493515464"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "1年以上ボットを締め出してきたAmazonが手数料モデルに切り替えるなら、エージェントが買い物する前提の流れはもう止まらないですね。広告売上とのバランスをどう取るのか、興味があります。"
+    },
+    {
+      "tag": "開発ツール",
+      "kicker": "Google AI Studio",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Claude CodeやCodexから無料でデプロイ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Antigravity、Codex、Claude Code、OpenCodeなどからAI Studioへアプリを無料で公開できる機能を早期アクセスでテスト中。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/testingcatalog/status/2137240276922155176",
+        "https://x.com/alexmichael/status/2137240823934615833"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "Claude CodeやCodexから無料でデプロイまでできるなら、作って公開するまでの距離がまた縮みます。SaaSを買うより自分で作る派としては、ありがたい流れです。"
+    },
+    {
+      "tag": "政策",
+      "kicker": "米下院",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "「TRACE Act」案、外国製オープンモデルのDLに本人確認",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "DeepSeekやQwenなどを扱うHugging FaceやGitHubに氏名・電話などの収集を求める。量子化版や派生モデルも対象になりうるとして反発。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/superalesha/status/2137018234260144586",
+        "https://x.com/0x0SojalSec/status/2137195261197689136"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "オープンモデルを落とすのに氏名や電話番号を出せ、というのは開発者にはかなり重いです。量子化版や派生モデルまで対象になるなら、ローカルで試す文化そのものに響きます。"
+    },
+    {
+      "tag": "論争",
+      "kicker": "David Sacks",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "サックス氏「Anthropicは最もリスクの高い超知能企業」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "RSIの追求や未公開モデル、大規模なエージェント群を挙げ、規制の焦点がオープンモデルに偏っていると主張。反論も出た。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/DavidSacks/status/2137275693809676505",
+        "https://x.com/JayShooster/status/2137297782503621078"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "規制の焦点がオープンモデルに偏っている、という指摘自体は分かります。ただ、特定の会社を名指しする形なので、政治的なポジションも込みで読んでおきたいです。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "編集コラム",
+    "note": "2026年12月28日",
+    "text": "OpenAIは数学の難問の「完全な証明」とする原稿を公開し、Googleは暗号を守るためにGeminiの使い道を狭めた。一方でAnthropicは、書籍の裁断とデスクトップアプリの端末チェックで批判を浴びている。AIが何をできるかと同じくらい、それをどう作り、どう運用しているかが問われるようになった。三省堂の今年の言葉は「ぎゅられる」。AIに追い越される不安を表す言葉だが、追い越されないために必要なのは、速さだけでなく信頼なのかもしれない。"
+  },
+  "society": [
+    {
+      "tag": "雇用",
+      "kicker": "",
+      "flag": "",
+      "region": "米国",
+      "vertical": false,
+      "headline": "米企業、2026年にAIを理由とした人員削減が14万2,393人、前年比160%増",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Challenger, Gray & Christmasのデータで、年間の削減発表69万2,510人の21%を占める。一方で削減全体は41%減っており、「AIが理由として挙げられるようになった」との見方もある。"
+      ],
+      "imi": "削減の総数より、企業がAIを理由に挙げるかどうかが変わっている。採用の動きと合わせて見る必要がある。",
+      "links": [
+        "https://x.com/Cointelegraph/status/2137171884793831904",
+        "https://x.com/FarmingMacro/status/2137196072057569536"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AIを理由にした削減が160%増でも、削減全体は41%減っている。つまり「AIのせい」と言いやすくなっただけ、という見方もできます。数字の見出しだけで判断しないほうがよさそうです。"
+    },
+    {
+      "tag": "日本",
+      "kicker": "",
+      "flag": "",
+      "region": "日本",
+      "vertical": false,
+      "headline": "三省堂が「ぎゅられる」を2026年の今年の言葉に選んだと報道",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "「シンギュラリティ」に受け身を付けた俗語で、「AIに追い越される」という意味。2025年ごろから、コーディングや下書きをAIに任せる体験とともに広まった。"
+      ],
+      "imi": "AIに仕事を奪われる感覚が、流行語になるほど身近になった。",
+      "links": [
+        "https://x.com/interesting_aIl/status/2137290424691630426",
+        "https://x.com/adar2378/status/2137245273869230461"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "「ぎゅられる」、初めて聞きましたが言いたいことはすごく分かります。コーディングを任せていると、確かに追い越される感覚はある。ただ、何を作るか決めるのはまだ人間側だと思っています。"
+    },
+    {
+      "tag": "ロボット",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "川崎重工の橋本康彦社長、工場での人型ロボット活用に疑問（FT）",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "汎用の人型ロボットは「何でも屋だが、どれも極められない」存在になりかねず、繰り返し作業が中心の量産ラインには向かないとし、特定用途向けの設計を重視する考えを示した。"
+      ],
+      "imi": "人型ロボットへの期待が先行する中、現場の製造業からは用途を絞るべきだという声が出ている。",
+      "links": [
+        "https://x.com/FT/status/2137172151228662112",
+        "https://x.com/Polymarket/status/2137053662891356446"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "「何でも屋だが、どれも極められない」は現場の人らしい言葉です。工場の繰り返し作業なら専用機のほうが強い、というのは納得感があります。汎用かどうかより、止まらずに動くかが大事ですね。"
+    },
+    {
+      "tag": "信頼",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "ソウル大学の研究室、Claudeの利用をやめGeminiやQwenへ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Claude内でだけ話した未発表の研究に触れるメールがAnthropic社員から届いたと説明。本人も因果関係は証明できないとし、Anthropic側は公開データと2023年のプレプリントに基づくと反論した。別にInsilico Medicineも、Claudeをやめてオープンウェイトのモデルに移ると表明している。"
+      ],
+      "imi": "AI企業が創薬など顧客の領域に進出すると、研究者がデータを預けること自体が信頼の問題になる。",
+      "links": [
+        "https://x.com/MyDaebakCafe/status/2137261961389711844",
+        "https://x.com/NIPPORI57/status/2137197214493487390"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "因果関係は証明できない、と本人も言っている話なので断定はしません。でも未発表の研究をAIに入れるとき、どこまで信用するかは各自で線を引いておくべきだと改めて思いました。重要なものはローカルやオープンウェイトで、という判断は理解できます。"
+    },
+    {
+      "tag": "創作",
+      "kicker": "",
+      "flag": "",
+      "region": "欧米",
+      "vertical": false,
+      "headline": "創作の現場でAI生成物への疲れと反発",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "AI生成の映像に「もう慣れてしまった」という投稿が広がる一方、AO3ではAI利用を隠したファンフィクション作者への批判が続いている。鬼滅の刃の最終章を、公開前の映画（2029年予定）に先駆けてKling 4.5などで103分のAIアニメにしたファン作品には、「台無しにする」との声も出た。"
+      ],
+      "imi": "作るコストが下がるほど、受け手は「誰が、どう作ったか」を気にするようになっている。",
+      "links": [
+        "https://x.com/dabit3/status/2137227758946157042",
+        "https://x.com/mythjikook/status/2137234819319058864",
+        "https://x.com/Ezjie2/status/2136947595197214846",
+        "https://x.com/RackzHQ/status/2137062786979242033"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "103分のAIアニメを作れてしまうのはすごいですが、原作ファンが「台無し」と感じるのも分かります。作れることと、作っていいことは別。慣れと反発が同時に進んでいるのが今っぽいです。"
+    },
+    {
+      "tag": "創作",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Blenderのプロが「AIについていけない」と引退を表明、議論に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "熟練者こそAIツールを使いこなせるはずだという反論や、技術力が強みだった人より、行動力のある非技術者の方がAIで得をするという指摘が出た。"
+      ],
+      "imi": "AIで価値が上がる技能と下がる技能の入れ替わりが、クリエイターの間で現実の問題になっている。",
+      "links": [
+        "https://x.com/orbitremorse/status/2137108528938791185",
+        "https://x.com/CartuneNetwerk/status/2137206665414095210"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "技術力より行動力のある人がAIで得をする、という指摘は半分当たっていると思います。でも熟練者の目はAIの出力を判断するときにこそ効くので、引退はちょっともったいない気がします。"
+    },
+    {
+      "tag": "立法",
+      "kicker": "",
+      "flag": "",
+      "region": "米国",
+      "vertical": false,
+      "headline": "米議会、AIで作られた法案の急増で対応に追われる（Axios）",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "提出法案は55%増の2万1,040件で50年ぶりの高水準。議員がClaudeやChatGPTで法案を作る速さが、職員の審査を上回っている。成立した法律は166件にとどまった。"
+      ],
+      "imi": "立法の現場でも、作る量が増えるほど確認する人の負担が重くなっている。",
+      "links": [
+        "https://x.com/Polymarket/status/2136865852180058544",
+        "https://x.com/liquidtrading/status/2136871205655232568"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "提出法案が2万1,040件で成立は166件。書く速さだけ上がって、読む側が追いつかない構図はコードレビューとまったく同じです。作る量より、検証の仕組みのほうが先に必要なんですよね。"
+    },
+    {
+      "tag": "日本",
+      "kicker": "",
+      "flag": "",
+      "region": "日本",
+      "vertical": false,
+      "headline": "日本：「AIを導入しても生産性は上がりませんよ」論が話題に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "「AIを導入しても生産性は上がりませんよ」とする山口周氏の論考が話題に。技術が上がるほど工数や技術力が値踏みされ、労働あたりの対価は下がる、といった反応が寄せられた。別の投稿では、個人の作業効率が上がっても、業務や人員配置を変えなければ会社の生産性にはつながりにくいとの指摘も。"
+      ],
+      "imi": "AI導入の効果は、ツールよりも業務と評価の設計で決まる、という議論が日本で続いている。",
+      "links": [
+        "https://x.com/T_MURACHI/status/2137214648810389533",
+        "https://x.com/mohno/status/2137176598206173248",
+        "https://x.com/tommy_love123/status/2137159499173769587"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "個人の作業が速くなっても、業務や人員配置を変えなければ会社の生産性は上がらない。これは本当にそう思います。AIを入れること自体より、仕事の流れを作り直せるかどうかが分かれ目です。"
+    },
+    {
+      "tag": "フィリピン",
+      "kicker": "",
+      "flag": "",
+      "region": "フィリピン",
+      "vertical": false,
+      "headline": "フィリピン：BPO大手NQX、生産性向上へAIを導入",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "BPO大手NQX（現地法人Quantrics Enterprises）が、生産性向上と競争力強化のためにAIを取り入れると報道された。X上では「フィリピンはAIとBPOで他国より集中リスクが大きい」との声も。"
+      ],
+      "imi": "昨日伝えた業界目標の下方修正に続き、比のBPO企業はAIを生産性の武器として打ち出し始めている。",
+      "links": [
+        "https://x.com/mnlstandardph/status/2137053016478064725",
+        "https://x.com/mavtradesgold/status/2137072562576470378"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "フィリピンに住んでいるので、BPOとAIの話はいつも他人事ではありません。大手がAIを入れて生産性を上げる一方で、人の仕事がどう変わるのか。集中リスクという声も、現地の実感として分かります。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "Telegram、50MB未満のメモリで動く音声認識「TinyASR」をOSS公開：言語パックあたり30〜38MiB、75言語・文字体系に対応し、M5 ProのCPU4スレッドで最大155倍速。完全オフラインで、ブラウザ内でも動く。英語FLEURSでWhisper Tiny/Baseを上回るといい、GPL-3.0",
+          "u": "https://x.com/DidoofficialM/status/2137223654853239071"
+        },
+        {
+          "t": "OpenMOSS「ETA-RL-27B」の重みを公開：人間のデモなしにシミュレーション上の強化学習だけで操作を学び、未知のVLABench課題で76%。Apache 2.0",
+          "u": "https://x.com/ajaytoronto1/status/2137171688043520335"
+        },
+        {
+          "t": "Higgsfield「MCP 3.0」：Claudeのチャット内で/anime（長編アニメ）、/3d、/musicなどを使える。ホメロスの「イリアス」を約1.5時間のアニメにした作品も話題に",
+          "u": "https://x.com/higgsfield_ai/status/2137247790925578361"
+        },
+        {
+          "t": "CapCut Webに動画生成「Seedance 2.6」「Seedance 2.6 Flash」が登場",
+          "u": "https://x.com/SirGlavan_/status/2136860768972718177"
+        },
+        {
+          "t": "MiniMax、自社モデルM4が中国製EDAツール7種を使い、55nmのAIアクセラレータのレイアウトまで設計したと発表。FPGAでの検証にとどまり、シリコンでの検証はまだ",
+          "u": "https://x.com/katabou2/status/2137292577896644691"
+        },
+        {
+          "t": "【続報】Grok 4.8：Artificial Analysis v5.1.1の内部ベンチで1.8Tループ版が56.8（6位）。12/25に伝えた公開予定について、testingcatalogが「明日リリースか」との観測を投稿",
+          "u": "https://x.com/testingcatalog/status/2137096617652019669"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論",
+      "items": [
+        {
+          "t": "Fermion Research「Neutrino-2」：Thinking Machines LabのInkling-2-Mini（26.4B、ループ型）を16ビット比11分の1に圧縮し4.8GBに。9ベンチ平均は公式版の98.8%、16GBのM5 MacBook Airで最大102.1tok/s（開発元の測定）",
+          "u": "https://x.com/nagasawatsubasa/status/2137099927301820886"
+        },
+        {
+          "t": "Muse-Glimmer-1.5-30Bの8GB GPU向けGGUF量子化版が公開。素のllama.cpp、Ollama、LM Studioで動き、WikiText-2の品質指標で同サイズの既存量子化を上回る（作者の自己申告）",
+          "u": "https://x.com/ai_hakase_/status/2137158314727252122"
+        },
+        {
+          "t": "MiniCPM5-15B-A2.5B（総15B・活性2.5BのMoE、端末でのエージェント・ツール呼び出し向け）：公式Q4版は9.12GB。iPhone 18 Pro Maxで52 tok/s、Ollama・LM Studioに対応",
+          "u": "https://x.com/MagNornsX/status/2137301243823349786"
+        },
+        {
+          "t": "M5 Pro Mac miniで推論エンジン「KarmaAI」を比較：38タスクの合計時間で、Qwen4 35BはKarmaAI 94秒、Ollama 128秒、llama.cpp 194秒、MLX 222秒（開発者本人の測定）",
+          "u": "https://x.com/chris_naas/status/2137249937494552751"
+        },
+        {
+          "t": "CPU・GPUに加えてNVMeも使うローカルLLM高速化の仕組み「zLLM」が公開",
+          "u": "https://x.com/s_ysaz/status/2137008846484766787"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "T3 Code 0.1.18：2,300件超の変更。Claude実行時のメモリ使用量を削減し、Copilot連携を作り直し、1Passwordの認証情報をエージェントの環境変数に渡す/secretを追加。Claude Code、Codex、Cursorなどをまとめて動かす",
+          "u": "https://x.com/stretchcloud/status/2137124328122503600"
+        },
+        {
+          "t": "Reverse API Engineer（MIT）：サイトの通信をHARに記録し、コーディングエージェントに型付きのAPIクライアントを書かせるスキル。GitHubで1万3,233スター",
+          "u": "https://x.com/celine100100/status/2137074130625183808"
+        },
+        {
+          "t": "Agent Reach：Claude Code、Codex、CursorからRedditのスレッドやYouTubeの文字起こしを読める。MIT、約12.5万スター",
+          "u": "https://x.com/Torerone/status/2137201859156644142"
+        },
+        {
+          "t": "AIUsage：12以上のAIサービスの利用枠、トークン消費、複数アカウントを1画面で管理するGitHubのOSS",
+          "u": "https://x.com/Meigance/status/2137014604853399765"
+        },
+        {
+          "t": "DeskDive：OpenAI Skydiveの代替をうたうRust製OSSの画面操作エージェント。10〜14MBの単一バイナリで、Claude Codeなどから接続できる",
+          "u": "https://x.com/Dadiefz/status/2137067891669557602"
+        },
+        {
+          "t": "Mobaide（Apache 2.0）：自宅PCで動くClaude Code、Codex、Cursorなど8つのエージェントを、QRコードを読み込んでスマホから確認・指示できる",
+          "u": "https://x.com/Pooriaph1/status/2137207502638842320"
+        },
+        {
+          "t": "Google Stitch、デザインからコードへの作業向けにApache-2.0のエージェントスキル16種を公開",
+          "u": "https://x.com/ZionL54543/status/2137163335187505459"
+        },
+        {
+          "t": "UEFN（フォートナイトの制作環境）：内蔵のUnreal Assistantの代わりに、Claude Code、Codex、Cursor、OpenCodeを自分のAIアカウントで使えるように（GamesHub報道）",
+          "u": "https://x.com/tecknewsreport/status/2137188515066622042"
+        },
+        {
+          "t": "PerplexityのMacアプリとCLIで、AmazonのオープンウェイトのコーディングモデルErgoが使えるように。100万トークン対応",
+          "u": "https://x.com/BroadwakeAI/status/2137259901798031649"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursor・Antigravityなど",
+      "items": [
+        {
+          "t": "Claude Code 2.1.354：MEMORY.mdが読み込み上限（200行または25KB）を超えると起動時に警告。/doctor prompt-auditも改善",
+          "u": "https://x.com/rion_natume/status/2137113234519830905"
+        },
+        {
+          "t": "Claude「Reflect」：設定内で自分の利用状況（最も使った曜日・時間帯、会話のテーマなど）を振り返れる。メモリを有効にしたFree〜Ultra向けで、Team・Enterpriseは対象外",
+          "u": "https://x.com/imrsinghh/status/2137002146835140890"
+        },
+        {
+          "t": "Antigravityに「Account Activity」統計の予告：モデル・利用環境・作業内容ごとの内訳を1年・90日・30日で表示し、画像として共有できる",
+          "u": "https://x.com/testingcatalog/status/2136971448921231485"
+        },
+        {
+          "t": "Mac版Geminiアプリのコンピューター操作が無料ユーザーにも拡大：仮想ディスプレイ上で動き、自分の画面は使える。米国・インド・日本・韓国の個人アカウント（18歳以上）に英語で無料提供",
+          "u": "https://x.com/tingchang0420/status/2137175418201379318"
+        },
+        {
+          "t": "ChatGPT、会話内でSpotifyの曲を再生できる音楽プレーヤーを準備中との情報（testingcatalog）",
+          "u": "https://x.com/testingcatalog/status/2137323797128569327"
+        },
+        {
+          "t": "Perplexityのコーディングエージェント、AA Coding Agent Indexで60.2の首位。ただしタスクあたりのAPI費用は10.92ドルで、同じ点数のGitHub Copilot Fusion（4.13ドル）の2.6倍",
+          "u": "https://x.com/stretchcloud/status/2137129361287381254"
+        },
+        {
+          "t": "JetBrains調査（2026年5〜7月）：仕事で使うAIコーディングツールはClaude Code 39%、GitHub Copilot 21%、Codex 16%、Cursor 12%",
+          "u": "https://x.com/saqarmax/status/2137156872033505552"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "WebsiteBench：専門家が作った70サイトを、ブラウザ操作だけで再現させるベンチマーク。隠しテストは4万6,916件で、8モデルの通過率は7.3〜26.1%",
+          "u": "https://x.com/nagasawatsubasa/status/2137141659058008409"
+        },
+        {
+          "t": "Google DeepMind・UCL「MultiVerse」：35サービス・809ツールで7万1,280回実行。最上位のGPT-6 Astraでも平均成功率は70.0%",
+          "u": "https://x.com/Fred7948/status/2137216988737085458"
+        },
+        {
+          "t": "ジョージア工科大（arXiv:2612.38927）：エージェント向けLLMサーバーが、短いトラフィック急増の後も性能が落ちたままになる理由を分析",
+          "u": "https://x.com/CrisSL0617/status/2137206233832546812"
+        },
+        {
+          "t": "RSI-Exam 1.0：エージェントが既存の手法を改良する80の研究課題。50機関・130人超の専門家と作成",
+          "u": "https://x.com/waynerad/status/2137003285571858553"
+        },
+        {
+          "t": "MemPalaceのコード分析：エージェントの記憶は、要約より原文のまま保存する方がLongMemEvalで優位（96.6%対84.2%）",
+          "u": "https://x.com/legeling567/status/2136996735339594066"
+        },
+        {
+          "t": "ローカルLLM（Qwen2.5 14B、GPT-OSS 20B）にKubernetes障害の原因を調べさせる研究：ログに紛れた助言のような文を17〜19%の割合で取り込んだ",
+          "u": "https://x.com/ax_supporter/status/2137239756765560847"
+        }
+      ]
+    },
+    {
+      "name": "日本語の投稿",
+      "items": [
+        {
+          "t": "読売新聞「高額な部屋を勝手に予約、機密情報を外部メール…『AIエージェント』任せにご用心」",
+          "u": "https://x.com/Yomiuri_Online/status/2137023826404036853"
+        },
+        {
+          "t": "freee会計をAIエージェントから操作できるように。経理は「読ませる・下書きさせる・確定させる」の線引きを先に決め、支払いの実行はAIに渡さない、との提案",
+          "u": "https://x.com/uckincjapan/status/2137315087996375520"
+        },
+        {
+          "t": "NVIDIAがコードから編集可能な3Dシーンを作るエージェント「nano-code2video」をOSS公開（12/26）、Skydive代替の高速な画面操作エージェント「FlashCUA」など、週のテックニュースまとめ",
+          "u": "https://x.com/technewsradiojp/status/2137077498697466195"
+        },
+        {
+          "t": "GPT-6.3-Astra（Codex）とClaude Opus 5.6に設計・実装・検証を任せ、動画生成AIを使わずに冬景色の3D CGI映像を制作した個人開発者の作品",
+          "u": "https://x.com/tuzuminami/status/2137318318105374983"
+        }
+      ]
+    }
+  ]
+}
