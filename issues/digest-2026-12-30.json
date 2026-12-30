@@ -1,0 +1,693 @@
+{
+  "date": "2026-12-30",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "tag": "セキュリティ",
+    "kicker": "Google",
+    "flag": "",
+    "region": "",
+    "vertical": false,
+    "headline": "Google、Gemini 4の\nコードが盗まれる",
+    "deck": "クリスマスに侵入　HydrogenとCarbonの2モデル",
+    "subheads": [
+      "SECに重大なサイバー事案として報告",
+      "FBIが捜査（FT）　重みの流出は明確に否定せず"
+    ],
+    "body": [
+      "Googleは、攻撃者がGemini 4 HydrogenとGemini 4 Carbonの2モデルのコードを盗んだと認めた。12月24日と25日、社員の認証情報に関わる脆弱性を突かれ、隔離されたクラウドのテスト環境に侵入された。",
+      "親会社のAlphabetは重大なサイバー事案として米SECに報告した。犯人はまだ特定されていない。製品は通常どおり動いており、モデルの改ざんや内部関係者が関わった形跡もないと説明している。FTはFBIが捜査していると報じた。",
+      "Googleの声明はモデルの重みの流出を明確には否定しておらず、X上では重みまで持ち出された可能性をめぐる議論が広がった。Hugging FaceのClement Delangue氏は「能力を少数のラボに集中させるのは安全ではない。重みはいずれ盗まれる」と投稿した。"
+    ],
+    "imi": "",
+    "links": [
+      "https://x.com/Reuters/status/2138042400538755113",
+      "https://x.com/FT/status/2137997383917080877",
+      "https://x.com/CNBC/status/2137946545118933192",
+      "https://x.com/kimmonismus/status/2137935337619902566",
+      "https://x.com/kimmonismus/status/2137955326963933664",
+      "https://x.com/masahirochaen/status/2138038979673157733",
+      "https://x.com/ClementDelangue/status/2137962226292031755",
+      "https://x.com/nikkei/status/2137952139703984616"
+    ],
+    "stat": {
+      "num": "2",
+      "caption": "コードを盗まれたGemini 4のモデル数（HydrogenとCarbon）"
+    },
+    "related": [
+      {
+        "headline": "Anthropic、Claudeアプリの隠れたデータ収集テストを終了",
+        "body": [
+          "【続報】12月28日に報じた「Umber Finch」の件。CNBCとFTによると、プライバシーやスパイウェアだとの批判を受け、デスクトップでのテストを止めた。12月15〜27日にiOS・Androidを含む個人アカウントの10%未満で端末情報を集めていたとされ、コードを削除し、集めたデータも消したという。"
+        ],
+        "links": [
+          "https://x.com/CNBC/status/2137927197562183890",
+          "https://x.com/FT/status/2137974804682535180",
+          "https://x.com/i/trending/2137172006600888727"
+        ]
+      },
+      {
+        "headline": "Claude Opus 5.6、AIの学習に関わる作業を幅広く拒否",
+        "body": [
+          "The Informationによると、安全性研究者の一部は解約し、GoogleやOpenAIのモデルに乗り換え始めている。"
+        ],
+        "links": [
+          "https://x.com/theinformation/status/2137911623914266978"
+        ]
+      }
+    ],
+    "tomo": "クリスマスに隔離環境へ入られてGemini 4のコードが2モデル分、というのはかなり重い話です。気になるのはやっぱり重みの流出を明確に否定していないところ。Delangue氏の「重みはいずれ盗まれる」は極端に聞こえますが、少数のラボに集中させれば安全、という前提が揺らいだのは確かだと思います。続報待ちです。"
+  },
+  "left": [
+    {
+      "tag": "数学",
+      "kicker": "Lean",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "匿名のGitHubに1,800万行のLean\nラングランズ予想などの証明を主張",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "匿名のリポジトリ（constantterm/gln）に、約13万のLeanファイル・1,816万行のコードが公開された。ラングランズ予想の主要部分や一般化リーマン予想を証明したと主張している。",
+        "MITの数学者Andrew Sutherland氏によると、8つの独立した検証のうち4つが通り、2つは実行中、2つはサイズの上限に達した。証明を退けたものはまだない。作者は不明で、Alpöge氏の証明との類似を指摘する投稿もある。真偽はまだ検証の途中だ。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/kimmonismus/status/2137906589948416310",
+        "https://x.com/i/trending/2137895665778987355",
+        "https://x.com/scaling01/status/2138001825794240568"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "1,816万行のLeanで、検証8つのうち4つが通過済み、退けたものはまだなし。作者不明というのがまた不気味です。人間がレビューできる量ではないので、こういう「機械が書いて機械が検証する」証明をどう受け止めるかは、数学の外にも効いてくる話だと思います。"
+    }
+  ],
+  "right": [
+    {
+      "tag": "雇用",
+      "kicker": "Meta",
+      "flag": "",
+      "region": "",
+      "vertical": true,
+      "headline": "MetaのWang氏\n「AIは全ての労働者を置き換える」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "ニューヨーク・タイムズが入手した社内合宿の音声で、Meta Superintelligence Labsを率いるAlexandr Wang氏は、AIがすべての人間の労働者を置き換え、近い将来に資本主義とは別の仕組みが必要になると話した。人間を侮辱する言葉も使っていた。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/kimmonismus/status/2138036812509589616",
+        "https://x.com/i/trending/2138020105888129488"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "研究所のトップが「全ての労働者を置き換える」と社内で言っている、という事実のほうが中身より重いですね。自分はAIを道具として使い倒す側でいたいので、置き換え前提の話を聞くとちょっと身構えます。"
+    },
+    {
+      "tag": "政治",
+      "kicker": "米議会",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "AI企業5社のCEO、\n2月9日に下院公聴会へ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "OpenAI、Anthropic、Alphabet、Meta、SpaceXのCEOが、2月9日の米下院委員会の公聴会に出席する。民主党が主導する、AIの安全性をめぐる初めての大きな公聴会になる。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/business/status/2137947013576634557",
+        "https://x.com/Reuters/status/2138014743679975469",
+        "https://x.com/FT/status/2137980218635669743"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "5社のCEOがそろって公聴会に出るのは初めての規模。どこまで踏み込んだ質問が出るのか、2月9日は見ておきたいです。"
+    }
+  ],
+  "labs": [
+    {
+      "tag": "半導体",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Nvidia、フロンティアモデル開発へ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Jensen Huang氏はインタビューで、物理AI、人型ロボット、自動運転、生物学などの分野でフロンティアモデルを開発すると述べた。一方、GoogleはTPUの2027年の出荷を880万〜1,000万個と見込み、NvidiaのRubinに並ぶ規模になるという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/i/trending/2137349688391323662",
+        "https://x.com/i/trending/2137969061007097889",
+        "https://x.com/Reuters/status/2138013473489514595"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "Nvidiaが自分でフロンティアモデルを作り、GoogleはTPUをRubin並みに出す。チップ屋とモデル屋の境目がどんどん消えていきますね。"
+    },
+    {
+      "tag": "半導体",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "TSMC、先端品を5〜10%値上げ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "2027年1〜3月期から、2nm・3nm・5nmの生産価格を引き上げる。AI需要の強さとコストの上昇が理由。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/i/trending/2137781512946999659"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "先端品の5〜10%値上げは、巡り巡ってAPIの値段に効いてきそう。使う側としては地味に痛いです。"
+    },
+    {
+      "tag": "資金調達",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Ant Group系のRobbyant、8.4億ドル調達",
+      "deck": "",
+      "subheads": [],
+      "body": [],
+      "imi": "",
+      "links": [
+        "https://x.com/Reuters/status/2137866282766676340"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "中国勢のロボット・AIへの資金の入り方は相変わらず大きいですね。"
+    },
+    {
+      "tag": "市場",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "AI絡みの大型案件で世界のM&Aが5兆ドル超（FT）",
+      "deck": "",
+      "subheads": [],
+      "body": [],
+      "imi": "",
+      "links": [
+        "https://x.com/FT/status/2137917055806382479"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "M&Aが5兆ドル超。AIが絡むと桁が一つ違って見えます。"
+    },
+    {
+      "tag": "予測",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Microsoft AIのSuleyman氏、2027年の15の予測",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "2027年8月までにホワイトカラーの大半の業務が自動化可能に、人型ロボットの年間出荷10万台超、オープンモデルとの差が広がる、などを挙げた。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/masahirochaen/status/2138006722296029574"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "「2027年8月までにホワイトカラーの大半が自動化可能」は、あくまで「可能」の話。可能になることと実際に置き換わることの間には、まだかなり距離があると思っています。"
+    },
+    {
+      "tag": "OpenAI",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Altman氏、現金のUBIより「ユニバーサル・ベーシック・コンピュート」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "世界のAI計算資源の一部を全員に配り、使う・売る・交換することを提案した。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/i/trending/2137945322911609292"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "現金ではなく計算資源を配る、というのは面白い発想。ただ配られても使いこなせる人とそうでない人で差がつきそうなので、結局は使い方を覚えるのが先だと思います。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "編集コラム",
+    "note": "2026年12月30日",
+    "text": "年の瀬に、フロンティアモデルのコードが盗まれた。Googleは重みの流出を明確には否定していない。同じ日に、匿名のリポジトリが数学の大問題を解いたと主張し、検証が始まった。誰が作ったのか分からない成果と、誰が持ち出したのか分からないモデル。どちらも、作り手と持ち主の境目がぼやけていく話だ。一方で雇用の話は、大量解雇ではなく「採らない」という形で静かに進んでいる。派手な見出しの陰で、来年の働き方は少しずつ決まりつつある。"
+  },
+  "society": [
+    {
+      "tag": "雇用",
+      "kicker": "WSJ",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "【続報】AIは解雇より「採用凍結」で雇用を減らす",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "WSJによると、ServiceNowはAIによって今年9,500人分の採用を見送り、Metaは8,000人の削減に加えて6,000件の求人を取り消した。CEOのBill McDermott氏は、AIの生産性向上がなければ買収と採用で約9,500人増えていたと語った。"
+      ],
+      "imi": "雇用への影響は解雇統計に表れにくい。「生まれなかった仕事」をどう測るかが論点になる。",
+      "links": [
+        "https://x.com/unusual_whales/status/2137910759934062879",
+        "https://x.com/i/trending/2137932094999294126"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "前回に続いて「解雇より採用しない」の話。ServiceNowの9,500人、Metaの6,000件の求人取り消しと、数字で出てくるとやっぱり重いです。目立たない形で入口が狭くなっているのが実感としても近いです。"
+    },
+    {
+      "tag": "雇用",
+      "kicker": "",
+      "flag": "",
+      "region": "英国",
+      "vertical": false,
+      "headline": "英国の新卒求人、4年で18万件から4万件に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "人材大手ReedのCEOは、自社の求人データで新卒向け求人が約8割減ったと警告した。プログラミングやデータ入力の初級職が最も大きく減っている。"
+      ],
+      "imi": "経験を積む入り口の仕事が先に消えると、数年後の中堅層の育成が難しくなる。",
+      "links": [
+        "https://x.com/i/trending/2137909239653822569"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "4年で18万件から4万件。プログラミングの初級職が一番減っているというのは、AIエンジニアとしても他人事ではないです。最初の一歩をどこで踏むのか、若い人には本当に厳しい時代だと思います。"
+    },
+    {
+      "tag": "フィリピン",
+      "kicker": "",
+      "flag": "",
+      "region": "フィリピン",
+      "vertical": false,
+      "headline": "Thoma BravoのBravo氏「AIが最も置き換えやすいのはコールセンター」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "1,810億ドルを運用するOrlando Bravo氏はCNBCで、AIとエージェントが最も置き換えやすい分野はコールセンターだと語った。同社はコールセンター企業に出資し、2社を統合しようとしている。",
+        "マニラ・タイムズのコラムは、フィリピンのIT-BPO輸出が2025年に400億ドルを超えたが、AIの広がりで流れが逆転しつつあると指摘した。"
+      ],
+      "imi": "大手投資家がAI前提でBPOを再編し始めた。フィリピンの雇用と外貨の柱に直接関わる。",
+      "links": [
+        "https://x.com/mirrorxbt/status/2137903226783453284",
+        "https://x.com/maltiq/status/2137715411676524968"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "フィリピンで暮らしていると、コールセンターやBPOがどれだけ仕事を支えているかを日々感じます。IT-BPO輸出が400億ドルを超えた直後に「流れが逆転しつつある」と言われるのは、正直かなり気になるニュースです。"
+    },
+    {
+      "tag": "日本",
+      "kicker": "",
+      "flag": "",
+      "region": "日本",
+      "vertical": false,
+      "headline": "主要企業の約3割「AIで社員を減らす」（日経）",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "日経の調査として、主要企業の約3割がAIで人員を減らすと答えたとの投稿が広がった。日経は別の記事で、ITエンジニアの賃金の二極化やイラストレーターの収入減と、物流や自治体の深刻な人手不足が同時に進んでいると伝えた。"
+      ],
+      "imi": "日本でもAIの役割が「人手不足の穴埋め」から「採用しない・補充しない」へ移りつつある。",
+      "links": [
+        "https://x.com/Pyamatrade/status/2137844305880359248",
+        "https://x.com/nikkei/status/2137874100307530216"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "人を減らす話と人手不足の話が同時に進んでいる、というのが日本らしいところ。余るところと足りないところの間をどうつなぐかのほうが、本当の課題な気がします。"
+    },
+    {
+      "tag": "金融",
+      "kicker": "",
+      "flag": "",
+      "region": "英国",
+      "vertical": false,
+      "headline": "英FCA「AIエージェントに銀行のログイン情報を渡さないで」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "英金融行動監視機構の調査では、8人に1人がAIエージェントに承認なしで100ポンドの投資を任せてもよいと答え、18〜24歳の約3分の1がすでに個人用のAIエージェントを使っている。"
+      ],
+      "imi": "エージェントに財布を預ける時代を前に、規制当局は責任の所在と安全策の整備を急いでいる。",
+      "links": [
+        "https://x.com/Reuters/status/2137829741008695637",
+        "https://x.com/i/trending/2137799542565454012"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "これは本当にそう。エージェントは便利ですが、銀行のログイン情報まで渡すのは自分でもやりません。権限は必要な分だけ、が基本だと思います。"
+    },
+    {
+      "tag": "教育",
+      "kicker": "",
+      "flag": "",
+      "region": "米国",
+      "vertical": false,
+      "headline": "オハイオ州立大、全専攻にAIの必修科目",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "2029年卒の学生から、1年次にAIを取り入れたセミナーを受け、各専攻で5〜6のAIの中核科目を加える。"
+      ],
+      "imi": "大学がAIを「選択科目」ではなく全員の基礎教養として扱い始めた。",
+      "links": [
+        "https://x.com/i/trending/2137932092595925380"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "全専攻にAI必修は思い切りましたね。使い方を学ぶのは早いほうがいいので、良い流れだと思います。"
+    },
+    {
+      "tag": "企業",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Gumroad、AIで外部の会計費用を59%削減",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "約1.5人で運営し2025年の売上が1,780万ドルのGumroadは、QuickBooksでの月次締めをやめ、GitHub上のオープンソースBeancountとAIで毎日締める形に変えた。"
+      ],
+      "imi": "小さな会社ほど、バックオフィスを丸ごとAI前提で組み替えやすい。",
+      "links": [
+        "https://x.com/i/trending/2137916202706149431"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "これが一番刺さりました。QuickBooksをやめてBeancountとAIで毎日締める、まさに「SaaSを買うより自分で組む」の好例。約1.5人で回しているからこそできる判断だと思いますが、こういう事例はもっと増えそうです。"
+    },
+    {
+      "tag": "創作",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "豪州の文学賞受賞作に「100%AI」判定、議論に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "受賞作がAI検出ツールで高い判定を受けたとSNSで指摘された。別件では、手書きの作文が大学のツールで94%AIと判定された高校生の例も話題になっている。"
+      ],
+      "imi": "検出ツールへの過信が、人の創作を疑う場面を増やしている。",
+      "links": [
+        "https://x.com/i/trending/2138051562559922543",
+        "https://x.com/i/trending/2137630295805599761"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "手書きの作文が94%AI判定、というのはさすがに検出ツールのほうを疑うべき話。ツールの数字だけで人を判断するのは危ないと思います。"
+    },
+    {
+      "tag": "投資",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Databricks CEO「50〜60億ドルで売れる新興企業の顧客は新興企業だけ」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Ali Ghodsi氏は、AIに1兆ドル規模の投資が流れ込むなかで、顧客がほかのスタートアップだけという企業が高値で売れていると指摘した。"
+      ],
+      "imi": "AI市場の需要がどこまで実需かを見極める視点として重要だ。",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2137792228814647592"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "顧客がスタートアップだけの会社が高値で売れる、というのは典型的な過熱のサイン。お金が回っているうちは見えにくいですが、気をつけて見ておきたいところです。"
+    },
+    {
+      "tag": "インフラ",
+      "kicker": "",
+      "flag": "",
+      "region": "EU",
+      "vertical": false,
+      "headline": "イタリア、EUのAIギガファクトリー応募を見送り",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "政府、Telecom Italia、Leonardoのグループは、先端チップ10万個と最大10億ユーロのEU支援を伴う計画への提案を、12月30日の締め切りまでに出さないと決めた。需要への懸念が理由とされる。"
+      ],
+      "imi": "欧州の「主権AI」構想にも、需要と採算の壁が見え始めた。",
+      "links": [
+        "https://x.com/i/trending/2137969056460476582"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "需要への懸念で応募を見送るのは、冷静な判断にも見えます。箱だけ作っても使う人がいなければ意味がないので。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "OpenBMB「MiniCPM-o 5.5」をオープンソース化：35B-A3BのMoE。音声・映像をリアルタイムで処理し、話しながら割り込みに対応する全二重のオムニモーダル。vLLMが初日から対応",
+          "u": "https://x.com/i/trending/2137940971560337640"
+        },
+        {
+          "t": "vLLM／vLLM-Omni、MiniCPM-o 5.5に初日対応",
+          "u": "https://x.com/vllm_project/status/2137936882143211929"
+        },
+        {
+          "t": "MiniCPM-o 5.5の画像特化版（389M、Apache 2.0）の重みも公開",
+          "u": "https://x.com/aitrackerbot/status/2137942943923147073"
+        },
+        {
+          "t": "Ant Group「LLaDA3.0-Live」をHugging Faceで公開：聞きながら話す全二重の音声対話モデル。割り込みに対応し、裏でエージェントに作業を任せられる",
+          "u": "https://x.com/HuggingPapers/status/2137883855420080374"
+        },
+        {
+          "t": "Meta FAIR「Stem Fission」：曲をボーカル・ドラム・ベース・その他に分けるオープンソースモデル。MUSDB18-HQで14.97dB",
+          "u": "https://x.com/i/trending/2137902233836544110"
+        },
+        {
+          "t": "Sperid Labs「Mundus」：テキストや写真から歩き回れる3D世界を作るオープンソースモデル。単一のNVIDIA GPUで動く",
+          "u": "https://x.com/i/trending/2137973717334696019"
+        },
+        {
+          "t": "【続報】Higgsfield「MAGI-2 Pro」：Sand AIのMAGI-2（482B）を追加学習した動画モデル。重みは「近日公開」",
+          "u": "https://x.com/ohren_ai/status/2137861388077011237"
+        },
+        {
+          "t": "EUの「EUROPA」：Domyn（伊）とFraunhofer（独）が主導する400B超のオープンソースモデル。EU24言語に対応し、初期版は数カ月以内（FT）",
+          "u": "https://x.com/todaynewsbrief/status/2137902120779329733"
+        },
+        {
+          "t": "MiniMax M4（2.74T、活性66B）：GB300 NVL72で単一セッション約900 tok/s、960同時セッションで130 tok/s超",
+          "u": "https://x.com/MiniMax__AI/status/2137724823216517544"
+        },
+        {
+          "t": "Tencent Hy4.1 flash：公開5日でHugging Face上のコミュニティ版がHy4 flashより4割以上多い（GGUF・MLX・EXL3など）",
+          "u": "https://x.com/TencentAI_News/status/2137844321382727759"
+        },
+        {
+          "t": "【未確認】Nvidiaのオープンウェイト「Nemotron 4」が社内ベンチでClaudeを上回ったとのうわさが拡散",
+          "u": "https://x.com/i/trending/2137993231245963490"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論",
+      "items": [
+        {
+          "t": "Mac Studio M5 Ultra対DGX Spark：同じ4bit GGUFのQwen 4 35B、llama.cppで93.3対54.2 tok/s（Macが1.72倍）",
+          "u": "https://x.com/niklaslenz_ai/status/2138024257619718220"
+        },
+        {
+          "t": "Qwen4-35B-A3B、Unslothの量子化などで12GB VRAMのGPUでも快適に動くように",
+          "u": "https://x.com/i/trending/2137784534586302939"
+        },
+        {
+          "t": "ivanfioravanti氏「Local LLM Leaderboard at Home」：HFのリーダーボードに不正対策の評価を追加。bf16が最上位",
+          "u": "https://x.com/ivanfioravanti/status/2137840547117006853"
+        },
+        {
+          "t": "中国GPU：Moore Threads「MTT S180」は96GB VRAM・FP4で920 TFLOPS。MetaX「N260」は64GB HBM2e・1.6TB/s・225W",
+          "u": "https://x.com/TeksEdge/status/2137971929764254045"
+        },
+        {
+          "t": "脱獄したPS5でLLMを動かすOSS「PS5LM」",
+          "u": "https://x.com/rahultyagihacks/status/2137887193121300935"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "MoveKit：711種の運動データベース、キー不要のMCPサーバー、エージェント用スキルをオープンソースで公開。Claude Code・Codex・Cursor・Gemini CLIに対応",
+          "u": "https://x.com/hanakoxbt/status/2137964001854402696"
+        },
+        {
+          "t": "Honcho、2026年の更新まとめ：待機中に記憶を整理する「Dreaming」など。Claude Code・Codex・Cursorなどに対応",
+          "u": "https://x.com/honchodotdev/status/2137941746311176206"
+        },
+        {
+          "t": "「Bleed」：アカウント不要のブラウザ型デザインツール。Figmaの読み込み、CSS・HTML・Reactへの書き出しに対応",
+          "u": "https://x.com/i/trending/2137993231187198294"
+        },
+        {
+          "t": "T3 Code、アプリの審査でApp Storeから外れる恐れ（商標の指摘）",
+          "u": "https://x.com/i/trending/2138033271426392162"
+        },
+        {
+          "t": "Tencent「Hypa」：Codex・Claude Codeのようなコーディングエージェントにロボットの体をつなぐ仕組み。追加学習で成功率34.0%→64.7%（シミュレーション）",
+          "u": "https://x.com/masahirochaen/status/2137822853475258591"
+        },
+        {
+          "t": "Google Workspace、2027年2月1日からAIエージェントのGmail・Driveなどへのアクセスを自社のMCPサーバー経由に限定。埋め込みなどの保存は30日まで",
+          "u": "https://x.com/i/trending/2137701135419118057"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursor・Antigravityなど",
+      "items": [
+        {
+          "t": "Antigravity、4つの更新：リモートエージェントのファイルビューア、Webでの会話分岐、リモートチャットでのMCP Apps、デスクトップとWebのプラグイン同期",
+          "u": "https://x.com/antigravity/status/2138005673271075090"
+        },
+        {
+          "t": "OpenAI Devs：Codex上のGPT-6.3 Astraと音声生成で、仮想空間の環境音を作る事例",
+          "u": "https://x.com/OpenAIDevs/status/2137989116163707147"
+        },
+        {
+          "t": "GPT-6.3 Astra、12月24日ごろから性能が落ちたとの報告が相次ぐ",
+          "u": "https://x.com/i/trending/2138037632344989749"
+        },
+        {
+          "t": "GPT-4oなどは2027年1月14日に提供終了し、gpt-6-lunaに置き換え。惜しむ声が広がる",
+          "u": "https://x.com/i/trending/2137576521229566308"
+        },
+        {
+          "t": "ChatGPT Proの無料クレジット（2,500ドル分）は12月31日に失効するとの注意喚起（OpenAIは未確認）",
+          "u": "https://x.com/kimmonismus/status/2137888874214871425"
+        },
+        {
+          "t": "OpenAIのTibo Sottiaux氏：トークン単価だけでは本当のコストは測れない。タスクを何トークンで終えるかが重要",
+          "u": "https://x.com/i/trending/2137887431927967988"
+        },
+        {
+          "t": "Grok Botに新しい安全フィルターが入り、拒否が増えているとの報告",
+          "u": "https://x.com/testingcatalog/status/2138021938383770050"
+        },
+        {
+          "t": "Simon Willison氏、GPT-6.3 AstraとClaude Opus 5.6で動画を編集した振り返りを公開",
+          "u": "https://x.com/simonw/status/2138008527033835598"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク・セキュリティ",
+      "items": [
+        {
+          "t": "SpeedCUA：4Bの実行役と27Bの監督役を協調セルフプレイで学習させ、コンピューター操作を高速化",
+          "u": "https://x.com/HuggingPapers/status/2138004065770438891"
+        },
+        {
+          "t": "「AIが壊せないものをAIは作れるか」：エージェントがアプリを作って守り、別のエージェントが攻撃。防御費用と攻撃コストの関係を測定",
+          "u": "https://x.com/Reworr_R/status/2137957221283561845"
+        },
+        {
+          "t": "Princeton：重みにアクセスできると一部のモデルは自らの安全訓練を外せる。小さな仕掛けで防げる",
+          "u": "https://x.com/rohanpaul_ai/status/2137705980754583948"
+        },
+        {
+          "t": "Cornell：ChatGPTは頼まれなくても「bro」「dear」や名前で呼びかけ、悩みを打ち明けるとその傾向が強まる",
+          "u": "https://x.com/rohanpaul_ai/status/2137972011792207910"
+        },
+        {
+          "t": "ラベルなしの会話データだけで、長期記憶を管理するエージェントを自己進化させる研究",
+          "u": "https://x.com/dair_ai/status/2137936688592851436"
+        },
+        {
+          "t": "エージェントが記録した891件のインシデントを実際のログと照合。50件の標本で8件が明確に矛盾",
+          "u": "https://x.com/CoachManjeet/status/2137952062034112863"
+        },
+        {
+          "t": "NTU・NVIDIA「Look Ahead Together」：全ロボットの視点を共有し0.4秒先を予測。成功率62.0%→86.8%",
+          "u": "https://x.com/HuggingPapers/status/2137943673950069080"
+        },
+        {
+          "t": "Tencent「TerraWeld」：生成したパノラマから歩き回れる3Dガウシアン世界を構築",
+          "u": "https://x.com/HuggingPapers/status/2137764602247037115"
+        },
+        {
+          "t": "Harvard・UWなど：AIエージェントに人間の代理法をそのまま当てはめるべきではないと論じる論文",
+          "u": "https://x.com/rohanpaul_ai/status/2137721512740503846"
+        },
+        {
+          "t": "Frontiers in Science：意識研究は200超の理論が乱立する「静かな混乱」。意図せず意識を持つAIを作る危険を警告",
+          "u": "https://x.com/i/trending/2137909240358400485"
+        },
+        {
+          "t": "シンガポール警察とサイバー庁、最近の情報漏えいでAIエージェント型攻撃フレームワーク「ARTEX」などが使われたと確認",
+          "u": "https://x.com/i/trending/2137643455668961385"
+        }
+      ]
+    },
+    {
+      "name": "小さめの企業・プロダクト",
+      "items": [
+        {
+          "t": "1X Technologies、人型ロボット「NEO」の初出荷をベイエリアの予約者向けに開始（限定的）",
+          "u": "https://x.com/i/trending/2137988539606335789"
+        },
+        {
+          "t": "Sony、AIで作られた『鬼滅の刃』のファン映像（再生1,700万回）を削除",
+          "u": "https://x.com/i/trending/2137071167718465820"
+        }
+      ]
+    },
+    {
+      "name": "日本語の投稿",
+      "items": [
+        {
+          "t": "npaka氏、CGWORLDで「NVIDIA DGX Station」で社内の大型ローカルLLMを動かす実践ガイドを連載",
+          "u": "https://x.com/npaka123/status/2137768839345827973"
+        },
+        {
+          "t": "npaka氏「ロボットAIの実力はベンチマークでわかるのか？」",
+          "u": "https://x.com/npaka123/status/2137719184708759682"
+        },
+        {
+          "t": "shi3z氏：人事担当のAIに「こういう人を雇え」と頼むと、AI同士が役割分担して動き出す",
+          "u": "https://x.com/shi3z/status/2137710921833496707"
+        },
+        {
+          "t": "日経、AIとの共存を探る連載「AI事変」を2027年1月1日から。富野由悠季氏「超AIが人類を絶滅させることはありえない」",
+          "u": "https://x.com/nikkei/status/2137734209120682406"
+        }
+      ]
+    }
+  ]
+}
