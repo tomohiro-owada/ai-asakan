@@ -1,0 +1,600 @@
+{
+  "date": "2026-12-31",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "tag": "トップ",
+    "kicker": "NYT報道",
+    "flag": "",
+    "region": "",
+    "vertical": false,
+    "headline": "SpaceX、Claudeで\nGrokを「こっそり学習」か",
+    "deck": "Anthropicは遮断、マスク氏は反論のち「和解」",
+    "subheads": [
+      "1年以上、制限の抜け道を探し続けたと報道",
+      "米株はAI取引の先行き不安で下落"
+    ],
+    "body": [
+      "米ニューヨーク・タイムズは、SpaceXの技術者が1年以上にわたりAnthropicのClaudeを使ってGrokを学習させていたと報じた。Anthropicの制限を何度も回避し、Anthropicは先月SpaceXとTeslaのアクセスを遮断したという。日本語圏では、数百人規模の作業者が関わり、個人アカウントやAPI中継で回避していたとの要約も広がった。",
+      "マスク氏は「汚染されたデータ」をめぐる対立で、自分の側からAnthropicを切ったと反論した。その後、SpaceXとAnthropicは意見の違いを解消したとも述べ、遮断されたとの報道に異を唱えた。",
+      "ロイターによると、米国株はこの報道をきっかけにAI取引の持続性への不安が再燃し、下落した。"
+    ],
+    "imi": "モデルの出力を使った「蒸留」は、利用規約と競争のルールが最も曖昧な領域。フロンティアラボ同士のアクセス遮断が、市場まで動かす時代になった。",
+    "links": [
+      "https://x.com/kimmonismus/status/2138305950477881835",
+      "https://x.com/Reuters/status/2138369590233125059",
+      "https://x.com/business/status/2138382634002645471",
+      "https://x.com/Reuters/status/2138361868225757293",
+      "https://x.com/masahirochaen/status/2138396736360251394"
+    ],
+    "stat": {
+      "num": "1年超",
+      "caption": "NYTが報じたClaudeでのGrok学習の期間"
+    },
+    "related": [
+      {
+        "headline": "マスク氏「Blackwellは120万基超、うち100万がGB300で稼働中」",
+        "body": [],
+        "links": [
+          "https://x.com/elonmusk/status/2138304895585329153"
+        ]
+      }
+    ],
+    "tomo": "Claudeの出力でGrokを学習、が本当なら蒸留の線引きがいよいよ問われますね。遮断した・自分から切った・もう和解した、と話がころころ変わるのも含めて、まだ全体像は見えていない印象です。それより、ラボ同士のケンカで株価まで下がるというのが、今のAI相場の危うさをよく表していると思います。"
+  },
+  "left": [
+    {
+      "tag": "続報",
+      "kicker": "ロイター独自",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Anthropicにも同時期に\nハッキングの試み",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "ロイターの独自報道によると、GoogleのAIモデルが侵入を受けたのと同じ時期に、Anthropicにもハッキングの試みがあった。試みは失敗したという。ロイターはGoogleの件の経緯もまとめている。",
+        "欧州の首脳は、AIを使ったサイバー攻撃がかつてない規模で押し寄せると警告した（Bloomberg）。"
+      ],
+      "imi": "フロンティアモデルそのものが攻撃の標的になっている。ラボのセキュリティは、もはや国家安全保障の問題だ。",
+      "links": [
+        "https://x.com/Reuters/status/2138402414143164851",
+        "https://x.com/Reuters/status/2138346937728307297",
+        "https://x.com/business/status/2138325259308687530"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "Googleと同じ時期にAnthropicも狙われていた、となると偶然ではなさそう。今回は失敗で済んだとはいえ、モデルそのものが標的になる流れはしばらく続くと思います。"
+    },
+    {
+      "tag": "暗号",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "米政府、AIの数学的発見で\n危うい暗号方式を特定",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "フロンティアAIラボの数学的発見を受け、米政府が危険にさらされる暗号アルゴリズムを特定したとの投稿。DSA、古いDiffie-Hellman群、ペアリングベース暗号が即時の対策対象とされ、P-256やEd25519にも言及があるという。"
+      ],
+      "imi": "AIが基礎数学を動かすと、インターネットの安全の前提まで書き換わる。",
+      "links": [
+        "https://x.com/kimmonismus/status/2138406322781487180"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "DSAや古いDiffie-Hellmanはともかく、P-256やEd25519まで名前が出てくるのはさすがにドキッとします。まだ投稿ベースの話なので、一次情報が出るまでは落ち着いて見ておきたいところ。"
+    }
+  ],
+  "right": [
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": true,
+      "headline": "Alibaba「Qwen-Image-3.5」\n画像の生成・編集で上位に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Qwenチームは画像の生成・編集モデル「Qwen-Image-3.5」を公開した。テキストから画像、画像から画像、複数ターンの編集に対応する。",
+        "Arenaでは1481点を記録し、Alibabaはラボ別で2位に。Artificial Analysisの画像編集では5位で、上はMicrosoft AIとOpenAIのモデルだけ。",
+        "音声合成の「Qwen-Audio-4-TTS」も、Artificial Analysisの英語Speech Arena 2部門で1位。APIは今のところAliyunのみ。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+        "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+        "https://x.com/ArtificialAnlys/status/2138200904146788804",
+        "https://x.com/ArtificialAnlys/status/2138152552936124831"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "画像編集で上にいるのがMicrosoft AIとOpenAIだけ、というのはQwenかなり強いですね。TTSも1位。ただAPIがAliyunだけなのは、使う側からするとちょっと手が出しにくいです。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Oracle、Broadcomから最大157億ドル借り入れ\nOpenAI向けチップを購入",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "The Informationによると、OracleはBroadcomから最大157億ドルを借り、BroadcomがOpenAIと作った推論チップ「Jalapeño」を買う。売り手が自社製品の購入資金を貸す形だ。Ed Zitron氏は、金利5.5%で、OpenAIがリース料を払うことに期待した「この時代で最も悪質なベンダーファイナンスの一つ」と批判した。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2138155352546058402",
+        "https://x.com/edzitron/status/2138111570085613978"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "売り手が買い手にお金を貸して自社のチップを買わせる。Zitron氏の批判はきついですが、構図だけ見ると確かに危うい。最後はOpenAIのリース料頼み、というのが気になります。"
+    }
+  ],
+  "labs": [
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "韓国、70億ドル規模の国策AI企業を設立へ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "来年は世界最高水準のオープンモデル並み、その後は総合で最高のモデルを目指す。防衛、科学、基幹産業に優先して提供する。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/wallstengine/status/2138240280314998834"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "国策でフロンティアを狙う国がまた一つ。まずはオープンモデル並みから、という目標の置き方は現実的だと思います。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Google、2027年にAIチップの生産量をNvidia並みに",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "ロイター報道として。ただし1チップの性能ではNvidiaのRubin（推論50ペタフロップス）がGoogleの約20を大きく上回るとの指摘も。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/wallstengine/status/2137962685853741281"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "量ではNvidia並み、1チップの性能ではまだ差がある。結局はどれだけ安く推論を回せるかの勝負になりそうです。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "NRG Energy、AIハイパースケーラーと15年契約で32億ドルの発電所",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "テキサス州に建設する（ロイター）。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Reuters/status/2138334524207439877"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "15年契約の発電所。AIの話なのに、最後は電気の話になるのが面白いところです。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "【続報】Kimi K3.2 Flashは総パラメータ335B",
+      "deck": "",
+      "subheads": [],
+      "body": [],
+      "imi": "",
+      "links": [
+        "https://x.com/kimmonismus/status/2138383005869654109"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "Flashと名前がついていても総パラメータは335B。「軽量版」の基準がどんどん上がっていきますね。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Moonshot「Kimi Life Science Plugin」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Kimi Workなどで使える研究向けプラグイン。20の科学スキルと10以上のデータベースを備える。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Kimi_Moonshot/status/2138113841242529881"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "汎用エージェントに分野ごとのスキルとデータベースを足していく形は、自分も好きなやり方です。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Unsloth Creative Studio",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "画像・音声・動画をすべてローカルで生成できるオープンソースのアプリ。Mac・Windows・Linux対応で、FLUX 3、Qwen-Image、MiniMax-H3、Kokoroなどを使える。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/UnslothAI/status/2138283930663149622"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "画像も音声も動画も全部ローカルで、しかもオープンソース。サブスクを増やすより手元で回したい派なので、こういうのはありがたいです。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "編集コラム",
+    "note": "2026年12月31日",
+    "text": "大みそかの話題は、AIがAIから学ぶことの是非だった。報道によれば、あるラボの技術者は他社のモデルの答えで自社のモデルを鍛え、遮断されるたびに抜け道を探したという。当事者は反論し、すでに和解したとも言う。真相はまだ見えない。同じ日、別のラボには侵入の試みがあり、政府はAIの数学が暗号を揺るがすと身構えた。モデルは、作るだけでなく守るものになった。一方でフィリピンでは、数百人がロボットのために服をたたんでいる。来年、人の仕事の一部は、AIに教えることそのものになるのかもしれない。"
+  },
+  "society": [
+    {
+      "tag": "フィリピン",
+      "kicker": "Nikkei Asia",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Telexistence、フィリピンで約500人がロボットの「先生」に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "日本のTelexistenceは、フィリピンにロボットのAIを訓練するセンターを開いた。約500人が24時間体制で服をたたんだり物を拾ったりし、ロボットが動作を学ぶ。同社のロボットはすでにファミリーマートで飲料を補充している。"
+      ],
+      "imi": "BPOの新しい形。人の作業そのものがAIの学習データとして輸出される。",
+      "links": [
+        "https://x.com/IPONewsroom_/status/2138349337574879498"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "フィリピンにいると、これは本当に身近な話。BPOの仕事が「ロボットの先生」に形を変えて続くのか、それとも自分たちの仕事をなくすデータを作っているのか。両面あるので複雑な気持ちで読みました。"
+    },
+    {
+      "tag": "企業",
+      "kicker": "AWS",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "AWS CEO「AI導入で社員の10%はついてこられないかも」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Matt Garman氏は、企業がAIを導入すると社員の10〜20%はすぐ使いこなし、70%は支援が必要で、10%は他社で別の役割を探すことになるかもしれないと述べた。また、コードが1行もないのに評価額100億ドルで資金を集める新興企業は「バブルっぽい」とも語った。"
+      ],
+      "imi": "大手クラウドのトップが、社内のAI格差と資金調達の過熱を同時に認めた。",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2138285228242448492",
+        "https://x.com/rohanpaul_ai/status/2138270127795880327"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "すぐ使いこなす人が10〜20%、支援が必要な人が70%。体感としてもそんな感じです。AIは結局道具なので、使い方を覚える支援にお金をかけたほうがいいと思います。"
+    },
+    {
+      "tag": "雇用",
+      "kicker": "Economist",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Economist「AIで職を失った人は街頭に出る」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "AIで職を失った人には、抗議に出る時間と動機の両方があると警告。政府は混乱した移行を想定し、備えを始めるべきだとした。Nate Silver氏も「AIへの反発は始まったばかり。AIラボが約束するものを、ほとんど誰も求めていない」と書いた。"
+      ],
+      "imi": "AIの社会的コストが、経済の話から政治の話へ移りつつある。",
+      "links": [
+        "https://x.com/unusual_whales/status/2138253015110840516",
+        "https://x.com/NateSilver538/status/2138368969228890532"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AIへの反発が経済から政治の話に移ってきました。便利さを語るだけでなく、仕事を失う側への備えも同時に考えないといけない時期だと思います。"
+    },
+    {
+      "tag": "医療",
+      "kicker": "Khosla Ventures",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Khosla氏「医師の専門知識はほぼ無料に、米国人は5倍使う」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "米国は年1兆ドルを医師の専門知識に払っているが、AIでそれはごくわずかな額になるとの見方。"
+      ],
+      "imi": "価格が下がると需要が爆発するという見立て。医療の量と質の配分が変わる。",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2138409787155153346"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "専門知識が安くなれば使う量が増える、というのは開発の現場でも同じことが起きています。調べものの道具としてのAIは、医療でも一番効くところだと思います。"
+    },
+    {
+      "tag": "ビジネス",
+      "kicker": "Monid",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "「次の100万ドルの売上は人ではなくエージェントから」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Monidは2026年のエージェント支出レポートを公開。第4四半期に最も伸びたカテゴリーは+507%だったという。"
+      ],
+      "imi": "買い手がエージェントになると、製品の売り方そのものが変わる。",
+      "links": [
+        "https://x.com/MonidHQ/status/2138355685788402053"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "買い手がエージェントになるなら、画面よりAPIのほうが大事になる。ヘッドレスなSaaSの流れとつながる話で、売る側の作り方も変わりそうです。"
+    },
+    {
+      "tag": "東南アジア",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "東南アジアのデータセンター、投げ売りに",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "台湾のアナリストによると、東南アジアのデータセンターが相次いで売りに出ている。タイの物件は建設費の半額で提示されたという。"
+      ],
+      "imi": "AI投資の熱は一様ではない。規制や需要の読み違いで、地域ごとの明暗が分かれ始めた。",
+      "links": [
+        "https://x.com/jukan05/status/2138082222834151547"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "建設費の半額で投げ売り。どこでもAIデータセンターを建てれば売れる、というわけではないんですね。"
+    },
+    {
+      "tag": "日本",
+      "kicker": "日経",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "半導体株が乱高下、AIから非AIへマネー旋回",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "日経によると、半導体株が乱高下するなか、資金がAI関連から非AIへ移り、裾野の広い日本株が健闘した。"
+      ],
+      "imi": "AI一本足の相場から、恩恵の広がりを探す相場へ移る兆し。",
+      "links": [
+        "https://x.com/nikkei/status/2138369780985786445"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AI一本足からお金が散り始めた、というのは健全な動きにも見えます。"
+    },
+    {
+      "tag": "創作",
+      "kicker": "豪州",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "【続報】豪州の作家、1年で8つ以上の文学賞にAI疑惑",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Kailum Graves氏は2026年以前に1作も発表していなかったが、この1年で少なくとも8つの文学賞を受け、6つの最終候補に残ったと報じられ、AI生成の疑いが議論になっている（前日の別の受賞作の件に続く）。"
+      ],
+      "imi": "文学賞は、AIを前提にした審査の仕組みをまだ持っていない。",
+      "links": [
+        "https://x.com/TheLincoln/status/2138085157433127253"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "1年で8つ以上は確かに目立ちます。ただ疑いだけで決めつけるのも危ないので、審査の側がちゃんと仕組みを持つしかないと思います。"
+    },
+    {
+      "tag": "エンタメ",
+      "kicker": "韓国",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "出場者が全員AIのアイドルサバイバル番組",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "韓国で、AIで作られた練習生が競う番組が始まる。デビューできなければデータが削除されるという設定。"
+      ],
+      "imi": "「推し」の対象すら生成される時代。芸能の労働と権利の議論にも波及しそうだ。",
+      "links": [
+        "https://x.com/itszweedy/status/2138200415888163058"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "デビューできなければデータ削除、という設定がなんとも言えない。ここまで来ると、もう何を応援しているのか分からなくなりそうです。"
+    },
+    {
+      "tag": "規制",
+      "kicker": "米議会",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Warren議員「トースターにも安全基準がある」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "強力なAIモデルについて企業の言い分をうのみにせず、実効的な安全策を設けるべきだと訴えた。"
+      ],
+      "imi": "2月の公聴会を前に、連邦レベルのAI規制論が再び強まっている。",
+      "links": [
+        "https://x.com/SenWarren/status/2137976189130314178"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "トースターのたとえは分かりやすい。企業の自己申告だけに頼らない仕組みは必要だと思います。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "ByteDance「DreamLite2」をHugging Faceで公開",
+          "u": "https://x.com/HuggingPapers/status/2138244863032213959"
+        },
+        {
+          "t": "Microsoft「MoGe-4D」：どんな動画からも4D再構成と追跡をフィードフォワードで",
+          "u": "https://x.com/HuggingPapers/status/2138342731139178662"
+        },
+        {
+          "t": "NAVER Cloud「HyperCLOVA X OMNI」：テキスト・画像・動画・音声を理解し、ツールを呼び、AIワーカーのチームをまとめるエージェントモデル",
+          "u": "https://x.com/HuggingPapers/status/2138366467699540148"
+        },
+        {
+          "t": "NVIDIA「SceneAnything」：動画1本から、物体・素材・照明が分かれた編集可能なBlenderファイルを生成",
+          "u": "https://x.com/ai_for_success/status/2138317893993721940"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論",
+      "items": [
+        {
+          "t": "ZeroLattice：4bitで58GBの95Bモデルを32GBのRTX 5090に収め、毎秒320トークン（RAMに逃がすと3.3トークン）",
+          "u": "https://x.com/rohanpaul_ai/status/2138171982248022301"
+        },
+        {
+          "t": "ivanfioravanti氏：Qwen4-35B-A3Bの量子化比較（途中経過）。3bit MLX「oQ3e」がpass@1 64.6%、5bit GGUF「Q5_K_S」は39.6%",
+          "u": "https://x.com/ivanfioravanti/status/2138258811026624624"
+        },
+        {
+          "t": "Nebius、Nvidia B200を1時間8.50ドルで貸し出し（AWSの値上げ後価格15.63ドルを下回る）",
+          "u": "https://x.com/Kalshi_Finance/status/2138275413361111174"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "GitHub：社員が定型業務にagent skillsをどう使っているかを紹介",
+          "u": "https://x.com/github/status/2138073840215371882"
+        },
+        {
+          "t": "ByteDanceのAIエージェント「UI-TARS」にCVSS 10.0の脆弱性、悪用が進行中。GitHubでは修正済みだがnpmパッケージ3つが未修正",
+          "u": "https://x.com/TheHackersNews/status/2137818915996832177"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursorなど",
+      "items": [
+        {
+          "t": "論文「Solo or Spawn」：Claude Code、Codex CLI、Qoder CLIのサブエージェント委任が本当に時間・費用の節約になるかをCI修復15タスクで測定",
+          "u": "https://x.com/omarsar0/status/2138300837776826514"
+        },
+        {
+          "t": "15のコーディングエージェントのハーネスで、ツール呼び出しを止める・落とす・タイムアウトさせたときの挙動を検証",
+          "u": "https://x.com/dair_ai/status/2138356970478571847"
+        },
+        {
+          "t": "kimmonismus氏：常時稼働エージェント（ChatGPT Dot、MetaMuseなど）を比べ、自分の用途ではGrokBotが大差で最良",
+          "u": "https://x.com/kimmonismus/status/2138364062819918143"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク・セキュリティ",
+      "items": [
+        {
+          "t": "主要ラボの研究者らの論文：AIエージェントが6時間の自律実行で、物理の未解決問題41件中30件で既存の結果を改善",
+          "u": "https://x.com/rohanpaul_ai/status/2138371621677334752"
+        },
+        {
+          "t": "AWS Support、1,289のサブエージェントへのルーティング：学習不要のルーターでClaude Haiku 4.5がOpus 4.8並みの精度を約8%のコストで",
+          "u": "https://x.com/dair_ai/status/2138297818075009290"
+        },
+        {
+          "t": "コーディングエージェントが勾配なしでLLMの重みを直接編集：ルールの強制や壊れたRLチェックポイントの修復はできるが、推論力の向上はまれ",
+          "u": "https://x.com/HuggingPapers/status/2138185783542510076"
+        },
+        {
+          "t": "Fireworks AIのSII：13のサイバーセキュリティベンチマークで8モデルが勝ち分け、万能モデルはなし",
+          "u": "https://x.com/lqiao/status/2138025420817842197"
+        },
+        {
+          "t": "Sabi「Nimbus-1」：髪の上から脳波を読む非接触EEGチップ",
+          "u": "https://x.com/omarsar0/status/2138371493511803074"
+        },
+        {
+          "t": "LeCun氏「Chain of thoughtはハック。本当の思考は言葉では起きない」",
+          "u": "https://x.com/rohanpaul_ai/status/2138260458490716171"
+        }
+      ]
+    },
+    {
+      "name": "小さめの企業・プロダクト",
+      "items": [
+        {
+          "t": "Sharon AI、AI企業と4.75年・10.6MWで9.2億ドルのGPU契約",
+          "u": "https://x.com/aleabitoreddit/status/2138277133072126235"
+        },
+        {
+          "t": "NVIDIA、CES 2027（1月5〜9日）に出展",
+          "u": "https://x.com/nvidia/status/2138324525242618163"
+        },
+        {
+          "t": "【未確認】ivanfioravanti氏、名前未公表の新モデルの先行版を入手。「明日公開されるといい」",
+          "u": "https://x.com/ivanfioravanti/status/2138336621942767785"
+        }
+      ]
+    },
+    {
+      "name": "日本語の投稿",
+      "items": [
+        {
+          "t": "チャエン氏：「Gemini 4の重みが盗まれてオープンソース化」という投稿は嘘でRick Rollに飛ぶだけ。Hugging Faceの同名モデル4件もダウンロードしないよう注意",
+          "u": "https://x.com/masahirochaen/status/2138305886690963657"
+        },
+        {
+          "t": "落合陽一氏：サウナの間にAIに音楽プレイヤーを作らせた。欲しい人が37人いたので頼み文を公開",
+          "u": "https://x.com/ochyai/status/2138396323833659812"
+        }
+      ]
+    }
+  ]
+}
