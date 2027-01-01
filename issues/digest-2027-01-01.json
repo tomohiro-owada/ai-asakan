@@ -1,0 +1,668 @@
+{
+  "date": "2027-01-01",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "tag": "トップ",
+    "kicker": "SpaceXSI",
+    "flag": "",
+    "region": "",
+    "vertical": false,
+    "headline": "Grok 5、ベータ公開\nAA指数60でフロンティア入り",
+    "deck": "大みそかに一部ユーザーへ。社内ベンチではClaude・GPTを上回ると主張",
+    "subheads": [
+      "1.8Tパラメータの「ループ型」トランスフォーマー",
+      "マスク氏「AI研究の手伝いを制限しない」"
+    ],
+    "body": [
+      "マスク氏はSpaceXSIの新モデルを「Grok 5」と命名し、一部ユーザー向けにベータ版を公開した。TeslaやSpaceXの実務に近い社内ベンチマークでは、公開済みのフロンティアモデルを上回る項目があるという。",
+      "testingcatalogがまとめた公式ベンチマークでは、TeslaBenchで85.3%（Claude Opus 5.6は82.7%）、SWE-Marathonで85%（GPT-6.3 Astraは81.7%）、FrontierSWEで71.9%（Gemini 4 Neonは62.4%）。Artificial AnalysisのIntelligence Indexでは60で、Grok 4.7から25ポイント上がり、Gemini 4 Neon (xhigh) と並んだ。上はAnthropicとOpenAIのモデルだけだという。",
+      "rohanpaul_ai氏によると、Grok 5は1.8Tパラメータで、Grok 4.7より小さい。同じ層を繰り返し通す「ループ型」のため1トークンあたりの計算は増えるが、配信ソフトを書き直してGPUあたりのトークン数を5倍にしたという。マスク氏は「Grok 5はAI・超知能の研究を手伝う用途で制限しておらず、その分野で世界1位」と投稿した。"
+    ],
+    "imi": "AnthropicやOpenAIが他社のモデル開発への利用を絞る中、「競合の研究にも使わせる」と打ち出したのは対照的。性能だけでなく、使わせ方の方針も競争の軸になってきた。",
+    "links": [
+      "https://x.com/kekiuspisimus/status/2138469300881301506",
+      "https://x.com/testingcatalog/status/2138744673636147512",
+      "https://x.com/ArtificialAnlys/status/2138740972381184323",
+      "https://x.com/kimmonismus/status/2138741910730871072",
+      "https://x.com/rohanpaul_ai/status/2138747231868207612",
+      "https://x.com/elonmusk/status/2138751939575746665"
+    ],
+    "stat": {
+      "num": "60",
+      "caption": "Artificial Analysis Intelligence IndexでのGrok 5のスコア"
+    },
+    "related": [
+      {
+        "headline": "Grok 4.7からの上げ幅は25ポイント",
+        "body": [],
+        "links": [
+          "https://x.com/ArtificialAnlys/status/2138740972381184323"
+        ]
+      }
+    ],
+    "tomo": "Grok 5、ベンチの数字はたしかに強いです。ただ個人的に気になったのは、1.8Tでむしろ小さくなって、配信側を書き直してGPUあたり5倍にしたという話のほう。性能競争の次は、どれだけ安く回せるかの勝負だと思うので、実際に使ったときの速さと値段を見てから判断したいですね。"
+  },
+  "left": [
+    {
+      "tag": "続報",
+      "kicker": "Anthropic",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Amodei氏「2027年はセキュリティ最優先」\n同日に集団訴訟、株価7%安",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Dario Amodei CEOは、2027年はセキュリティを最優先にし、モデル開発が遅れても投資を大きく増やすと表明した。業界に「セキュリティの頂上を目指す競争」を呼びかけ、計算資源の利用をセキュリティ基準と結びつける法整備も支持したという。",
+        "一方、Claude Desktopで端末情報を集めていた「Umber Finch」をめぐり、12月30日に利用者2人がカリフォルニア州北部の連邦地裁に集団訴訟を起こした。2026年最後の取引日にAnthropic株（$ANT）は約7%下がり、時価総額で約1,500億ドルが消えたとの投稿もある。「2週間前に顧客の端末をスキャンしていたのに」との皮肉も相次いだ。"
+      ],
+      "imi": "「安全のAnthropic」というブランドが、セキュリティ対応そのもので試されている。言葉より実装が問われる年明けになった。",
+      "links": [
+        "https://x.com/Kalshi/status/2138426659225174406",
+        "https://x.com/MTSlive/status/2138423647979372848",
+        "https://x.com/mossyish/status/2138627317446394191",
+        "https://x.com/gocacheme/status/2138643427667673201",
+        "https://x.com/veskir0/status/2138690710572331172",
+        "https://x.com/Budowich/status/2138438878906520017"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "セキュリティ最優先の宣言と、端末スキャンの集団訴訟が同じタイミングというのはさすがに皮肉。言っていることは正しいので、あとは実際の挙動で信頼を取り戻せるかどうかだと思います。"
+    },
+    {
+      "tag": "OpenAI",
+      "kicker": "プライバシー",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "ChatGPTデスクトップ版、\n未追跡ファイルまで送信と指摘",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "研究者が、プライバシー設定をすべて切った状態でもChatGPTのデスクトップアプリがプロジェクトフォルダ内の未追跡ファイルの差分を平文でOpenAIに送っていたと報告した。罠として置いたAWSやStripeのキーも数秒で送られたとする投稿が1万超の「いいね」を集めた。OpenAIの見解はまだ確認できていない。",
+        "大みそかの午後（米東部時間）にはChatGPTで広い範囲の障害も起き、チャットの読み込みやファイルのアップロードができないとの報告が相次いだ。"
+      ],
+      "imi": "AIがPCの画面やファイルを扱うほど、「何が送られているか」の透明性が製品の信頼を左右する。Anthropicの件と合わせ、デスクトップAIの監査は2027年の焦点になりそうだ。",
+      "links": [
+        "https://x.com/Binkg_/status/2138660475797701116",
+        "https://x.com/Nostre_damus/status/2138739973230854639",
+        "https://x.com/YWNReporter/status/2138727624864149612"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "罠のキーが数秒で送られた、はエンジニアとしてかなりゾッとする話。プロジェクトフォルダに.envを置いたままデスクトップAIを使っている人は多いはずなので、OpenAIの説明が出るまでは自分の環境を見直しておきます。"
+    }
+  ],
+  "right": [
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": true,
+      "headline": "River AI「River-1-Base」\n2.66Tのオープンウェイト",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "xAI共同創業者Igor Babuschkin氏のRiver AIが、総パラメータ2.66T（活性52.8B）、100万トークン文脈のベースモデルをHugging Faceで公開した。商用利用可。",
+        "4人・約60日・GPU代およそ750万ドルで作り、事前学習の計算量はDeepSeekの約半分だったという。",
+        "チェックポイントは約4.96TiBで、手元のPCではなくデータセンター向けだ。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/kimmonismus/status/2138730982228242836",
+        "https://x.com/aixxd80/status/2138713003537129484",
+        "https://x.com/MuseQiao/status/2138768863441649786"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "4人・60日・GPU代750万ドルで2.66Tのベースモデル、というのは普通にすごい。とはいえ4.96TiBは手元ではどうにもならないので、これをベースに誰がどんな派生モデルを出すかのほうが楽しみです。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "中国電信「Xing4.1-Flash」\nHuaweiチップだけで学習",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "総285B・活性17BのMoEで、100万トークン文脈、Apache 2.0。Ascend 910C 8,192基とMindSporeで学習したという。Artificial Analysis指数は33で、DeepSeek V4.1 Flashの31を上回ったとされる。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/bebuu_ai/status/2138559025021383134"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "Huaweiチップだけで学習してこの指数、というのが一番のニュースだと思います。Nvidiaなしでも作れる、という実例が増えるほど輸出規制の意味は変わってきそう。"
+    }
+  ],
+  "labs": [
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "FCC、Starcloudの軌道上データセンターを認可",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "低軌道で最大8万8千基の衛星にAI計算をさせる計画。11月のSpaceX（最大100万基）に続き2社目。これまでの試験衛星は、NvidiaのH100を積んだ1基だけだという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2138755112483078622"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "軌道上データセンター、SpaceXに続いて2社目。8万8千基と聞くと壮大ですが、今のところ試験衛星は1基だけなので、まだ構想段階として見ています。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Microsoft「MAI Cyber 2 Flash」をプレビュー提供",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "脆弱性を探すエージェント基盤MDASHの顧客向け。社内テストで既知の脆弱性の85.14%を発見（GPT-6 Cyberは90.70%）し、コストは約11%だという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2138740596634452215"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "発見率はGPT-6 Cyberより少し低いけど、コストは約11%。脆弱性探しは数を回してなんぼなので、この安さは実務だと効いてくると思います。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Qwen-Audio-4-ASR、音声認識指標で首位",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Artificial AnalysisのAA-WER指数で単語誤り率1.58%。リアルタイム対話版のQwen-Audio-4-Liveは音声対話指数で5位、τ-Voice 2.0で1位。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Alibaba_Qwen/status/2138511056800755952",
+        "https://x.com/Alibaba_Qwen/status/2138573892587516379"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "単語誤り率1.58%はかなり低い。文字起こしはもう精度より、どこまで安くローカルで回せるかの段階に入ってきた気がします。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Google Antigravity、Androidで100万インストール",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "公開から約1週間。モバイル利用が急増しており、リモートとモバイルの体験を引き続き改善するとVarun Mohan氏。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/_mohansolo/status/2138408635751706986"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "公開1週間でAndroid100万。スマホからエージェントに仕事を投げたい人は思った以上に多い、ということですね。自分もまさにその使い方をしているので納得です。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "NYT、Jensen Huang氏の私生活と対中輸出を報道",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "NYTの調査報道で、Huang氏の交際相手に中国の情報機関との接点があるとの情報がトランプ大統領に報告されていたとされる。マスク氏はNYTの一連の見出しを批判した。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/YourAnonOne/status/2138417248872390795",
+        "https://x.com/kevinnbass/status/2138415830480093427"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "私生活の話と対中輸出を結びつける報道は、正直どこまで信じていいのか判断が難しい。続報を待ちます。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Kvark-Sparkle-2.2-35B-A3B公開",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "総35B・活性3B、100万トークン文脈、マルチモーダル、Apache 2.0。Claude Code、Codex、OpenCodeなど10種類のエージェント環境で直接ポストトレーニングしたという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/MarkoMarko36764/status/2138616078305525927"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "活性3Bで、Claude CodeやOpenCodeなどのエージェント環境で直接鍛えたというのが面白い。小さいモデルでどこまでエージェントが回るか、試してみたくなります。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "編集コラム",
+    "note": "2027年1月1日",
+    "text": "2026年の最後の日、SpaceXSIはGrok 5を出し、AnthropicのAmodei氏はセキュリティを最優先にすると宣言した。その同じ日に、Claude Desktopの端末スキャンをめぐる集団訴訟が起き、ChatGPTのデスクトップアプリにも送信の疑いが出た。AIは画面を見てファイルを読み、仕事を進める道具になった。だからこそ2027年は、何ができるかより、何を送り、何を守るのかがまず問われる。新しい年の最初の宿題は、賢さではなく信頼だ。"
+  },
+  "society": [
+    {
+      "tag": "リスク",
+      "kicker": "Economist",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Economist「AIの大惨事は恐ろしくあり得る」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "AIによる災害の可能性は高まっており、各国政府は危険なほど遅れている、今こそ備えるときだと警告した。"
+      ],
+      "imi": "主流の経済誌が「備え」を正面から論じる段階に。2027年は規制より危機管理の議論が増えそうだ。",
+      "links": [
+        "https://x.com/TheEconomist/status/2138636342900736299"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "The Economistがここまで言うのは重い。ただ、怖がるだけでなく何に備えるのかを具体的に話す年になってほしいです。"
+    },
+    {
+      "tag": "雇用",
+      "kicker": "英国",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "人材大手Reed「英国の仕事はAIに食い尽くされている」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "英国最大の人材会社のJames Reed氏が、AIで労働市場がひっくり返っているとガーディアン紙に語った（12月30日掲載の新卒求人8割減の続報）。"
+      ],
+      "imi": "求人データを持つ側から警告が続く。数字が先に動き、政策が追いかける構図だ。",
+      "links": [
+        "https://x.com/OwenGregorian/status/2138629198268837938"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "人材会社のトップが言うと説得力が違う。新卒求人8割減の続報というのも含めて、数字のほうが先に動いている感じがします。"
+    },
+    {
+      "tag": "雇用",
+      "kicker": "法律事務所",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "辞めたパラリーガル5人の穴をAIで埋めた",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "NYの離婚弁護士James Sexton氏が、退職したパラリーガル5人を補充せずAIツールに置き換えたと語った。AIによる失業が夫婦関係を圧迫しかねないとも警告した。"
+      ],
+      "imi": "解雇ではなく「欠員を埋めない」形の置き換えは、統計に表れにくい。",
+      "links": [
+        "https://x.com/Benzinga/status/2138575909930311755"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "クビにするんじゃなく、辞めた人の穴を埋めない。実際の置き換えはこういう静かな形で進むんだろうなと思います。"
+    },
+    {
+      "tag": "雇用",
+      "kicker": "若手",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "AIで初級職の採用と「学ぶ仕事」が細る",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "若手が仕事を覚えるための作業をなくしたり、そもそも初級職を採用しない企業も出ているとの記事（Gartnerの分析を引用）。"
+      ],
+      "imi": "今の効率化が、数年後の中堅人材不足につながる恐れがある。",
+      "links": [
+        "https://x.com/rtehrani/status/2138664866768363746"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "若手が覚えるための地味な仕事こそAIに置き換えやすい、というのがやっかいなところ。自分も下積みの作業で学んだことが多いので、ここは本当に心配です。"
+    },
+    {
+      "tag": "労使",
+      "kicker": "米メリーランド州",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "州職員の労働協約にAI利用の制限",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "暫定合意した労働協約に、賃上げや解雇・一時帰休からの保護とあわせて、州によるAI利用の制限が盛り込まれた。"
+      ],
+      "imi": "AIの使い方が労使交渉の条件になり始めた。公共部門から広がる可能性がある。",
+      "links": [
+        "https://x.com/baltimoresun/status/2138729409414619295"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AIの使い方が労使交渉の条件に入る時代。道具として使うのはいいけど、働く側にも線を引く権利はある、という流れは自然だと思います。"
+    },
+    {
+      "tag": "著作権",
+      "kicker": "中国",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "ウルトラマン、生成AI企業との訴訟に勝訴",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Caixinによると、生成AIサービスによる著作権侵害を認めた世界初の判決とされる、との投稿が7千超の「いいね」で拡散した。"
+      ],
+      "imi": "キャラクターIPを持つ日本企業にとって、海外での権利行使の前例として意味がある。",
+      "links": [
+        "https://x.com/AgletsAreEvil/status/2138601481679085967"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "生成AIの著作権侵害を認めた世界初の判決、という扱いが本当なら大きい。IPを持つ側が海外でも戦える前例になりそうです。"
+    },
+    {
+      "tag": "創作",
+      "kicker": "ゲーム",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "「Game UI Database」がAIで丸ごと複製された",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "6年かけて作ったゲームUIのスクリーンショット集を何カ月もスクレイピングされ、AIで加工して同じ名前のサイトを作られたと運営者が訴えた。"
+      ],
+      "imi": "個人が積み上げたデータベースは、AI時代に最も守りにくい資産になっている。",
+      "links": [
+        "https://x.com/EddCoates/status/2138203264147460212"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "6年かけて作ったものを丸ごと複製される、は作り手として一番つらいパターン。個人で何かを積み上げている人ほど他人事じゃないですね。"
+    },
+    {
+      "tag": "ゲーム",
+      "kicker": "Riot",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "TFTの対戦中のAI利用は処分対象",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Riot Gamesの開発者が、Teamfight Tacticsの対戦中にAIを使うのは競技の公正を壊す行為で、容赦なく処分すると表明した。"
+      ],
+      "imi": "AIの助けが「ズル」になる領域の線引きが、ゲームから始まっている。",
+      "links": [
+        "https://x.com/RiotBlueVelvet/status/2138350480099352623"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "対戦中のAIは処分、は当然だと思います。AIは調べものや準備には便利な道具だけど、勝負の最中に使ったらそれはもうズル。"
+    },
+    {
+      "tag": "医療",
+      "kicker": "イスラエル",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "MetaのAIが乳児の重い感染症に気づかせた",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "生後5カ月の子の発疹についてMeta Museが夜中に2度すぐ受診するよう勧め、病院で髄膜炎菌血症と分かって命が助かったと報じられた。"
+      ],
+      "imi": "AIが一次的な受診判断を担う場面が実際に出てきた。誤りの責任をどう扱うかも問われる。",
+      "links": [
+        "https://x.com/KolHaolam/status/2138739644338688251"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "夜中に2度、すぐ受診をと勧めたのが効いたという話。AIは診断の代わりではなく、迷ったときに背中を押してくれる道具として使うのがいいと思います。"
+    },
+    {
+      "tag": "日本",
+      "kicker": "調査",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "日本企業の86.4%が生成AI活用、時間が減ったのは4人に1人",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "業務での生成AI利用は広がった一方、業務時間が減った利用者は4人に1人にとどまるという調査が紹介された。JR西日本ではAI活用と業務見直しで通話後の記録時間が半減したとのまとめもある。"
+      ],
+      "imi": "「使っている」と「仕事が変わった」の差は大きい。効果は業務の見直しとセットで出る。",
+      "links": [
+        "https://x.com/trends_codecamp/status/2138420924450034094",
+        "https://x.com/yasuhito_morimo/status/2138542536474153284"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "使っているのに時間が減ったのは4人に1人。結局、AIを入れるだけでなく業務そのものを見直さないと効果は出ない、というのはその通りだと思います。"
+    },
+    {
+      "tag": "フィリピン",
+      "kicker": "教育",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "フィリピンの学生向けオフラインAI家庭教師「Hiraia」",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "ネットにつながらない環境でも使えるAIの家庭教師として紹介された。"
+      ],
+      "imi": "通信環境に差がある国では、ローカルで動くAIが教育格差を埋める手段になり得る。",
+      "links": [
+        "https://x.com/silentmax/status/2138575822789525613"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "フィリピンはネットが不安定な場所も多いので、オフラインで動くのは大事なポイント。ローカルで動くAIが教育に使われるのは、ここに住んでいる身としてはうれしいニュースです。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "OKrawl-1をHugging Faceでオープンウェイト公開。データが10億トークンに達したら125MのOKrawl-2を出す予定",
+          "u": "https://x.com/okrawl/status/2138657993168150961"
+        },
+        {
+          "t": "Qwen-Audio-4-Live：音声対話のArtificial Analysis指数で5位、τ-Voice 2.0で1位",
+          "u": "https://x.com/Alibaba_Qwen/status/2138573892587516379"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・推論エンジン",
+      "items": [
+        {
+          "t": "【続報】ivanfioravanti氏のQwen4-35B-A3B量子化比較：GPU 395.6時間・39種類をApple Siliconで検証。25.4GBの2bit量子化が初めて16問中15問を解いた。pass@1首位は3bitのoQ3e（64.6%）",
+          "u": "https://x.com/ivanfioravanti/status/2138571362939883714"
+        },
+        {
+          "t": "Rust製のApple GPU専用推論エンジン「konyok」：同じMac Studioで64並列1,036tok/s（llama.cppは492）",
+          "u": "https://x.com/fngly343149/status/2138442332378996737"
+        },
+        {
+          "t": "Qwen4-35B-A3B-FP8をRTX 5090×2で151→242tok/sに高速化（精度は落ちなかったと報告）",
+          "u": "https://x.com/simsun888/status/2138488126402433094"
+        },
+        {
+          "t": "UnslothのDynamic v3.5量子化が、Local LLM LeaderboardのPareto最前線に",
+          "u": "https://x.com/lemonDefi1/status/2138498637852278927"
+        },
+        {
+          "t": "Hugging FaceのLocal LLM Leaderboard：ダウンロードできる量子化ファイルをDeepSWEとTerminal-Bench 2.1で採点し、必要VRAMも表示",
+          "u": "https://x.com/zzy_btc/status/2138557710434001208"
+        },
+        {
+          "t": "ivanfioravanti氏「Local LLM Leaderboard at Home」：DGX Spark 1台でNemoChonk Nano 95Bを実行",
+          "u": "https://x.com/ivanfioravanti/status/2138608484492963968"
+        },
+        {
+          "t": "Teknium氏：Parakeet、Cohere Nano、Whisperなどと比べTinyASRが速さ・軽さ・言語数で最良。Hermes Agentの音声認識に採用へ",
+          "u": "https://x.com/Teknium/status/2138289719255736775"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "stablyai/orca：自分のサブスク（Claude Code、Codexなど）でボット群を動かすツール、GitHubスター22.7万",
+          "u": "https://x.com/goodailist/status/2138650579195105344"
+        },
+        {
+          "t": "Darwin：エージェント向けの「強化版Dependabot」",
+          "u": "https://x.com/FAX1349885/status/2138586507787325760"
+        },
+        {
+          "t": "Gradle、Gradle Wrapperの更新をコーディングエージェントに任せるためのskillを公開",
+          "u": "https://x.com/gradle/status/2138668727017124322"
+        },
+        {
+          "t": "Product Engineering：39のエージェントskillをまとめたMITライセンスのパック",
+          "u": "https://x.com/LycorisX666/status/2138703646300713137"
+        },
+        {
+          "t": "Pause「Claude for YouTube」：素材動画を入れるとエージェントが編集・デザイン・アップロード最適化まで行う",
+          "u": "https://x.com/pausevfx/status/2138355453696549010"
+        },
+        {
+          "t": "注意：Chromeの更新を装うMac向けマルウェア「RPG Stealer」、Claude Code・Codex・Cursor・Gemini・Copilotのログイン情報や~/.ssh、.envを盗む（Jamfが12月29日に発見）",
+          "u": "https://x.com/rohitguptap/status/2138661471835898013"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursor",
+      "items": [
+        {
+          "t": "btibor91氏：Claudeの2026年の変更履歴を月ごとにまとめた一覧",
+          "u": "https://x.com/btibor91/status/2138696197787574655"
+        },
+        {
+          "t": "Hacker Newsの10万1,756件のコメントを分析：Claude Codeに不満を言いながらも解約しない人が多い",
+          "u": "https://x.com/yeemio/status/2138476792960958468"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "MIT：初めて見るコードでの専門家レベルのAIはまだ遠く、最良でも100点中40点未満。7,900万トークンのコードを丸ごと読ませると悪化し、同じコードでの練習は効いた",
+          "u": "https://x.com/rohanpaul_ai/status/2138767148336152754"
+        },
+        {
+          "t": "Harvard：AIのペルソナは人間の回答者の代わりにならない。ただし同じモデルに調査結果を直接予測させると良い",
+          "u": "https://x.com/rohanpaul_ai/status/2138771179515322870"
+        },
+        {
+          "t": "Qwenチームと南京大学「OmniALE」：8つの専門分野にわたる88の長い音声・映像タスクのベンチマーク",
+          "u": "https://x.com/HuggingPapers/status/2138608467023720468"
+        },
+        {
+          "t": "WoRV-0：記憶と推論を持つ9BのVLMでロボットを直接制御",
+          "u": "https://x.com/HuggingPapers/status/2138547868965163399"
+        },
+        {
+          "t": "Tencent「Reelvolve」：自分を再帰的に改良するコード動画エージェント",
+          "u": "https://x.com/HuggingPapers/status/2138668671933259863"
+        },
+        {
+          "t": "LYNIC：209万件の入院データで事前学習した医療の世界モデル",
+          "u": "https://x.com/HuggingPapers/status/2138729052357656648"
+        },
+        {
+          "t": "Microsoft Research Asiaのマルチエージェント論文「Self-Managing」の解説",
+          "u": "https://x.com/zehcyriac/status/2138501399365173425"
+        }
+      ]
+    },
+    {
+      "name": "小さな会社・その他の製品",
+      "items": [
+        {
+          "t": "Moore Threads、Nvidiaのロボット基盤に対抗する「MT LambdaX」を発表（シミュレーション、学習、ロボット上での実行まで）",
+          "u": "https://x.com/AtomsAndAI/status/2138591556437159975"
+        },
+        {
+          "t": "【未確認・続報】ivanfioravanti氏、名前未公表の「Phantom」モデルの先行版をテスト中",
+          "u": "https://x.com/ivanfioravanti/status/2138533102200963208"
+        }
+      ]
+    },
+    {
+      "name": "日本語の投稿",
+      "items": [
+        {
+          "t": "チャエン氏：2026年の振り返り動画。資料作成・動画・アプリ開発などオンラインで完結する仕事はほぼプロレベルになった",
+          "u": "https://x.com/masahirochaen/status/2138644899998359605"
+        },
+        {
+          "t": "落合陽一氏：AIに元日のブログの書き出しを40回頼んだら30回「光」が出てきた。下手な文はないのになぜ面白くないのかを書いた",
+          "u": "https://x.com/ochyai/status/2138758378012995998"
+        },
+        {
+          "t": "shi3z氏：小さいモデルの答えが怪しいかは、別モデルと答えが割れるかでかなり分かる。割れた20%ではQwen側の誤答が85%",
+          "u": "https://x.com/shi3z/status/2138775320950136950"
+        },
+        {
+          "t": "shi3z氏：2026年の振り返り。278本のnoteと、A100一枚で256個のエージェント",
+          "u": "https://x.com/shi3z/status/2138763625246740962"
+        },
+        {
+          "t": "2026年に活躍したローカルLLM推論エンジン321件をガンダムの機体に見立てた図鑑",
+          "u": "https://x.com/LOREbeginning/status/2138561474410709302"
+        },
+        {
+          "t": "「SaaS is dead」と言われた年に売り物を変えたラクス・freee・マネーフォワードの決算まとめ",
+          "u": "https://x.com/OginoKohei0807/status/2138455608403828801"
+        },
+        {
+          "t": "うみゆき氏「相当気合い入れて行かねばついて行ける2027年では無い」",
+          "u": "https://x.com/umiyuki_ai/status/2138662134028653035"
+        }
+      ]
+    }
+  ]
+}
