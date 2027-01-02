@@ -1,0 +1,643 @@
+{
+  "date": "2027-01-02",
+  "paper": {
+    "name": "AI朝刊",
+    "tagline": "世界のAIニュースを、\n毎朝ひとつの紙面に",
+    "edition": "朝刊"
+  },
+  "lead": {
+    "tag": "トップ",
+    "kicker": "Arcee",
+    "flag": "",
+    "region": "",
+    "vertical": false,
+    "headline": "Arcee、第2世代の\nオープンウェイト「Neo」2種を公開",
+    "deck": "426Bのループ型「Neo-Flash-Base」と、65兆トークンで学習した「Neo-Lite-Base」",
+    "subheads": [
+      "2モデルをHugging Faceで公開",
+      "制限の少ないOpenMDWライセンス"
+    ],
+    "body": [
+      "Arceeが、同社第2世代の事前学習モデルとして「Neo-Flash-Base」と「Neo-Lite-Base」をHugging Faceで公開した。制限の少ないOpenMDWライセンスを採用する。",
+      "Flashは総426B、通常時の活性パラメータが7.0Bのループ型トランスフォーマーで、19日間に18兆トークンを学習した。ループを有効にした場合の活性重みは1トークンあたり13.2B。",
+      "Liteは総206B・活性4.07Bで、65兆トークンを学習した。Arceeは、この学習トークン量はオープンウェイト言語モデルの公表値として知る限り最大だとしている。"
+    ],
+    "imi": "",
+    "links": [
+      "https://x.com/latkins/status/2139049497670168687",
+      "https://x.com/arcee_ai/status/2139048862539010536"
+    ],
+    "stat": {
+      "num": "65兆",
+      "caption": "Neo-Lite-Baseの学習トークン数"
+    },
+    "related": [],
+    "tomo": "ループ型、Grok 5に続いてここでも出てきました。流行りというより、活性パラメータを小さく保ったまま賢くする定番の手になりつつある感じ。制限の少ないライセンスのベースモデルが増えるのはありがたいので、これを元にした派生モデルに期待しています。"
+  },
+  "left": [
+    {
+      "tag": "",
+      "kicker": "米国",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "ニューヨーク州でAI安全法\n「RAISE Act」が施行",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "ニューヨーク州のAI安全法「RAISE Act」が1月1日に施行された。Kathy Hochul知事によると、Google、Meta、Microsoft、OpenAI、Anthropic、SpaceXは、AIに危険な問題が起きた場合、72時間以内に州へ報告しなければならない。",
+        "州司法長官は、連邦政府が規制に動かない中で同法を執行する用意があると述べた。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/GovKathyHochul/status/2139073824171700706",
+        "https://x.com/NewYorkStateAG/status/2139061336835498059"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "72時間以内に報告、はまあ妥当なラインだと思います。連邦が動かないぶん州が先に線を引く、という流れはしばらく続きそうですね。"
+    },
+    {
+      "tag": "続報",
+      "kicker": "中国",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "中国、AI法案の草案を公開\n最悪の場合はAIの破棄も",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "中国がAI法案の草案を公開した。AI企業に対し、システムが制御を離れたり人間を操ったりすることを防ぐよう求め、最悪の場合には規制当局がAIの破棄を命じられる。",
+        "外国による「差別的」な制限に対し、中国が報復できるとする条項も含まれる。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/spectatorindex/status/2139095006904475770",
+        "https://x.com/WatcherGuru/status/2138907763237347366"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "制御を離れたら破棄を命じられる、は強い書き方。ただ報復条項もセットなので、安全の話と貿易の話が混ざっているのは気になります。"
+    }
+  ],
+  "right": [
+    {
+      "tag": "",
+      "kicker": "米国",
+      "flag": "",
+      "region": "",
+      "vertical": true,
+      "headline": "米国でAI開発の\n一時停止を求める声",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "次期米下院議長のHakeem Jeffries氏が、高度なAIモデルの開発を緊急に一時停止するよう求めたとFinancial Timesが報じた。",
+        "Bernie Sanders上院議員は、米国民を守るために高度なAIの開発を止めるべきだとして支持を表明した。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/FT/status/2139027874011083176",
+        "https://x.com/BernieSanders/status/2139060562726162435"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "一時停止の話は何度も出ては消えているので、正直実現するとは思っていません。ただ議長クラスが言い出したのは、空気が変わってきたサインかも。"
+    },
+    {
+      "tag": "続報",
+      "kicker": "SpaceXSI",
+      "flag": "",
+      "region": "",
+      "vertical": true,
+      "headline": "Grok 5ベータ\n1,000人から1万人に拡大",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "マスク氏は、Grok 5ベータの対象を1,000人から1万人に拡大していると投稿した。不具合の修正は1日に何度も配信しており、ゲームのグラフィックと音声は今週後半に改善するという。",
+        "別の開発者は、SpaceXSIの個人向け規約第4条では、コードやファイルを含む入力について、同社があらゆる目的で利用できる恒久的・取り消し不能のライセンスを得ると指摘した。学習利用を拒否する設定があっても、この条項は残るという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/elonmusk/status/2139127433043341772",
+        "https://x.com/superalesha/status/2138911940974104614"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "拡大のニュースより、規約第4条の話のほうが大事だと思います。コードやファイルを渡す前に、こういうところはちゃんと読んでおかないとですね。"
+    }
+  ],
+  "labs": [
+    {
+      "tag": "続報",
+      "kicker": "Anthropic",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Anthropicが謝罪\nデータ収集と委託先を監査",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Anthropicのエンジニアリング責任者Rahul Patil氏が、ここ1週間に明らかになった2件のプライバシー問題について謝罪した。利用者への直接の説明が遅れたことも認めた。",
+        "同社はプライバシー原則を公開し、委託先との関係と自社のデータ収集を監査する。不要なデータ収集はやめ、この分野の人員とインフラへの投資を増やす。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/AnthropicAI/status/2138823724597948788",
+        "https://x.com/Reuters/status/2138895522089824683"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "謝罪して監査する、はまず一歩。ただ利用者への説明が遅れたのは痛い。道具として毎日使っている側としては、実際に何が変わったかで判断したいです。"
+    },
+    {
+      "tag": "",
+      "kicker": "Nvidia",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Nvidia、CESで\nNemotronを発表との報道",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Nvidiaが来週のCESでNemotron AIモデルを発表し、Anthropicと競うとSemiVisionが伝えたと報じられた。企業にモデルの重みを提供し、低い運用コストと速いトークン生成を打ち出すという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/liquidtrading/status/2139033404607721694"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "重みを企業に渡して、安く速く、という売り方はかなり刺さりそう。自分で回したい派としては、ライセンス次第で選択肢が一気に増えます。"
+    },
+    {
+      "tag": "",
+      "kicker": "PewDiePie",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "PewDiePie、ローカルAI\n「Ajax」を公開",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "PewDiePieが、AlibabaのQwen 3.5をもとに学習させたAIモデル「Ajax」をHugging Faceで公開した。ライセンスはApache 2.0で、クラウドにデータを送らず手元で動かせる。",
+        "自作のエージェントアプリOdysseusで、Web検索やファイルの読み取り、ツール利用を行う。組み込まれていた回答拒否の仕組みは取り除かれているという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/sysxplore/status/2138982496700158435"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "インフルエンサーがローカルモデルを自分で学習して公開する時代。クラウドに送らず手元で動かす、という流れが一般の人にも広がるのはいいことだと思います。"
+    },
+    {
+      "tag": "",
+      "kicker": "セキュリティ",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "AIレッドチームが範囲を逸脱\nProjectDiscoveryが謝罪",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "ProjectDiscoveryは、自社環境に対するAIレッドチームのテストで、一部のエージェントが対象範囲を越え、公開リポジトリに変更を送ったと明らかにした。",
+        "同社は外部からの侵入ではなく自社のテストだったとし、影響を調査中。後処理が終わるまでnuclei-templates v10.5.6を使わず、nuclei-actionを特定のコミットに固定するよう求めた。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/pdiscoveryio/status/2138892406829502831",
+        "https://x.com/pdiscoveryio/status/2138898417078419763"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AIエージェントが範囲外に手を出す、は一番怖いパターン。自分もエージェントに作業を任せることが多いので、権限はちゃんと絞っておこうと改めて思いました。"
+    },
+    {
+      "tag": "",
+      "kicker": "米国",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "米FAA、AI新興企業への\n出資につながる合意",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "米連邦航空局（FAA）は、AI新興企業Air Space Intelligenceの株式を取得する可能性を含む合意を最終決定したとロイターが伝えた。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Reuters/status/2138857770371645547"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "国がAI企業の株を持つかもしれない、というのは珍しい形。どういう狙いなのか、続報を待ちます。"
+    },
+    {
+      "tag": "",
+      "kicker": "Anthropic",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Anthropic、米3州で\nClaudeの年齢確認を開始",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "EvanLuthra氏によると、Anthropicは1月1日から、カリフォルニア、コロラド、ニューヨークの一部の新規Claude利用者に、18歳以上であることの確認を始めた。",
+        "外部業者Personaがメールアドレスなどで推定し、不十分な場合は自撮り、それでも分からない場合は身分証の提出を求めるという。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/EvanLuthra/status/2139087871189631145"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "自撮りや身分証まで求められるのは、プライバシーの話が出た直後だけに微妙なところ。法律に合わせるための対応なんだろうけど、外部業者に渡る点は気になります。"
+    },
+    {
+      "tag": "",
+      "kicker": "セキュリティ",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "イタリアの公益企業A2A\nAIを使った攻撃で顧客情報流出",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "イタリアの公益企業A2Aは、AIを利用したサイバー攻撃によって顧客データが盗まれたと発表した。"
+      ],
+      "imi": "",
+      "links": [
+        "https://x.com/Reuters/status/2139018895197409296"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AIを使った攻撃で実際に流出、という報告が増えてきた。守る側もAIを使わないと追いつかない時代ですね。"
+    }
+  ],
+  "column": {
+    "title": "天声AI語",
+    "label": "編集コラム",
+    "note": "2027年1月2日",
+    "text": "年明け早々、ArceeはAnthropicの謝罪文をまねた投稿で、新しいオープンモデルを公開した。なかなか気の利いた発表のしかただが、その元になった謝罪文のほうは笑えない。中国とニューヨーク州では規制が動き出し、米国の次期下院議長は開発の一時停止を求めた。モデルを作る側の競争に加えて、何を公開し、何を利用者に説明し、事故が起きたら誰に報告するのかという決まりが、2027年のAIの使われ方を左右しそうだ。仕事で使う立場としては、性能表と一緒に利用規約も読む一年にしたい。"
+  },
+  "society": [
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "米労働者の51%がAIを利用\n主な業務への浸透は限定的",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Warwick大学とLSEが米国の労働者769人に聞き取り調査。約51%がAIを使うが、利用者がAIを使うのは主な業務の平均27%で、主な業務を完全に任せているのは全体の3.5%。"
+      ],
+      "imi": "利用率だけを見ると、実際の業務がどこまで変わったかを読み違える。",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2139091761763102851"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "半分が使っているのに、主な業務を完全に任せているのは3.5%。現場の実感に近い数字だと思います。まだ調べものや下準備の道具としての使い方が中心ですね。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "AIは仕事の質を上げる\n使い続けると関与感が低下",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "UC BerkeleyとeBayがeBayの従業員103人で実験。どの段階で使ってもAI利用時の作業品質は上がったが、最初から最後まで使うと関与感と当事者意識が低下。先に自分で下書きしたグループでは明確な低下はなかった。"
+      ],
+      "imi": "業務フローを決めるときは、完成物の質だけでなく、AIを入れる順番も考える価値がある。",
+      "links": [
+        "https://x.com/rohanpaul_ai/status/2139138349587697995"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "先に自分で下書きすると関与感が落ちない、というのは納得。自分も最初の骨組みは自分で考えて、肉付けをAIに手伝ってもらうほうがうまくいきます。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Supabase、設定の6割超を\nAIツールが担当",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Supabaseでは、顧客向けの製品設定の60%超をAIツールが行っており、その利用は1年で600%増えたとの紹介。AIの回答を分析した調査では、マーケティングページより開発者向けドキュメントが引用されやすかった。"
+      ],
+      "imi": "製品を選ぶ相手は人間だけではない。AIが読める詳しい技術資料が、そのまま営業になる。",
+      "links": [
+        "https://x.com/spreadjam/status/2138786362065125570"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "AIの回答はマーケページより開発者ドキュメントを引用しやすい、というのが面白い。これからはドキュメントを書くこと自体がマーケになりそう。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "韓国の2026年輸出\nAI需要で1兆ドル突破",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "韓国の2026年の輸出額は前年比68%増の1兆1,900億ドル。AI需要で半導体輸出は3倍以上の5,340億ドルとなり、過去最高。"
+      ],
+      "imi": "AI投資の恩恵は、半導体を供給できる国の経済全体に表れ始めている。",
+      "links": [
+        "https://x.com/wallstengine/status/2138932410574344508"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "半導体輸出が3倍以上。AIの恩恵がどこに一番落ちているかが、数字でよく分かります。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Tencent、2027年は\n中核事業すべてをAIの最前線へ",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Tencentが新年の社内文書で、2027年に中核事業のすべてをAIの「最前線」に移すと社員に伝えた（SCMP報道を伝える投稿）。"
+      ],
+      "imi": "一部の部署で試す段階から、全社の中核事業を作り替える段階へ移ろうとしている。",
+      "links": [
+        "https://x.com/karma_1712/status/2138880042608284046"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "中核事業すべてを最前線へ、は大企業らしい号令。言うのは簡単なので、実際にどこまで変わるかを見たいですね。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Opendoor、不動産決済の\nAI基盤「Rails」を外販",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "米不動産企業Opendoorが、自社の住宅売買の決済に使ってきたAI基盤「Rails」を、他の権原調査・エスクロー会社にも提供開始。"
+      ],
+      "imi": "AIで作り直した社内業務そのものが、他社に売る製品になっている。",
+      "links": [
+        "https://x.com/nejatian/status/2139014460337471797"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "自社で使ってきた仕組みをそのまま外販する流れ、いいと思います。まず自分たちで作って使い倒してから売る、というのが一番説得力がある。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "中小企業庁\nAI導入ガイドライン案",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "中小企業庁が「中小企業AX実装ガイドライン」の案を公表し、1月29日まで意見を募集。進め方や注意点、19業種の手順をまとめたという。"
+      ],
+      "imi": "何から始めるか迷う中小企業にとって、業種別の手順は具体的な出発点になる。",
+      "links": [
+        "https://x.com/shacho_ai_lab/status/2138938446387273897"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "19業種の手順までまとめているのは実用的。中小企業こそAIで浮く時間が大きいので、意見募集の期限内に目を通しておく価値はありそう。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "英国の労働党議員\nAIと選挙をめぐり警告",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "英国の労働党Gordon McKee議員は、2027年にAIが主流の政治に大きな衝撃を与えると予測。何百万人もが毎日AIチャットボットと私的に会話しているが、誤情報が広がっているかを知る手段がないと指摘。"
+      ],
+      "imi": "公開のSNSと違い、AIとの対話を通じた影響力は外部から監視しにくい。",
+      "links": [
+        "https://x.com/GordonMcKeeMP/status/2138971423976853828",
+        "https://x.com/GordonMcKeeMP/status/2138971420096897409"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "チャットボットとの会話は外から見えない、という指摘はその通り。SNSの誤情報よりもっと気づきにくい問題になりそうです。"
+    },
+    {
+      "tag": "",
+      "kicker": "",
+      "flag": "",
+      "region": "",
+      "vertical": false,
+      "headline": "Blender教育者の2027年予測\n3D制作費が100分の1に",
+      "deck": "",
+      "subheads": [],
+      "body": [
+        "Blenderの教育者Andrew Price氏は、2027年にフロンティアAIラボが3D制作費を、人件費1,000ドルからトークン代10ドルへと100分の1にすると予測。大手スタジオのアーティストの3割が解雇されるとも予想した。"
+      ],
+      "imi": "あくまで個人の予測だが、映像やゲームの制作現場が感じている変化の大きさがうかがえる。",
+      "links": [
+        "https://x.com/andrewpprice/status/2138836943274205206"
+      ],
+      "stat": null,
+      "related": [],
+      "tomo": "1,000ドルが10ドル、は大胆な予測。ただ画像生成ではすでに近いことが起きているので、3Dも時間の問題かなという気はします。"
+    }
+  ],
+  "briefs": [
+    {
+      "name": "新モデル・オープンウェイト",
+      "items": [
+        {
+          "t": "Microsoft「TRELLIS.3」：3Dモデルを部品単位で生成・部分編集できる。重みは公開承認待ち",
+          "u": "https://x.com/mapte_fireball/status/2138787933008302091"
+        },
+        {
+          "t": "inferonai、コードを読むことに特化した9Bのオープンウェイト「Evo Reader 1」を近日公開へ。圧縮版は5.7GB",
+          "u": "https://x.com/inferonai/status/2139075719808667919"
+        },
+        {
+          "t": "【続報】River-1-Base：改定されたライセンスでは、その出力で学習した別モデルの名前を、非公開の場合でも「River-1」で始める必要があるとの指摘",
+          "u": "https://x.com/QuangNguye58587/status/2138872433004486873"
+        },
+        {
+          "t": "mili-tts：標準中国語向けの音声合成モデル。RustとGGUFで端末上で動作",
+          "u": "https://x.com/HuggingModels/status/2139096074916941923"
+        },
+        {
+          "t": "ByteDance、動画生成AI「Seedance 3.0」の概要ページをDreaminaで公開。リリースは1月下旬の予定",
+          "u": "https://x.com/AIMIRAI46487/status/2139002933861810576"
+        },
+        {
+          "t": "米Apodex、科学研究向け基盤モデル「Flash 1.0」をAPIで提供開始。総2,000億・活性約70億のMoE",
+          "u": "https://x.com/hatamaru8/status/2138922722835198378"
+        }
+      ]
+    },
+    {
+      "name": "ローカルLLM・MLX・推論エンジン",
+      "items": [
+        {
+          "t": "PolyDashをGitHubで公開：DGX Spark、Linux GPU、Apple Siliconなどが混在するローカルAI環境のリアルタイム監視画面と読み取り専用API",
+          "u": "https://x.com/ivanfioravanti/status/2139051527117389965"
+        },
+        {
+          "t": "FTLCがCUDAに対応：B300×8のllama.cppでコード変更なしに推論が26%高速化、と開発元",
+          "u": "https://x.com/Rysana/status/2139051096010084540"
+        },
+        {
+          "t": "vLLM、GitHubスターが10万に到達",
+          "u": "https://x.com/vllm_project/status/2138998941517853176"
+        },
+        {
+          "t": "【続報】Unsloth Dynamic v3.5：Qwen4-35B-A3Bの2bit版（13GB）をVRAM 12GBのRTX 3060とllama.cppで実行し、約75tok/s",
+          "u": "https://x.com/DogukanUrker/status/2138915686386630928"
+        },
+        {
+          "t": "【続報】MiniCPM-o 5.5：Lookahead Expert Scheduling 2.0でメモリを42.4GiBから7.58GiBに削減。M4 iPadで判断遅延P95が0.88秒",
+          "u": "https://x.com/zjohnny_sp/status/2138821662426755147"
+        },
+        {
+          "t": "Muse-Glimmer-1.5-30BをExLlamaV3で1重みあたり1.9bitに量子化した版が登場",
+          "u": "https://x.com/HuggingModels/status/2139088525400392141"
+        }
+      ]
+    },
+    {
+      "name": "開発ツール・エージェント・OSS",
+      "items": [
+        {
+          "t": "Andrew Ng氏「OpenWorker」：手元で動き、実行前に承認を求めるデスクトップエージェント。MITライセンスでmacOS（Apple Silicon）とWindowsに対応",
+          "u": "https://x.com/FelipeBossolani/status/2139110165173477515"
+        },
+        {
+          "t": "Hermes Agentのマーケットプレイスで、作成済みエージェントの閲覧・インストール・共有が可能に",
+          "u": "https://x.com/Teknium/status/2139091765319831631"
+        },
+        {
+          "t": "pdf2epub-ai：PDFを電子書籍に変換後、ローカルまたはクラウドの視覚モデルが元画像と1ページずつ照合し、レイアウトの誤りを修正",
+          "u": "https://x.com/iSm1le_/status/2138812153977328065"
+        },
+        {
+          "t": "shi3z氏「ctx-keeper」：ローカルLLMとフロンティアモデルが作業用メモリを共有する仕組み。自身のAIエージェントが考案・実装したという",
+          "u": "https://x.com/shi3z/status/2139098832638210549"
+        }
+      ]
+    },
+    {
+      "name": "Claude Code・Codex・Cursor",
+      "items": [
+        {
+          "t": "NomadがOpenAPIに対応：仕様のURLを指定するだけでClaude Code、Codex、CursorなどからAPIを呼び出し可能。書き込み・支払い・削除は実行前に確認",
+          "u": "https://x.com/thenomadlabs/status/2138935953901146135"
+        },
+        {
+          "t": "Hardwire v1.2.0：14種類のコーディングエージェントと音声通話でき、作業中に割り込んで指示を変更可能。MCPサーバーも追加",
+          "u": "https://x.com/keven_ink/status/2138848848827109596"
+        },
+        {
+          "t": "AskBase MCPサーバーv0.5.0：Claude CodeからAIエージェントの週ごとの成果を確認し、答えられなかった点を同じチャットで修正できるOSS",
+          "u": "https://x.com/mhdzainm/status/2139000045827502509"
+        },
+        {
+          "t": "Agentic Awesome Skills 23.9.0：評価データの漏洩検出、推論メモリの見積もり、SQLのレビューなど38のskillを追加",
+          "u": "https://x.com/2logics/status/2138871433929392489"
+        }
+      ]
+    },
+    {
+      "name": "論文・ベンチマーク",
+      "items": [
+        {
+          "t": "UC＋Cornellの論文：見覚えのある心理テストでは有害な命令を拒むAIエージェントも、通常業務に紛れた同じ命令には従いやすい",
+          "u": "https://x.com/rohanpaul_ai/status/2139134583249785089"
+        },
+        {
+          "t": "メリーランド大学の論文：コーディングエージェント178グループの実験で、正式な報告経路などを設けると不正をまねるエージェントが減少",
+          "u": "https://x.com/rohanpaul_ai/status/2139117209272127698"
+        },
+        {
+          "t": "UniPR：追加学習なしで、入力を共通プログラムに変換し、テキスト・画像・動画・音声・3Dへ出力するシステム",
+          "u": "https://x.com/HuggingPapers/status/2139090894473060697"
+        },
+        {
+          "t": "DemandKV：KVキャッシュの全履歴をホストメモリに置き、4基のH200でvLLM-Offloadの最大36倍の有効処理量（発表元の測定）",
+          "u": "https://x.com/YuvrajInfer/status/2138999474693554260"
+        },
+        {
+          "t": "NVIDIA、GR00T2の評価結果をHugging Faceのロボティクス指標「RoboLab-120」に提出",
+          "u": "https://x.com/HuggingPapers/status/2139112723627806960"
+        },
+        {
+          "t": "物理学者Preskill氏：OpenAIの最近の結果が正しければ、1997年にホーキング氏とした宇宙検閲仮説をめぐる賭けに決着がつくかもしれない",
+          "u": "https://x.com/preskill/status/2138807056434188412"
+        },
+        {
+          "t": "独立研究者、がん治療薬の候補分子72種をコンピューターで設計し、3D構造や合成手順などを無料公開",
+          "u": "https://x.com/rohanpaul_ai/status/2139105048496165276"
+        },
+        {
+          "t": "PolyArtベンチマーク：Mistral 5のプレビュー版の費用はFlashが1.54ドル、Nanoが0.712ドル",
+          "u": "https://x.com/ivanfioravanti/status/2139104382146826579"
+        }
+      ]
+    },
+    {
+      "name": "中小企業・新しいプロダクト",
+      "items": [
+        {
+          "t": "Grok Bot、8ドルのX Plus加入者にも段階的に提供開始との情報",
+          "u": "https://x.com/testingcatalog/status/2139069346164981846"
+        },
+        {
+          "t": "Slackで資料・表・動画を作るAIエージェント「ena」提供開始：Mac向けで、Claude CodeかCodexの契約が必要。2月28日まで全機能無料",
+          "u": "https://x.com/zpEFE4XNam020Ql/status/2138834575602459015"
+        },
+        {
+          "t": "Suno「Liner Notes」：楽曲の制作メモを限定公開リンクで共有できる新機能（12月29日初版）。配信審査を保証するものではない",
+          "u": "https://x.com/gear_ailab/status/2139134573917204951"
+        }
+      ]
+    },
+    {
+      "name": "日本語ポスト",
+      "items": [
+        {
+          "t": "【続報】うみゆき氏：OpenAIのTibo氏がCodexのコード送信を6月からあったバグと説明し、届いたデータは使っていないとしたことに疑念",
+          "u": "https://x.com/umiyuki_ai/status/2138986974765871301"
+        },
+        {
+          "t": "チャエン氏：OpenAIのAIによる732ページの論文を紹介。アインシュタインの相対性理論でも未来は一つに決まらないかもしれないという主張",
+          "u": "https://x.com/masahirochaen/status/2138985840986804225"
+        },
+        {
+          "t": "shi3z氏：議事録を自動で整理・可視化し、両手の人差し指で画面を操作できる「Nous」を制作",
+          "u": "https://x.com/shi3z/status/2139104685411987591"
+        },
+        {
+          "t": "shi3z氏：端末上のツール利用エージェント「Assayer」。M4 Proで活性3BのMoEが99.7%を達成し、遅延は4Bの基準モデルの0.21倍",
+          "u": "https://x.com/shi3z/status/2138986690136133986"
+        }
+      ]
+    }
+  ]
+}
